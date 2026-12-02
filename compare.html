@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>디자인 비교실 · 픽셀 공방</title>
+  <link rel="stylesheet" href="fonts/faces.css"><link rel="stylesheet" href="identity/compare.css">
+  <script src="typography-settings.js"></script><script defer src="identity/compare.js"></script>
+</head>
+<body>
+  <a href="#board" class="skip">비교 화면으로 이동</a>
+  <header class="bar"><div><a class="brand" href="compare.html"><i aria-hidden="true"></i>픽셀 공방 <span>디자인 연구</span></a>
+    <nav aria-label="연구 메뉴"><a href="#board">비교실</a><a href="#findings">리뷰</a><a href="identity-gallery.html">렌더 기록</a></nav></div></header>
+  <main>
+    <section class="intro"><div><p class="folio">PIXEL DESIGN LAB <span>/</span> IDENTITY 02</p>
+      <h1>그림을 끄면,<br>무엇이 남을까<span>?</span></h1></div>
+      <div class="lead"><p>같은 세 강의를 네 가지 인터페이스로 엽니다. 그림을 끄고 글자의 무게, 버튼의 모양, 진도가 쌓이는 방식을 비교해 보세요.</p>
+      <a href="#findings">독립 리뷰 읽기 <span aria-hidden="true">↓</span></a></div>
+    </section>
+    <section id="board" aria-label="같은 화면 비교">
+      <div class="controls">
+        <label>비교할 화면<select id="screen"><option value="home">홈</option><option value="curriculum">강의 목록</option><option value="lesson">강의 학습</option><option value="learning">내 학습</option><option value="type">Typography Playground</option><option value="parts">활자·컴포넌트 견본</option></select></label>
+        <label id="lesson-field" hidden>수업<select id="lesson"><option value="greenhouse">1강 · 유리 온실</option><option value="night-train">2강 · 밤 기차</option><option value="alley">3강 · 비 갠 골목</option></select></label>
+        <label>그림과 썸네일<select id="art"><option value="off">양쪽 모두 끄기</option><option value="on">양쪽 모두 켜기</option><option value="split">왼쪽 켜기 · 오른쪽 끄기</option><option value="reverse">왼쪽 끄기 · 오른쪽 켜기</option></select></label>
+        <label>화면 폭<select id="width"><option value="1440">데스크톱 · 1440px</option><option value="390">모바일 · 390px</option></select></label>
+      </div>
+      <p class="hint">각 화면에서 직접 조작할 수 있습니다. 실제 크기로 보려면 ‘원본 열기’를 선택하세요. 수강과 조판 설정은 이 브라우저에서 공유됩니다.</p>
+      <p id="saved-type-note" class="hint" hidden>저장된 서체 조합이 두 시안에 적용 중입니다. 시안 본래의 활자는 <a href="typography.html">조판실의 ‘기존 디자인 복구’</a>에서 되돌려 비교할 수 있습니다.</p>
+      <div class="sides" aria-label="모바일에서 볼 화면"><button data-side="left" aria-pressed="true">왼쪽 보기</button><button data-side="right" aria-pressed="false">오른쪽 보기</button></div>
+      <div class="panels" id="panels" data-side="left">
+        <article class="panel" data-panel="left">
+          <div class="panel-head"><label>왼쪽 시안<select id="left" aria-label="왼쪽 시안"></select></label><a class="open" target="_blank" rel="noopener">원본 열기 ↗</a></div>
+          <div class="stage"><iframe title="왼쪽 디자인 미리보기" src="about:blank"></iframe></div>
+        </article>
+        <article class="panel" data-panel="right">
+          <div class="panel-head"><label>오른쪽 시안<select id="right" aria-label="오른쪽 시안"></select></label><a class="open" target="_blank" rel="noopener">원본 열기 ↗</a></div>
+          <div class="stage"><iframe title="오른쪽 디자인 미리보기" src="about:blank"></iframe></div>
+        </article>
+      </div>
+    </section>
+    <section id="findings"><p class="folio">RENDER REVIEW</p><h2>관찰 기록</h2>
+      <div id="review-notes">
+        <p class="review-summary">Reviewer가 1440px와 390px에서 그림을 켜고 끈 뒤, 같은 강의를 찾아 재생하고 완료했습니다. 아래는 실제 렌더에서 무엇으로 시안을 구분했는지에 대한 관찰입니다. 사용자 대상 블라인드 식별률은 측정하지 않았습니다.</p>
+        <div class="review-grid">
+          <article><h3>A · Refined Pixel</h3><p>고정폭 숫자와 좁은 눈금, 정렬된 화살표가 도구의 인상을 남깁니다. 모바일의 수업 순서판을 줄이고 각 행을 수업에 연결했습니다. 순서판과 본문 목차가 반복되는 비용은 남습니다.</p><a href="study.html?d=a&amp;art=off#home">그림 없이 A 열기</a></article>
+          <article><h3>B · Editorial Pixel</h3><p>명조 제목, PX 인장과 적갈색 순번이 지면을 만듭니다. 모바일 2강 제목을 한 줄로 다듬어 영상과 진도를 앞당겼습니다. 작은 목차 도판에서는 그림의 세부를 보기 어렵습니다.</p><a href="study.html?d=b&amp;art=off#lesson/night-train">그림 없이 B 열기</a></article>
+          <article><h3>C · Expressive Pixel</h3><p>세 기법의 모양과 색이 홈·수강·이어보기를 연결합니다. 모바일 건반을 압축하고 3강의 재개 패널에 반사 기호를 맞췄습니다. 새 주제를 넣을 때는 기호와 색의 의미도 설계해야 합니다.</p><a href="study.html?d=c&amp;art=off#home">그림 없이 C 열기</a></article>
+        </div>
+      </div>
+      <p class="review-links"><a href="identity-review.html">독립 리뷰 전문과 전후 캡처</a><a href="identity-notes.html">제작 노트와 라이선스</a><a href="identity-gallery.html">전체 화면 캡처</a><a href="typography-research.html">TYPE-01 서체 연구</a><a href="./">원래 Baseline 열기</a></p>
+    </section>
+  </main><footer>픽셀 공방 · Personal Pixel Design Lab</footer>
+</body></html>

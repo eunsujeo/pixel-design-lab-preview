@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>렌더 기록 · 픽셀 공방</title>
+  <link rel="stylesheet" href="fonts/faces.css"><link rel="stylesheet" href="identity/compare.css">
+  <script defer src="identity/gallery.js"></script>
+</head>
+<body>
+  <header class="bar"><div><a class="brand" href="compare.html"><i aria-hidden="true"></i>픽셀 공방 <span>디자인 연구</span></a><nav aria-label="연구 메뉴"><a href="compare.html">비교실</a><a href="compare.html#findings">리뷰</a></nav></div></header>
+  <main>
+    <section class="intro"><div><p class="folio">RENDER ARCHIVE</p><h1>렌더 기록</h1></div><p class="lead">같은 화면 폭과 학습 기록으로 촬영한 네 시안입니다. 이미지를 열면 전체 크기로 볼 수 있습니다.</p></section>
+    <div class="controls">
+      <label>화면<select id="screen"><option value="home">홈</option><option value="curriculum">강의 목록 · 전체 페이지</option><option value="curriculum-viewport">강의 목록 · 해당 위치</option><option value="lesson">강의 학습</option><option value="learning">내 학습</option><option value="type">Typography Playground</option><option value="parts">활자·컴포넌트 견본</option></select></label>
+      <label>화면 폭<select id="width"><option value="1440">데스크톱 · 1440px</option><option value="390">모바일 · 390px</option></select></label>
+      <label>그림과 썸네일<select id="art"><option value="off">끄기</option><option value="on">켜기</option></select></label>
+    </div>
+    <div id="gallery" class="gallery"></div>
+  </main>
+  <footer>픽셀 공방 · Personal Pixel Design Lab</footer>
+</body></html>

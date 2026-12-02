@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko" data-study-page="type">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f1">
+  <meta name="description" content="픽셀 공방의 제목과 본문 서체를 조합하고 같은 문장으로 비교하는 타이포그래피 실험실.">
+  <title>Typography Playground · 픽셀 공방</title>
+  <link rel="stylesheet" href="fonts/faces.css">
+  <link rel="stylesheet" href="typography.css">
+  <link rel="stylesheet" href="typography-roles.css">
+  <script src="typography-settings.js" defer></script>
+  <script src="typography.js" defer></script>
+<script src="identity/setup.js"></script>
+<link rel="stylesheet" href="identity/study.css">
+<script defer src="identity/session.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#controls-title">조판 설정으로 건너뛰기</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true"></span>픽셀 공방</a>
+      <nav aria-label="타이포그래피 메뉴">
+        <a href="#controls-title" aria-current="page">Playground</a>
+        <a href="typography-research.html">연구 노트 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <header class="intro">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="ink-square" aria-hidden="true"></span> TYPE-01 / 서체 연구</p>
+        <h1>글자 조판실<span>.</span></h1>
+        <p>제목과 본문 서체를 조합하고, 같은 수업 문장으로 읽기와 줄바꿈을 비교합니다.</p>
+      </div>
+      <div class="intro-specimen" aria-hidden="true">
+        <div><span class="intro-ko">가</span><span class="intro-latin">Aa</span><span class="intro-digits">012</span></div>
+        <p><span>한글 · LATIN · 숫자</span><span>픽셀 공방 활자 견본</span></p>
+      </div>
+    </header>
+
+    <div class="workbench">
+      <section class="controls" aria-labelledby="controls-title">
+        <div class="controls-heading">
+          <h2 id="controls-title" tabindex="-1">조판 설정</h2>
+          <p>제목과 본문은 독립적으로 바뀝니다.</p>
+          <a class="mobile-jump" href="#comparison-title">미리보기로 이동 <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="families">
+          <label>제목 서체<select id="heading-font"></select></label>
+          <label>본문 서체<select id="body-font"></select></label>
+        </div>
+
+        <fieldset class="switch">
+          <legend class="sr">세부 조정 대상</legend>
+          <label><input type="radio" name="role" value="heading" checked><span>제목 조정</span></label>
+          <label><input type="radio" name="role" value="body"><span>본문 조정</span></label>
+        </fieldset>
+
+        <div class="metrics">
+          <label class="metric slider" for="size"><span>크기</span><output id="size-output" for="size"></output><input type="range" id="size" step="1"></label>
+          <div class="metric"><label for="weight">굵기</label><select id="weight" aria-describedby="weight-note"></select><p id="weight-note" class="metric-note"></p></div>
+          <label class="metric slider" for="spacing"><span>자간</span><output id="spacing-output" for="spacing"></output><input type="range" id="spacing" step="1"></label>
+          <label class="metric slider" for="leading"><span>행간</span><output id="leading-output" for="leading"></output><input type="range" id="leading" step="1"></label>
+        </div>
+        <p id="derived-sizes" class="derived-sizes"></p>
+
+        <section class="apply" aria-labelledby="apply-title">
+          <h3 id="apply-title">공방에 적용</h3>
+          <p>이 브라우저의 홈, 강의 목록, 내 학습, 수강 화면에 적용됩니다.</p>
+          <p id="apply-state" class="apply-state" role="status"></p>
+          <div class="apply-actions">
+            <button id="apply" class="button primary" type="button">이 조합 적용</button>
+            <button id="restore" class="button quiet" type="button">기존 디자인 복구</button>
+          </div>
+          <a href="index.html" class="back-link">공방에서 확인 <span aria-hidden="true">↗</span></a>
+        </section>
+      </section>
+
+      <section class="comparison" data-mobile-side="draft" aria-labelledby="comparison-title">
+        <div class="comparison-heading">
+          <div><h2 id="comparison-title" tabindex="-1">나란히 보기</h2><p>미리보기는 이 페이지에서 바뀝니다.</p></div>
+          <div class="comparison-actions">
+            <button type="button" class="button quiet" id="pin">실험안을 A로 고정</button>
+            <button type="button" class="button quiet" id="unpin" hidden>기존과 비교</button>
+          </div>
+        </div>
+        <div class="mobile-comparison" aria-label="모바일 비교 화면">
+          <button type="button" data-side="baseline" aria-controls="baseline" aria-pressed="false">A · 기준</button>
+          <button type="button" data-side="draft" aria-controls="draft" aria-pressed="true">B · 실험</button>
+          <a class="mobile-jump" href="#controls-title">설정으로 <span aria-hidden="true">↑</span></a>
+        </div>
+
+        <div class="comparison-grid">
+          <article class="sheet" id="baseline" aria-labelledby="baseline-title">
+            <header class="sheet-heading"><span class="sheet-letter">A</span><h3 id="baseline-title">기존 공방</h3></header>
+            <div class="font-summary" id="baseline-fonts"></div>
+          </article>
+          <article class="sheet sheet-draft" id="draft" aria-labelledby="draft-title">
+            <header class="sheet-heading"><span class="sheet-letter">B</span><h3 id="draft-title">실험 조합</h3></header>
+            <div class="font-summary" id="draft-fonts"></div>
+          </article>
+        </div>
+        <p class="sr" id="comparison-notice" role="status"></p>
+      </section>
+    </div>
+    <noscript><p>서체를 조절하거나 공방에 적용하려면 자바스크립트를 켜세요.</p></noscript>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner"><a href="index.html">← 픽셀 공방</a><a href="typography-research.html">렌더 분석 · 서체 출처 · 라이선스 <span aria-hidden="true">↗</span></a></div>
+  </footer>
+
+  <template id="sample">
+    <div class="sample">
+      <div class="sample-nav"><span class="sample-brand" data-type-role="wordmark">픽셀 공방</span><span data-type-role="body">강의 목록</span><span data-type-role="body">내 학습</span></div>
+      <dl class="mixed-samples">
+        <div><dt>제목 혼식</dt><dd data-type-role="heading">흙빛 <span lang="en">Pixel 0123</span></dd></div>
+        <div><dt>본문 혼식</dt><dd data-type-role="body">흙빛 <span lang="en">Pixel 0123</span></dd></div>
+      </dl>
+      <figure class="sample-image"><img src="media/greenhouse.png" width="320" height="170" alt=""></figure>
+      <div class="sample-copy">
+        <p class="sample-name" lang="en" data-type-role="body">Pixel Workshop</p>
+        <h4 data-type-role="heading">한 칸씩 그리는 픽셀 아트<span>.</span></h4>
+        <p class="sample-body" data-type-role="body">네 가지 녹색의 온실, 불 켜진 밤 기차, 비 갠 골목. <span lang="en">Pixel Workshop</span>에서 색과 빛의 쓰임을 배웁니다.</p>
+        <div class="sample-actions"><span class="sample-button" data-type-role="body">이어서 보기 <span aria-hidden="true">↗</span></span><span class="sample-progress" data-type-role="body">1 / 3강 완료</span></div>
+      </div>
+      <h5 class="sample-list-title" data-type-role="section">수업 목차</h5>
+      <ol class="sample-list" aria-label="홈 수업 목차 견본">
+        <li><span data-type-role="body">01</span><strong data-type-role="card">네 가지 녹색으로 깊이 만들기</strong></li>
+        <li><span data-type-role="body">02</span><strong data-type-role="card">창문 간격으로 움직임 그리기</strong></li>
+        <li><span data-type-role="body">03</span><strong data-type-role="card">반사로 젖은 골목 그리기</strong></li>
+      </ol>
+    </div>
+  </template>
+</body>
+</html>

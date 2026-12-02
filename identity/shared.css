@@ -1,0 +1,60 @@
+/* Optional study primitives. Each direction owns its own layout and visual tokens. */
+:where(html[data-direction][data-study-page]) :where(.study-input) {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  min-block-size: 2.75rem;
+  border: 1px solid var(--study-input-border, var(--line, #a59e96));
+  border-radius: var(--study-radius, 0);
+  padding: .45rem .68rem;
+  color: inherit;
+  background: var(--study-input-bg, var(--paper, white));
+  font: inherit;
+}
+
+:where(html[data-direction][data-study-page]) :where(.study-check) {
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  margin: 0;
+  flex: none;
+  accent-color: var(--study-check-color, var(--accent, #364458));
+  cursor: pointer;
+}
+
+:where(html[data-direction][data-study-page]) :where(.study-divider) {
+  margin-block: 1.35rem;
+  border: 0;
+  border-block-start: 1px solid var(--study-divider-color, var(--line, #a59e96));
+}
+
+:where(html[data-direction][data-study-page]) :where(.study-icon) {
+  display: inline-block;
+  inline-size: 1em;
+  block-size: 1em;
+  flex: none;
+  vertical-align: -.125em;
+}
+
+:where(html[data-direction][data-study-page]) :where(.study-empty) {
+  padding: 1rem;
+  border: 1px dashed var(--study-divider-color, var(--line, #a59e96));
+  overflow-wrap: anywhere;
+}
+
+:where(html[data-direction][data-study-page]) :where(.study-empty) > p { margin-block: .25rem .65rem; }
+:where(html[data-direction][data-study-page]) :where(.study-progress-steps) { display: none; }
+
+:where(html[data-direction][data-study-page]) :where(.study-input, .study-check):focus-visible {
+  outline: 2px solid var(--study-focus, var(--accent-dark, #273d50));
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-direction][data-study-page] { scroll-behavior: auto !important; }
+
+  :where(html[data-direction][data-study-page]) :where(*, *::before, *::after) {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}

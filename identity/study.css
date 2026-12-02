@@ -1,0 +1,9 @@
+html[data-art="off"] :is(.studio,.plate img,.continue-panel img,.sample-image,[data-illustration]) { display:none !important; }
+html[data-art="off"][data-direction="base"] .hero { grid-template-columns:minmax(0,48rem); }
+html[data-art="off"] .video-frame { background:#201f1b; }
+.experiment-footer {
+  display:flex; align-items:center; flex-wrap:wrap; justify-content:center; gap:1rem 1.5rem;
+  padding:1rem; border-top:1px solid currentColor; color:#37352f; background:#f9f7f1;
+  font:500 .875rem/1.5 system-ui,sans-serif; letter-spacing:0;
+}
+.experiment-footer a { color:inherit; text-decoration:underline; text-underline-offset:.22em; }

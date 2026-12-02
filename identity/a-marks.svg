@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="tone" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M3 17h4v4H3zm7-4h4v8h-4zm7-9h4v17h-4z"/>
+  </symbol>
+  <symbol id="rhythm" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M3 8h3v8H3zm5 0h3v8H8zm10 0h3v8h-3zM3 19h18v2H3z"/>
+  </symbol>
+  <symbol id="reflect" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M4 3h7v6H4zM2 11h20v2H2zm11 4h7v2h-7zm2 4h3v2h-3z"/>
+  </symbol>
+  <symbol id="inspect" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="2" d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6m-3-8v-2m-1 1h2"/>
+  </symbol>
+  <symbol id="search" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="2" d="M16 5v9l-2 2H5l-2-2V5l2-2h9zm-1 10 6 6"/>
+  </symbol>
+  <symbol id="play" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M7 4h3v2h3v2h3v2h3v4h-3v2h-3v2h-3v2H7z"/>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="2" d="M4 12h15m-7-7 7 7-7 7"/>
+  </symbol>
+</svg>

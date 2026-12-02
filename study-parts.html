@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko" data-study-page="parts" data-typography-site>
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>학습 UI 견본 · 픽셀 공방</title>
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="typography-roles.css"><link rel="stylesheet" href="fonts/faces.css">
+  <link rel="stylesheet" href="identity/parts.css">
+  <script src="typography-settings.js"></script><script src="identity/setup.js"></script>
+  <link rel="stylesheet" href="identity/study.css"><script defer src="identity/session.js"></script><script defer src="identity/parts.js"></script>
+</head>
+<body data-type-role="body">
+  <a class="skip" href="#parts-main">본문으로 건너뛰기</a>
+  <header class="masthead"><div class="wrap header-inner">
+    <a href="index.html" class="wordmark" data-type-role="wordmark"><span class="mark" aria-hidden="true"></span>픽셀 공방</a>
+    <nav aria-label="견본 메뉴"><a href="index.html">홈</a><a href="#parts-main" aria-current="page">UI 견본</a><a href="typography.html">조판실</a></nav>
+  </div></header>
+  <main class="wrap parts-main" id="parts-main">
+    <header class="inner-heading"><p class="eyebrow">학습 인터페이스</p><h1 data-type-role="heading">한 강의가 끝날 때까지</h1><p>강의명을 검색하고 완료 상태를 바꾸며, 입력·선택·진행을 비교하세요. 이 견본의 조작은 학습 기록에 저장되지 않습니다.</p></header>
+    <section class="parts-block"><h2 data-type-role="section">브랜드 활자 비교</h2>
+      <div class="type-proofs">
+        <figure class="type-proof reference-proof"><figcaption>기존 조합 · Galmuri11</figcaption><b>픽셀 공방</b><span>PX 0123456789</span></figure>
+        <figure class="type-proof direction-proof"><figcaption>현재 시안 · 워드마크와 숫자</figcaption><b class="proof-wordmark">픽셀 공방</b><span class="proof-numbers">PX 0123456789</span></figure>
+      </div>
+    </section>
+    <hr class="study-divider">
+    <section class="parts-block"><h2 data-type-role="section">강의 찾기</h2>
+      <label class="parts-field">강의명 <input class="study-input" id="term" type="search" placeholder="예: 녹색" autocomplete="off"></label>
+      <ul class="syllabus" id="examples"></ul>
+      <div class="study-empty" id="empty" hidden><strong>일치하는 강의가 없습니다.</strong><p>다른 단어로 검색하거나 전체 강의를 보세요.</p><button class="button button-quiet" id="clear" type="button">전체 강의 보기</button></div>
+    </section>
+    <hr class="study-divider">
+    <section class="parts-block"><h2 data-type-role="section">학습 상태</h2>
+      <fieldset class="checks"><legend>완료한 수업</legend>
+        <label><input class="study-check" type="checkbox" checked>네 가지 녹색으로 깊이 만들기</label>
+        <label><input class="study-check" type="checkbox">창문 간격으로 움직임 그리기</label>
+        <label><input class="study-check" type="checkbox">반사로 젖은 골목 그리기</label>
+      </fieldset>
+      <div class="course-progress"><div><strong>수강 진도</strong><span class="progress-label" aria-live="polite"></span></div><progress max="3" value="1" aria-label="수강 진도"></progress></div>
+    </section>
+    <hr class="study-divider">
+    <section class="parts-block"><h2 data-type-role="section">수강 조작</h2>
+      <div class="parts-actions"><button type="button" id="load" class="button button-primary">로딩 상태 보기</button><a class="button button-quiet" data-open-lesson href="#lesson/greenhouse">1강 열기</a></div>
+      <div class="parts-load" aria-live="polite"><span id="loading" class="video-loading" hidden>영상을 불러오는 중입니다.</span><span id="loaded" hidden>재생 준비가 끝났습니다.</span></div>
+    </section>
+  </main>
+</body></html>
