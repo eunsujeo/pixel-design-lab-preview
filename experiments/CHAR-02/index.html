@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="픽셀 공방의 색과 활자, 캐릭터 모션, 데이터 시각화를 한 작업대에서 써 봅니다.">
+  <title>Pixel Atelier · 픽셀 공방</title>
+  <link rel="stylesheet" href="showcase.css">
+  <link rel="stylesheet" href="metrics.css">
+  <script type="module" src="showcase.js"></script>
+  <script type="module" src="metrics.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">본문으로 이동</a>
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="brand" href="./" aria-label="픽셀 공방 쇼케이스"><i class="mark" data-icon="mark" aria-hidden="true"></i>픽셀 공방</a>
+      <nav aria-label="작업실 안에서 이동">
+        <a href="#materials">색과 활자</a>
+        <a href="#signals">데이터</a>
+        <a href="motion.html" data-motion-link>모션 작업대 <i data-icon="ne" aria-hidden="true"></i></a>
+      </nav>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false" aria-label="어두운 테마"><i data-icon="sun" aria-hidden="true"></i><span>밝게</span></button>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <section class="cover" aria-labelledby="atelier-title">
+      <div class="cover-copy">
+        <p class="collection"><i data-icon="register" aria-hidden="true"></i> 디자인 쇼케이스</p>
+        <h1 id="atelier-title" lang="en">Pixel Atelier<span aria-hidden="true">.</span></h1>
+        <p class="cover-lead">마스코트의 움직임부터 작은 상태 표시까지,<br class="wide"> 한 화면에서 색과 활자를 맞춰 보세요.</p>
+        <a class="action primary" href="motion.html" data-motion-link>모션 작업대 열기 <i data-icon="arrow" aria-hidden="true"></i></a>
+      </div>
+      <figure class="stage" id="stage" aria-labelledby="stage-caption">
+        <div class="scene">
+          <canvas class="scenery" id="scenery" width="240" height="152" aria-hidden="true"></canvas>
+          <canvas class="stage-actor" id="hero-actor" width="64" height="64" aria-label="마스코트" role="img" hidden></canvas>
+          <p class="stage-note" id="stage-note" hidden></p>
+        </div>
+        <figcaption id="stage-caption"><strong><i data-icon="crop" aria-hidden="true"></i> <span id="plate-name">모션 견본</span></strong>
+          <div class="state-switch" aria-label="무대 동작" role="group" hidden>
+            <button type="button" data-clip="idle" aria-pressed="true">기본</button>
+            <button type="button" data-clip="walk" aria-pressed="false">걷기</button>
+            <button type="button" data-clip="success" aria-pressed="false">성공</button>
+          </div>
+          <div class="stage-options"><button id="show-actor" type="button" aria-label="캐릭터 표시" aria-pressed="true" hidden><i data-icon="eye" aria-hidden="true"></i></button></div>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="materials" id="materials" aria-labelledby="materials-title">
+      <div class="section-head"><h2 id="materials-title">색과 활자</h2><span class="section-rule" aria-hidden="true"></span></div>
+      <div class="proof-grid">
+        <div class="type-proof">
+          <div class="proof-top"><span>활자 견본</span><span class="specimen-name" id="specimen-name">Galmuri11 Bold</span></div>
+          <p class="type-sample" id="type-sample">한 칸, Aa</p>
+          <fieldset class="type-choice"><legend class="sr">견본 서체</legend>
+            <label><input type="radio" name="typeface" value="pixel" checked><span>픽셀 제목</span></label>
+            <label><input type="radio" name="typeface" value="body"><span>본문 활자</span></label>
+          </fieldset>
+        </div>
+        <div class="mixing">
+          <div class="proof-top"><label for="sample-input">견본 문구</label><span class="specimen-count" id="char-count">7 / 18</span></div>
+          <input id="sample-input" value="한 칸, Aa" maxlength="18" autocomplete="off">
+          <div class="ink-controls"><div class="proof-top"><span id="ink-label">인쇄색</span><output id="ink-name">잉크</output></div>
+          <div class="ink-list" role="group" aria-labelledby="ink-label">
+            <button type="button" data-ink="ink" aria-label="잉크" aria-pressed="true"></button>
+            <button type="button" data-ink="green" aria-label="청록" aria-pressed="false"></button>
+            <button type="button" data-ink="orange" aria-label="감귤" aria-pressed="false"></button>
+            <button type="button" data-ink="blue" aria-label="군청" aria-pressed="false"></button>
+            <button type="button" data-ink="pink" aria-label="산딸기" aria-pressed="false"></button>
+          </div></div>
+          <button class="action save" type="button" id="print"><i data-icon="print" aria-hidden="true"></i> 견본 인쇄</button>
+        </div>
+      </div>
+      <div class="print-status" data-status="empty">
+        <i class="status-icon" data-icon="tray" aria-hidden="true"></i>
+        <div><strong id="print-title">인쇄함이 비어 있어요</strong><p id="print-message">인쇄한 견본이 여기에 놓입니다.</p></div>
+        <canvas id="status-actor" width="32" height="32" aria-hidden="true" hidden></canvas>
+        <button class="plain" type="button" id="clear-print" hidden>인쇄함 비우기</button>
+        <span role="status" class="sr" id="announcer"></span>
+      </div>
+    </section>
+    <section id="signals" aria-label="데이터 시각화"><div data-pixel-metrics data-metrics-title="활동 기록"></div></section>
+  </main>
+  <footer class="shell footer"><a class="brand" href="#top"><i class="mark" data-icon="mark" aria-hidden="true"></i>픽셀 공방</a><a href="motion.html" data-motion-link>모션 작업대 <i data-icon="ne" aria-hidden="true"></i></a></footer>
+</body>
+</html>

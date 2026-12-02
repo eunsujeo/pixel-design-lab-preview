@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="픽셀 공방 마스코트의 동작과 표정을 보고 업무 화면에서 조작해 보는 작업실.">
+  <title>마스코트 모션 작업실 · 픽셀 공방</title>
+  <link rel="stylesheet" href="showcase.css">
+  <link rel="stylesheet" href="motion.css">
+  <script type="module" src="motion.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="mast motion-mast">
+    <div class="mast-inner">
+      <a class="brand" href="index.html">
+        <svg class="mark" viewBox="0 0 8 8" aria-hidden="true">
+          <path d="M3 0h2v1H3zM2 1h4v1H2zM1 2h2v1H1zM5 2h2v1H5zM0 3h2v2H0zM3 3h2v2H3zM6 3h2v2H6zM1 5h2v1H1zM5 5h2v1H5zM2 6h4v1H2zM3 7h2v1H3z"/>
+        </svg>
+        픽셀 공방
+      </a>
+      <nav aria-label="마스코트 실험">
+        <a href="#contexts">UI 적용</a>
+        <a href="index.html">공개 첫 화면 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main" tabindex="-1">
+    <div class="intro">
+      <div>
+        <h1>마스코트 모션 작업실</h1>
+        <p>동작과 표정을 한 프레임씩 살펴보고, 작업 화면에 놓아 보세요.</p>
+      </div>
+      <div class="preferences">
+        <fieldset class="theme-options">
+          <legend class="sr">화면 테마</legend>
+          <label class="choice"><input type="radio" name="theme" value="light" checked><span>밝게</span></label>
+          <label class="choice"><input type="radio" name="theme" value="dark"><span>어둡게</span></label>
+        </fieldset>
+        <label class="visibility"><input id="mascot-visible" type="checkbox" checked> 마스코트 표시</label>
+      </div>
+    </div>
+
+    <section class="bench" aria-label="모션 비교">
+      <div class="view">
+        <div class="stage" id="stage" tabindex="-1" role="group" aria-labelledby="pose-title">
+          <div class="stage-heading"><h2 id="pose-title">대기</h2><span id="pose-size" class="num" hidden></span></div>
+          <div class="stage-picture">
+            <canvas id="mascot" hidden role="img" aria-label="마스코트 동작"></canvas>
+            <p id="art-status" role="status">원화를 불러오고 있습니다.</p>
+            <span class="floor" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="transport" role="group" aria-label="프레임 조작">
+          <button class="action primary" id="play" type="button" disabled>재생</button>
+          <button class="action" id="prev" type="button" disabled>이전 프레임</button>
+          <button class="action" id="next" type="button" disabled>다음 프레임</button>
+          <output class="num" id="counter" aria-hidden="true">—</output>
+        </div>
+        <ol class="timeline" id="timeline" aria-label="프레임 바로가기"></ol>
+        <p id="frame-status" class="sr" role="status"></p>
+      </div>
+
+      <aside class="controls" aria-label="동작과 원화 크기">
+        <div>
+          <div class="control-head">
+            <h2 id="clip-label">동작</h2>
+            <a href="#stage" class="return">무대에서 보기 <span aria-hidden="true">↑</span></a>
+          </div>
+          <div id="clips" class="clips" role="group" aria-labelledby="clip-label"></div>
+        </div>
+        <div id="expression-section" hidden>
+          <h2 id="expression-label">표정</h2>
+          <div id="expressions" class="expressions" role="group" aria-labelledby="expression-label"></div>
+        </div>
+        <fieldset id="size-section" hidden>
+          <legend>무대 원화 크기</legend>
+          <div id="sizes" class="choices"></div>
+        </fieldset>
+      </aside>
+    </section>
+
+    <section class="specimens" id="specimens" aria-labelledby="specimens-title" hidden>
+      <div><h2 id="specimens-title">작은 크기의 원화</h2><p>선택한 동작이나 표정을 1배 크기로 표시합니다.</p></div>
+      <div id="native-sizes" class="native-sizes"></div>
+      <p id="origin" class="origin"></p>
+    </section>
+
+    <section class="contexts" id="contexts" aria-labelledby="contexts-title">
+      <h2 id="contexts-title">작업 화면에 놓기</h2>
+      <fieldset class="scenario-options">
+        <legend class="sr">상황 선택</legend>
+        <label class="choice"><input type="radio" name="scenario" value="loading"><span>불러오기</span></label>
+        <label class="choice"><input type="radio" name="scenario" value="analysis" checked><span>데이터 분석</span></label>
+        <label class="choice"><input type="radio" name="scenario" value="search"><span>검색</span></label>
+        <label class="choice"><input type="radio" name="scenario" value="empty"><span>빈 상태</span></label>
+        <label class="choice"><input type="radio" name="scenario" value="success"><span>완료</span></label>
+      </fieldset>
+      <div class="scenario" id="scenario">
+        <div id="scenario-copy"></div>
+        <div class="scenario-foot">
+          <p id="scenario-status" role="status"><span class="status-icon" aria-hidden="true">▣</span><span id="scenario-status-text">작업 현황을 확인할 수 있습니다.</span></p>
+          <span id="scenario-art" class="scenario-art" hidden><canvas id="scenario-mascot" aria-hidden="true" hidden></canvas></span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,813 @@
+{
+  "browser": "146.0.7680.165",
+  "deviceScaleFactor": 1,
+  "captureMethod": "PNG from Chrome, full document. Artwork samples compare opaque canvas pixels to each actual screenshot. Data GIF uses the period selector and 40 ms browser-clock increments. Motion GIF advances the displayed UI frames at their authored durations.",
+  "files": [
+    {
+      "filename": "1440-showcase-light.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "canvasProof": [
+        {
+          "id": "cover-word-0",
+          "area": [
+            161,
+            212,
+            273,
+            98
+          ],
+          "paintedSamples": 2191,
+          "viewportInk": 2191,
+          "matchingInk": 2191,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "cover-word-1",
+          "area": [
+            161,
+            317,
+            441,
+            98
+          ],
+          "paintedSamples": 1936,
+          "viewportInk": 1936,
+          "matchingInk": 1936,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        },
+        {
+          "id": "scenery",
+          "area": [
+            646,
+            147,
+            626,
+            396
+          ],
+          "paintedSamples": 5917,
+          "viewportInk": 5409,
+          "matchingInk": 5409,
+          "confirmedColors": 12,
+          "sampledBitmapColors": 12
+        },
+        {
+          "id": "hero-actor",
+          "area": [
+            863,
+            261,
+            192,
+            192
+          ],
+          "paintedSamples": 2363,
+          "viewportInk": 2363,
+          "matchingInk": 2363,
+          "confirmedColors": 26,
+          "sampledBitmapColors": 26
+        },
+        {
+          "id": "status-actor",
+          "area": [
+            1227,
+            983,
+            32,
+            32
+          ],
+          "paintedSamples": 473,
+          "viewportInk": 473,
+          "matchingInk": 473,
+          "confirmedColors": 23,
+          "sampledBitmapColors": 23
+        }
+      ],
+      "pixelSize": [
+        1440,
+        1760
+      ],
+      "sha256": "10804141abb97482f1fb6c3c12045cd2fe4308de8b41b4e01dfe4fa0f62e5e33"
+    },
+    {
+      "filename": "1440-showcase-dark.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "canvasProof": [
+        {
+          "id": "cover-word-0",
+          "area": [
+            161,
+            212,
+            273,
+            98
+          ],
+          "paintedSamples": 2191,
+          "viewportInk": 2191,
+          "matchingInk": 2191,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "cover-word-1",
+          "area": [
+            161,
+            317,
+            441,
+            98
+          ],
+          "paintedSamples": 1936,
+          "viewportInk": 1936,
+          "matchingInk": 1936,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        },
+        {
+          "id": "scenery",
+          "area": [
+            646,
+            147,
+            626,
+            396
+          ],
+          "paintedSamples": 5917,
+          "viewportInk": 5364,
+          "matchingInk": 5364,
+          "confirmedColors": 12,
+          "sampledBitmapColors": 12
+        },
+        {
+          "id": "hero-actor",
+          "area": [
+            863,
+            261,
+            192,
+            192
+          ],
+          "paintedSamples": 2684,
+          "viewportInk": 2684,
+          "matchingInk": 2684,
+          "confirmedColors": 27,
+          "sampledBitmapColors": 27
+        },
+        {
+          "id": "status-actor",
+          "area": [
+            1227,
+            983,
+            32,
+            32
+          ],
+          "paintedSamples": 570,
+          "viewportInk": 570,
+          "matchingInk": 570,
+          "confirmedColors": 24,
+          "sampledBitmapColors": 24
+        }
+      ],
+      "pixelSize": [
+        1440,
+        1760
+      ],
+      "sha256": "a8da1016e6771a33d2e963e52bf6bc9bd17a87bf5c9fccb88cc6d8b46c7a0c1a"
+    },
+    {
+      "filename": "1440-motion-light.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "light",
+      "canvasProof": [
+        {
+          "id": "mascot",
+          "area": [
+            409,
+            386,
+            192,
+            192
+          ],
+          "paintedSamples": 2367,
+          "viewportInk": 2367,
+          "matchingInk": 2367,
+          "confirmedColors": 26,
+          "sampledBitmapColors": 26
+        },
+        {
+          "id": "canvas-1",
+          "area": [
+            182,
+            899,
+            32,
+            32
+          ],
+          "paintedSamples": 473,
+          "viewportInk": 473,
+          "matchingInk": 473,
+          "confirmedColors": 23,
+          "sampledBitmapColors": 23
+        },
+        {
+          "id": "canvas-2",
+          "area": [
+            258,
+            883,
+            48,
+            48
+          ],
+          "paintedSamples": 970,
+          "viewportInk": 970,
+          "matchingInk": 970,
+          "confirmedColors": 27,
+          "sampledBitmapColors": 27
+        },
+        {
+          "id": "canvas-3",
+          "area": [
+            334,
+            867,
+            64,
+            64
+          ],
+          "paintedSamples": 1577,
+          "viewportInk": 1577,
+          "matchingInk": 1577,
+          "confirmedColors": 26,
+          "sampledBitmapColors": 26
+        },
+        {
+          "id": "scenario-mascot",
+          "area": [
+            855,
+            1549,
+            32,
+            32
+          ],
+          "paintedSamples": 415,
+          "viewportInk": 415,
+          "matchingInk": 415,
+          "confirmedColors": 27,
+          "sampledBitmapColors": 27
+        }
+      ],
+      "pixelSize": [
+        1440,
+        1667
+      ],
+      "sha256": "71085f8617b796cb1ba7526398b6da8af02b98d71d7983c0a66e3feac2dfed7f"
+    },
+    {
+      "filename": "1440-motion-dark.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "theme": "dark",
+      "canvasProof": [
+        {
+          "id": "mascot",
+          "area": [
+            409,
+            386,
+            192,
+            192
+          ],
+          "paintedSamples": 2686,
+          "viewportInk": 2686,
+          "matchingInk": 2686,
+          "confirmedColors": 27,
+          "sampledBitmapColors": 27
+        },
+        {
+          "id": "canvas-1",
+          "area": [
+            182,
+            899,
+            32,
+            32
+          ],
+          "paintedSamples": 570,
+          "viewportInk": 570,
+          "matchingInk": 570,
+          "confirmedColors": 24,
+          "sampledBitmapColors": 24
+        },
+        {
+          "id": "canvas-2",
+          "area": [
+            258,
+            883,
+            48,
+            48
+          ],
+          "paintedSamples": 1119,
+          "viewportInk": 1119,
+          "matchingInk": 1119,
+          "confirmedColors": 28,
+          "sampledBitmapColors": 28
+        },
+        {
+          "id": "canvas-3",
+          "area": [
+            334,
+            867,
+            64,
+            64
+          ],
+          "paintedSamples": 1779,
+          "viewportInk": 1779,
+          "matchingInk": 1779,
+          "confirmedColors": 27,
+          "sampledBitmapColors": 27
+        },
+        {
+          "id": "scenario-mascot",
+          "area": [
+            855,
+            1549,
+            32,
+            32
+          ],
+          "paintedSamples": 500,
+          "viewportInk": 500,
+          "matchingInk": 500,
+          "confirmedColors": 28,
+          "sampledBitmapColors": 28
+        }
+      ],
+      "pixelSize": [
+        1440,
+        1667
+      ],
+      "sha256": "39ca81c1644baab87bebabc3feb76addfeda6ff9c6429d82aa6f33b56ee7ac01"
+    },
+    {
+      "filename": "390-showcase-light.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "canvasProof": [
+        {
+          "id": "cover-word-0",
+          "area": [
+            19,
+            113,
+            117,
+            42
+          ],
+          "paintedSamples": 1475,
+          "viewportInk": 1370,
+          "matchingInk": 1370,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "cover-word-1",
+          "area": [
+            145,
+            113,
+            189,
+            42
+          ],
+          "paintedSamples": 1325,
+          "viewportInk": 1207,
+          "matchingInk": 1207,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        },
+        {
+          "id": "scenery",
+          "area": [
+            24,
+            298,
+            342,
+            217
+          ],
+          "paintedSamples": 5917,
+          "viewportInk": 5292,
+          "matchingInk": 5292,
+          "confirmedColors": 12,
+          "sampledBitmapColors": 12
+        },
+        {
+          "id": "hero-actor",
+          "area": [
+            131,
+            338,
+            128,
+            128
+          ],
+          "paintedSamples": 2386,
+          "viewportInk": 2386,
+          "matchingInk": 2386,
+          "confirmedColors": 27,
+          "sampledBitmapColors": 27
+        },
+        {
+          "id": "status-actor",
+          "area": [
+            327,
+            1037,
+            32,
+            32
+          ],
+          "paintedSamples": 473,
+          "viewportInk": 473,
+          "matchingInk": 473,
+          "confirmedColors": 23,
+          "sampledBitmapColors": 23
+        }
+      ],
+      "pixelSize": [
+        390,
+        1819
+      ],
+      "sha256": "f1cfc4703cff7e80fde165d051965623cba7b604300ebffbfeeed66ce3c458b1"
+    },
+    {
+      "filename": "390-showcase-dark.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "canvasProof": [
+        {
+          "id": "cover-word-0",
+          "area": [
+            19,
+            113,
+            117,
+            42
+          ],
+          "paintedSamples": 1475,
+          "viewportInk": 1370,
+          "matchingInk": 1370,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "cover-word-1",
+          "area": [
+            145,
+            113,
+            189,
+            42
+          ],
+          "paintedSamples": 1325,
+          "viewportInk": 1207,
+          "matchingInk": 1207,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        },
+        {
+          "id": "scenery",
+          "area": [
+            24,
+            298,
+            342,
+            217
+          ],
+          "paintedSamples": 5917,
+          "viewportInk": 5224,
+          "matchingInk": 5224,
+          "confirmedColors": 12,
+          "sampledBitmapColors": 12
+        },
+        {
+          "id": "hero-actor",
+          "area": [
+            131,
+            338,
+            128,
+            128
+          ],
+          "paintedSamples": 2693,
+          "viewportInk": 2693,
+          "matchingInk": 2693,
+          "confirmedColors": 28,
+          "sampledBitmapColors": 28
+        },
+        {
+          "id": "status-actor",
+          "area": [
+            327,
+            1037,
+            32,
+            32
+          ],
+          "paintedSamples": 570,
+          "viewportInk": 570,
+          "matchingInk": 570,
+          "confirmedColors": 24,
+          "sampledBitmapColors": 24
+        }
+      ],
+      "pixelSize": [
+        390,
+        1819
+      ],
+      "sha256": "d58e2cf4c7684d715fd2e18c5f51142c6c7fac830415307d30e0b81473c72fdb"
+    },
+    {
+      "filename": "390-motion-light.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "canvasProof": [
+        {
+          "id": "mascot",
+          "area": [
+            99,
+            308,
+            192,
+            192
+          ],
+          "paintedSamples": 2371,
+          "viewportInk": 2371,
+          "matchingInk": 2371,
+          "confirmedColors": 27,
+          "sampledBitmapColors": 27
+        },
+        {
+          "id": "canvas-1",
+          "area": [
+            40,
+            1250,
+            32,
+            32
+          ],
+          "paintedSamples": 473,
+          "viewportInk": 473,
+          "matchingInk": 473,
+          "confirmedColors": 23,
+          "sampledBitmapColors": 23
+        },
+        {
+          "id": "canvas-2",
+          "area": [
+            116,
+            1234,
+            48,
+            48
+          ],
+          "paintedSamples": 970,
+          "viewportInk": 970,
+          "matchingInk": 970,
+          "confirmedColors": 27,
+          "sampledBitmapColors": 27
+        },
+        {
+          "id": "canvas-3",
+          "area": [
+            192,
+            1218,
+            64,
+            64
+          ],
+          "paintedSamples": 1575,
+          "viewportInk": 1575,
+          "matchingInk": 1575,
+          "confirmedColors": 27,
+          "sampledBitmapColors": 27
+        },
+        {
+          "id": "scenario-mascot",
+          "area": [
+            321,
+            1832,
+            32,
+            32
+          ],
+          "paintedSamples": 415,
+          "viewportInk": 219,
+          "matchingInk": 219,
+          "confirmedColors": 14,
+          "sampledBitmapColors": 27
+        }
+      ],
+      "pixelSize": [
+        390,
+        1936
+      ],
+      "sha256": "91e965b8126e59267942db905599f65e945a5cb4675298334ff5aa7d4fad1b6d"
+    },
+    {
+      "filename": "390-motion-dark.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "canvasProof": [
+        {
+          "id": "mascot",
+          "area": [
+            99,
+            308,
+            192,
+            192
+          ],
+          "paintedSamples": 2688,
+          "viewportInk": 2688,
+          "matchingInk": 2688,
+          "confirmedColors": 28,
+          "sampledBitmapColors": 28
+        },
+        {
+          "id": "canvas-1",
+          "area": [
+            40,
+            1250,
+            32,
+            32
+          ],
+          "paintedSamples": 570,
+          "viewportInk": 570,
+          "matchingInk": 570,
+          "confirmedColors": 24,
+          "sampledBitmapColors": 24
+        },
+        {
+          "id": "canvas-2",
+          "area": [
+            116,
+            1234,
+            48,
+            48
+          ],
+          "paintedSamples": 1119,
+          "viewportInk": 1119,
+          "matchingInk": 1119,
+          "confirmedColors": 28,
+          "sampledBitmapColors": 28
+        },
+        {
+          "id": "canvas-3",
+          "area": [
+            192,
+            1218,
+            64,
+            64
+          ],
+          "paintedSamples": 1779,
+          "viewportInk": 1779,
+          "matchingInk": 1779,
+          "confirmedColors": 28,
+          "sampledBitmapColors": 28
+        },
+        {
+          "id": "scenario-mascot",
+          "area": [
+            321,
+            1832,
+            32,
+            32
+          ],
+          "paintedSamples": 500,
+          "viewportInk": 246,
+          "matchingInk": 246,
+          "confirmedColors": 15,
+          "sampledBitmapColors": 28
+        }
+      ],
+      "pixelSize": [
+        390,
+        1936
+      ],
+      "sha256": "7a2461e4c84f9247229879cd19550e44a0762f1135f263b4e381ec479677938c"
+    },
+    {
+      "filename": "data-transition.gif",
+      "frames": 14,
+      "pixelSize": [
+        772,
+        314
+      ],
+      "durationMs": 2760,
+      "reservedArtworkColors": 0,
+      "sha256": "c5becebcfb7dea21b9a273bbd885afd5d331aea09f27ed0d4a61e2fbbb197b82",
+      "route": "index.html",
+      "interaction": "period",
+      "before": "1",
+      "after": "0",
+      "counterSamples": [
+        "392",
+        "377",
+        "366",
+        "353",
+        "345",
+        "336",
+        "331",
+        "326",
+        "323",
+        "319",
+        "318",
+        "317",
+        "316",
+        "316",
+        "316",
+        "316"
+      ]
+    },
+    {
+      "filename": "mascot-motions.gif",
+      "frames": 42,
+      "pixelSize": [
+        456,
+        311
+      ],
+      "durationMs": 14260,
+      "reservedArtworkColors": 35,
+      "sha256": "9e0c7a8c28567fdc7b0bd2c688f789d32de920cc0148a6279e765f00c0e5e42b",
+      "route": "motion.html",
+      "nativeSize": 64,
+      "artRevision": "char-02.2",
+      "artOrigin": {
+        "status": "new",
+        "source": "CHAR-02에서 새로 그린 제작 견본입니다. 승인된 SD 원화와는 아직 대조하지 않았습니다.",
+        "adopted": [
+          "CHAR-01 소이의 설정: 앞머리, 한쪽으로 높이 묶은 머리, 산호색 머리끈, 볼의 홍조, 셔츠 위에 걸친 긴 카디건(칸은 가져오지 않고 설정만 이어받음)"
+        ],
+        "redrawn": [
+          "머리·얼굴·머리카락 비트맵 전부(정면·측면 × 32·48·64)",
+          "2등신 비례와 몸",
+          "색(니트 노랑, 청록 바지, 벽돌색 신발)",
+          "일곱 동작의 모든 자세",
+          "모든 표정"
+        ]
+      },
+      "clips": [
+        {
+          "id": "idle",
+          "keyframes": 7,
+          "elapsedMs": 0,
+          "untilMs": 3570
+        },
+        {
+          "id": "walk",
+          "keyframes": 4,
+          "elapsedMs": 3570,
+          "untilMs": 4690
+        },
+        {
+          "id": "loading",
+          "keyframes": 4,
+          "elapsedMs": 4690,
+          "untilMs": 6930
+        },
+        {
+          "id": "working",
+          "keyframes": 6,
+          "elapsedMs": 6930,
+          "untilMs": 8230
+        },
+        {
+          "id": "thinking",
+          "keyframes": 4,
+          "elapsedMs": 8230,
+          "untilMs": 10830
+        },
+        {
+          "id": "success",
+          "keyframes": 3,
+          "elapsedMs": 10830,
+          "untilMs": 12270
+        },
+        {
+          "id": "celebration",
+          "keyframes": 6,
+          "elapsedMs": 12270,
+          "untilMs": 14260
+        }
+      ]
+    }
+  ],
+  "sourceSHA256": {
+    "/experiments/CHAR-02/animation.js": "1af0ae4b86161974e0972b75a715cbd613cd2a3db9fa76a0b244924cdbb72fa1",
+    "/experiments/CHAR-02/art/atlas-32-dark.png": "6139026442524d003ab59f38dcbd94ba65135613d31b4cc1d0e152ac15a21467",
+    "/experiments/CHAR-02/art/atlas-32.png": "98937584e30af56d41259dfd38aec9a8700b3b2bb25e67d39305755eb85f7016",
+    "/experiments/CHAR-02/art/atlas-48-dark.png": "70f1b2447337c5edbcd97c081190ba1d979e6adbe89a4b7ab669b2cf433e69c2",
+    "/experiments/CHAR-02/art/atlas-48.png": "1c063dfd637580b922c231d5b87fd90cf4cca95f752e34f1f4392bf60ec88dda",
+    "/experiments/CHAR-02/art/atlas-64-dark.png": "90a7c8b2e5d418425192b983a3b137dce3b9735ac2f6fa14495c37901bb17637",
+    "/experiments/CHAR-02/art/atlas-64.png": "0fb4518d825a48fe6dfee1a8cb87ff67aff919e78d469a2ed00ef512fcda2d3a",
+    "/experiments/CHAR-02/art/manifest.json": "54ea79e44c20b93b181f9a6fc47ae54e9877ed82fd31c5bc475ac3e76dd1fd0e",
+    "/experiments/CHAR-02/index.html": "c25b6ee138614c1e1501a0ef27e0b7498e3ef790b2f5435bf301e6407b61a29a",
+    "/experiments/CHAR-02/metrics.css": "3da0b8b0eb181f20f17f47dc356190e472819180489e001e7667e35ea3379b7c",
+    "/experiments/CHAR-02/metrics.js": "b31b03667743fa4596c4803f05fa67f93704469c1d911caf7e0ae29068724a54",
+    "/experiments/CHAR-02/motion.css": "13e984548704c776f3f4888913a1e6935e018f803b7bb61b403461f3afa08a31",
+    "/experiments/CHAR-02/motion.html": "9276b6492a110a2ea028f5dd54375531839d843a397c05a723917b6237400b3a",
+    "/experiments/CHAR-02/motion.js": "9a789eb82d575b0459f64411ac024a2d929fae67541a66493af6813e1bea536c",
+    "/experiments/CHAR-02/showcase.css": "58e5ffe3923524420c5d82a76d797a98bbf47e4a8dbab64b20a8542f5a402fcc",
+    "/experiments/CHAR-02/showcase.js": "9c6f5dbb77c4d9489615f33c5d6b7d839057984cedb455e36d9b1c6a999db84f",
+    "/experiments/LAND-02/fonts/galmuri11-bold.woff2": "0cfd6ce25b9f531fab677a604d96bc062cc139166880a086da3b4d72b1bb2492",
+    "/experiments/LAND-02/fonts/galmuri11.woff2": "8bad9322b3340bfb5cb26cb00f4752bf4c8e7d1b526bb07205f4af458eebed31",
+    "/experiments/LAND-02/fonts/pretendard-variable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+  }
+}
