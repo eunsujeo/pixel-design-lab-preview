@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>원본과 연구판 비교 · 픽셀 공방</title>
+  <link rel="stylesheet" href="research.css"><script defer src="research.js"></script>
+</head>
+<body>
+  <header><a href="index.html">픽셀 공방</a><nav aria-label="연구 메뉴"><a href="#shots">화면 비교</a><a href="review.html">독립 리뷰</a></nav></header>
+  <main>
+    <section class="lead"><div><p class="edition">CREATIVE PIXEL DESIGN · PHASE 3</p><h1>원본과 연구판 비교</h1></div>
+      <p>같은 수업을 담은 두 페이지입니다. 첫 제목이 풍경에서 차지하는 면적, 손으로 누를 곳, 다음 장면으로 이어지는 경계를 비교해 보세요.</p>
+    </section>
+    <nav class="routes" aria-label="실제 화면 열기">
+      <a href="../LAND-01/">원본 LAND-01</a><a class="main-link" href="index.html">개선 랜딩</a><a href="catalog.html">강의 목록</a><a href="lesson.html?id=greenhouse">1강 수강</a><a href="learning.html">내 학습</a><a href="type.html">활자 실험</a><a href="transfer.html#analytics">데이터 분석</a><a href="transfer.html#explore">콘텐츠 탐색</a>
+    </nav>
+    <section id="shots" aria-labelledby="shot-title">
+      <h2 id="shot-title">전체 페이지 렌더</h2>
+      <div class="controls">
+        <label>화면 <select id="view">
+          <option value="pair">랜딩 원본과 개선안</option><option value="catalog">강의 목록</option><option value="lesson">강의 학습</option><option value="learning">내 학습</option><option value="type">활자 실험</option><option value="analytics">데이터 분석</option><option value="explore">콘텐츠 탐색</option>
+        </select></label>
+        <label id="width-label">화면 폭 <select id="width"><option value="1440">데스크톱 · 1440px</option><option value="390">모바일 · 390px</option></select></label>
+      </div>
+      <p class="caption">캡처의 수강 예시는 2강 완료·1강 0:05입니다. 실제 화면은 이 브라우저에 저장된 내 기록을 사용합니다. 캡처를 누르면 원본 크기로 열립니다.</p>
+      <div id="panels"></div>
+      <noscript><p>위 링크에서 각 화면에 직접 접근할 수 있습니다.</p></noscript>
+    </section>
+    <div class="end"><a href="review.html">독립 리뷰와 수정 기록</a><a id="archive" href="https://github.com/eunsujeo/pixel-design-lab-preview/tree/main/reviews/evidence/LAND-02">캡처 폴더</a></div>
+  </main>
+</body></html>

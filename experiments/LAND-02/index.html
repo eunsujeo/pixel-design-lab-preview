@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f0c29">
+  <meta name="description" content="온실의 녹색, 밤 기차의 창문, 비 갠 골목의 반사. 세 장면으로 배우는 무료 픽셀 아트 입문 클래스.">
+  <title>픽셀 공방 — 한 칸씩 그리는 픽셀 아트</title>
+  <link rel="preload" href="fonts/pretendard-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="kit.css">
+  <link rel="stylesheet" href="landing.css">
+  <script src="glyphs.js" defer></script>
+  <script src="px.js" defer></script>
+  <script src="kan.js" defer></script>
+  <script src="scenes.js" defer></script>
+  <script src="kit.js" defer></script>
+  <script src="landing.js" defer></script>
+  <script type="module" src="landing-progress.js"></script>
+</head>
+<body>
+  <a class="skip" href="#s1">수업 소개로 건너뛰기</a>
+
+  <!-- ───────── 새벽 호숫가: 세 수업은 한 노선의 세 역 ───────── -->
+  <header class="hero" id="top" data-world="dawn">
+    <div class="stage"><canvas id="hero-scene" role="img" aria-label="새벽 호숫가 풍경. 왼쪽 언덕에 불 켜진 유리 온실, 가운데 다리를 건너는 밤 기차, 오른쪽에 네온 간판이 켜진 골목 마을이 물에 비친다."></canvas></div>
+
+    <div class="hero-top">
+      <a class="wordmark" href="#top">
+        <svg class="mark" viewBox="0 0 9 9" aria-hidden="true"><path d="M0 2h3v3H0zM0 6h3v3H0zM4 6h3v3H4z"/><path class="lit" d="M5 1h3v3H5z"/></svg>
+        <span class="word">픽셀 공방</span>
+      </a>
+      <nav class="hero-nav" aria-label="공방 메뉴"><a href="catalog.html">수업 목차</a><a href="learning.html">내 학습<span class="num" id="nav-count" hidden></span></a></nav>
+    </div>
+
+    <div class="hero-copy">
+      <h1><span class="sr">한 칸씩 그리는 픽셀 아트</span><canvas id="headline" aria-hidden="true"></canvas></h1>
+      <p class="lede">온실의 네 가지 녹색, 밤 기차의 창문 간격, 비 갠 골목의 반사. 세 장면을 직접 그리며 작은 칸으로 깊이와 움직임, 빛을 만드는 법을 배웁니다.</p>
+      <div class="actions">
+        <a class="btn" data-start href="lesson.html?id=greenhouse"><span><i data-icon="play"></i><span data-start-label>1강부터 시작하기</span></span></a>
+        <a class="more ghost" href="#s1">세 장면 먼저 보기 <i data-icon="down"></i></a>
+      </div>
+      <p class="hero-meta"><span>무료 입문 클래스</span><span>영상 3편</span><span>한국어 자막</span></p>
+    </div>
+
+    <nav class="pins" aria-label="풍경 속 세 역">
+      <a class="pin" href="#s1" data-pin="g" data-lesson="greenhouse"><i class="state" data-state="todo" aria-hidden="true"></i><b class="num">01</b><span>온실</span><span class="sr" data-status></span></a>
+      <a class="pin" href="#s2" data-pin="t" data-lesson="night-train"><i class="state" data-state="todo" aria-hidden="true"></i><b class="num">02</b><span>밤 기차</span><span class="sr" data-status></span></a>
+      <a class="pin" href="#s3" data-pin="a" data-lesson="alley"><i class="state" data-state="todo" aria-hidden="true"></i><b class="num">03</b><span>골목</span><span class="sr" data-status></span></a>
+    </nav>
+    <button type="button" class="star-hint" id="star-btn"><i data-icon="star"></i><span id="star-count" aria-live="polite">하늘을 누르면 별이 한 칸 찍힙니다</span></button>
+  </header>
+
+  <div class="dither" data-a="#0d0a24" data-b="#eef0d2" style="color:#7d9a52"></div>
+
+  <main>
+    <i class="rider" aria-hidden="true"></i>
+
+    <!-- ───────── 01 온실 · 색과 명도 ───────── -->
+    <section class="lesson s1" id="s1" aria-labelledby="s1-title" data-world="greenhouse" data-light="#cdea6e">
+      <i class="stop" aria-hidden="true"></i>
+      <div class="s1-grid">
+        <div class="s1-copy">
+          <div class="station">
+            <canvas class="bignum" data-num="01" data-pal="#12291f,#2e6a44,#62ab52,#a9cf55" aria-hidden="true"></canvas>
+            <p class="tag"><b>1강</b><span>색과 명도</span><span class="num">0:42</span></p>
+          </div>
+          <h2 id="s1-title">네 가지 녹색으로<br>깊이 만들기</h2>
+          <p class="body">유리 온실의 잎을 네 가지 녹색으로 나누어 가까운 잎과 먼 잎을 구분합니다. 모두 같은 색으로 채우면 잎은 한 덩어리로 보입니다.</p>
+
+          <div class="swatches" role="group" aria-label="그림에 쓸 녹색 수">
+            <button type="button" data-n="1" style="--c:#12291f;--t:#cdea6e"><b>바탕</b><small>#12291F</small></button>
+            <button type="button" data-n="2" style="--c:#2e6a44;--t:#eef0d2"><b>뒷잎</b><small>#2E6A44</small></button>
+            <button type="button" data-n="3" style="--c:#62ab52;--t:#12291f"><b>앞잎</b><small>#62AB52</small></button>
+            <button type="button" data-n="4" style="--c:#cdea6e;--t:#12291f"><b>빛</b><small>#CDEA6E</small></button>
+          </div>
+          <p class="try"><i data-icon="hand"></i>녹색을 눌러 한 색씩 빼 보세요 <output id="leaf-count">지금 4색</output></p>
+
+          <p class="practice"><b>연습</b>열여섯 칸짜리 화면에 잎 두 장. 가장 밝은 녹색은 앞잎 한쪽에만 찍습니다.</p>
+          <a class="more" href="lesson.html?id=greenhouse">1강 영상 보기 <i data-icon="right"></i></a>
+        </div>
+
+        <figure class="s1-art">
+          <div class="stage arch"><canvas id="leaf-scene" role="img" aria-label="아치형 온실 창 안에 겹쳐 있는 잎들. 어두운 바탕 위에 뒷잎, 그 위에 테두리가 이어진 앞잎, 앞잎 한쪽에만 가장 밝은 녹색이 놓여 있다."></canvas></div>
+          <ol class="notes">
+            <li data-note="front" data-min="3"><b>앞잎</b>테두리가 이어진다</li>
+            <li data-note="back" data-min="3"><b>뒷잎</b>테두리가 중간에 끊긴다</li>
+            <li data-note="light" data-min="4"><b>빛</b>앞잎 한쪽에만</li>
+          </ol>
+          <figcaption class="mini"><canvas id="leaf-mini" aria-hidden="true"></canvas><span>×1 크기<br>작게 줄여도<br>앞뒤가 읽히는지</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="dither" data-a="#eef0d2" data-b="#100d28" style="color:#5a4a99"></div>
+
+    <!-- ───────── 02 밤 기차 · 간격과 리듬 ───────── -->
+    <section class="lesson s2" id="s2" aria-labelledby="s2-title" data-world="night-train" data-light="#ffc95c">
+      <i class="stop" aria-hidden="true"></i>
+      <div class="s2-head wrap">
+        <div class="station">
+          <canvas class="bignum" data-num="02" data-pal="#7a4bb5,#b8477a,#e8735a,#ffc95c" aria-hidden="true"></canvas>
+          <p class="tag"><b>2강</b><span>간격과 리듬</span><span class="num">0:43</span></p>
+        </div>
+        <div class="rhythm" role="group" aria-label="창문 간격">
+          <button type="button" data-mode="even" aria-pressed="false"><span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>같은 간격</button>
+          <button type="button" data-mode="pair" aria-pressed="true"><span class="beat pair" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>둘씩 묶기</button>
+        </div>
+      </div>
+
+      <h2 class="tiles wrap" id="s2-title" data-mode="pair" aria-label="창문 간격으로 움직임 그리기">
+        <span class="w" aria-hidden="true"><span>창</span><span>문</span></span>
+        <span class="w" aria-hidden="true"><span>간</span><span>격</span><span>으</span><span>로</span></span>
+        <span class="w" aria-hidden="true"><span>움</span><span>직</span><span>임</span></span>
+        <span class="w" aria-hidden="true"><span>그</span><span>리</span><span>기</span></span>
+      </h2>
+      <p class="try wrap"><i data-icon="hand"></i>제목의 글자도 창문입니다. 간격을 고르게 펴면 낱말이 사라집니다</p>
+
+      <div class="stage train"><canvas id="train-scene" role="img" aria-label="밤 들판을 달리는 기차. 객차마다 불 켜진 창문 여섯 개가 간격에 따라 묶여 보인다."></canvas></div>
+
+      <div class="cols wrap">
+        <p class="body">밤 기차의 밝은 창문 사이 간격을 바꾸어, 멈춰 있는 한 장의 그림에 움직임을 만듭니다.</p>
+        <p class="body dim">붙어 있는 두 창문은 한 묶음으로 읽히고, 넓은 틈에서는 시선이 다음 묶음으로 건너뜁니다.</p>
+        <div>
+          <p class="practice"><b>연습</b>같은 크기의 창문 여섯 개를 두 줄로. 첫 줄은 같은 간격, 둘째 줄은 두 개씩 묶습니다.</p>
+          <a class="more" href="lesson.html?id=night-train">2강 영상 보기 <i data-icon="right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="dither" data-a="#100d28" data-b="#0b1626" style="color:#2c4560"></div>
+
+    <!-- ───────── 03 골목 · 빛과 반사 ───────── -->
+    <section class="lesson s3" id="s3" aria-labelledby="s3-title" data-world="alley" data-light="#ff5c9d" data-sign="pink" data-mirror="broken">
+      <div class="stage alley"><canvas id="alley-scene" role="img" aria-label="비 갠 밤 골목. 벽의 간판과 자판기 불빛이 젖은 바닥에 가로로 끊긴 획으로 비친다."></canvas></div>
+      <i class="stop" aria-hidden="true"></i>
+
+      <div class="s3-copy">
+        <div class="station">
+          <canvas class="bignum" data-num="03" data-pal="#3d6f8c,#3fa9b5,#44e0d0,#ff5c9d" aria-hidden="true"></canvas>
+          <p class="tag"><b>3강</b><span>빛과 반사</span><span class="num">0:44</span></p>
+        </div>
+        <p class="body">간판의 색을 물웅덩이로 옮기고 가로로 끊어 그려 젖은 바닥을 표현합니다. 반사를 단단한 직사각형으로 남기면 두 번째 간판처럼 보입니다.</p>
+      </div>
+
+      <div class="sign-slot">
+        <h2 class="sign" id="s3-title"><span>반사로 젖은</span> <span>골목 그리기</span></h2>
+      </div>
+      <div class="mirror" aria-hidden="true"></div>
+
+      <div class="s3-ground">
+        <div class="ctl" role="group" aria-label="간판 색">
+          <span>간판 색</span>
+          <button type="button" class="dot" data-sign="pink" style="--c:#ff5c9d" aria-pressed="true" aria-label="분홍"></button>
+          <button type="button" class="dot" data-sign="cyan" style="--c:#44e0d0" aria-pressed="false" aria-label="청록"></button>
+          <button type="button" class="dot" data-sign="amber" style="--c:#ffb347" aria-pressed="false" aria-label="호박"></button>
+        </div>
+        <div class="ctl" role="group" aria-label="반사 그리는 법">
+          <span>반사</span>
+          <button type="button" class="seg" data-mirror="solid" aria-pressed="false">그대로</button>
+          <button type="button" class="seg" data-mirror="broken" aria-pressed="true">가로로 끊기</button>
+        </div>
+        <p class="try"><i data-icon="hand"></i>간판 색을 바꾸면 바닥의 빛도 따라 바뀝니다</p>
+        <p class="practice"><b>연습</b>어두운 바닥에 밝은 간판 하나. 바닥에는 같은 계열의 색으로 짧은 가로획 세 줄만 놓습니다.</p>
+        <a class="more" href="lesson.html?id=alley">3강 영상 보기 <i data-icon="right"></i></a>
+      </div>
+    </section>
+
+    <div class="dither" data-a="#0a1322" data-b="#f8efdc" style="color:#8f86a8"></div>
+
+    <!-- ───────── 연습: 열여섯 칸 ───────── -->
+    <section class="end" id="draw" aria-labelledby="end-title" data-world="paper" data-light="#ffc95c">
+      <i class="stop last" aria-hidden="true"></i>
+      <div class="wrap">
+        <h2 id="end-title"><span class="sr">첫 칸을 찍어 보세요</span><canvas data-kan="첫 칸을 찍어 보세요" data-accent="칸" aria-hidden="true"></canvas></h2>
+
+        <div class="end-grid">
+          <div class="easel">
+            <div class="pad-frame"><canvas id="pad" tabindex="0" role="application" aria-label="열여섯 칸 연습 화면. 화살표 키로 칸을 옮기고 스페이스로 칠합니다."></canvas></div>
+            <div class="tools">
+              <div class="pal" role="radiogroup" aria-label="칠할 색">
+                <button type="button" role="radio" aria-checked="false" data-ink="1" style="--c:#12291f" aria-label="바탕 (지우기)"><i data-icon="erase"></i></button>
+                <button type="button" role="radio" aria-checked="false" data-ink="2" style="--c:#2e6a44" aria-label="뒷잎"></button>
+                <button type="button" role="radio" aria-checked="false" data-ink="3" style="--c:#62ab52" aria-label="앞잎"></button>
+                <button type="button" role="radio" aria-checked="true" data-ink="4" style="--c:#cdea6e" aria-label="빛"></button>
+              </div>
+              <button type="button" class="seg" id="pad-reset">처음으로</button>
+              <button type="button" class="seg" id="pad-clear">빈 화면</button>
+            </div>
+          </div>
+
+          <div class="end-copy">
+            <p class="tag"><b>1강 연습</b><span>16 × 16칸</span></p>
+            <p class="lead" id="pad-msg" aria-live="polite">잎 두 장은 그려 두었습니다. 깜빡이는 세 칸에 가장 밝은 녹색을 찍어 앞잎을 앞으로 꺼내 보세요.</p>
+            <div class="actions">
+              <a class="btn big" data-start href="lesson.html?id=greenhouse"><span><i data-icon="play"></i><span data-start-label>1강에서 이어 그리기</span></span></a>
+              <a class="more" href="catalog.html">세 수업 목차 <i data-icon="right"></i></a>
+            </div>
+            <dl class="facts">
+              <div><dt>영상</dt><dd><b class="num xl">3</b>편</dd></div>
+              <div><dt>한 편</dt><dd><b class="num xl">45</b>초 안팎</dd></div>
+              <div><dt>수강료</dt><dd><b class="num xl">0</b>원</dd></div>
+              <div><dt>자막</dt><dd><b class="ko">한국어</b></dd></div>
+            </dl>
+            <p class="fine">가입 없이 바로 재생됩니다. 진도와 마지막으로 본 위치는 이 브라우저에 저장됩니다.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="foot wrap">
+        <a class="wordmark" href="#top">
+          <svg class="mark" viewBox="0 0 9 9" aria-hidden="true"><path d="M0 2h3v3H0zM0 6h3v3H0zM4 6h3v3H4z"/><path class="lit" d="M5 1h3v3H5z"/></svg>
+          <span>픽셀 공방</span>
+        </a>
+        <nav aria-label="바닥 메뉴"><a href="catalog.html">수업 목차</a><a href="learning.html">내 학습</a><a href="type.html">활자 실험</a></nav>
+        <p>LAND-02 연구판 · 그림과 제목 글자는 모두 코드로 한 칸씩 그렸습니다 · 글꼴 <a href="fonts/licenses/galmuri.txt">Galmuri11</a>, <a href="fonts/licenses/pretendard.txt">Pretendard</a> (SIL OFL)</p>
+      </footer>
+    </section>
+  </main>
+
+  <!-- 팔레트가 곧 내비게이션 -->
+  <nav class="dock" aria-label="페이지 이동">
+    <a class="dock-mark" href="#top" aria-label="맨 위로">
+      <svg class="mark" viewBox="0 0 9 9" aria-hidden="true"><path d="M0 2h3v3H0zM0 6h3v3H0zM4 6h3v3H4z"/><path class="lit" d="M5 1h3v3H5z"/></svg>
+    </a>
+    <a class="chip" href="#s1" data-for="s1" aria-label="01 온실"><span class="sw" data-world="greenhouse"></span><b class="num">01</b><em>온실</em></a>
+    <a class="chip" href="#s2" data-for="s2" aria-label="02 밤 기차"><span class="sw" data-world="night-train"></span><b class="num">02</b><em>밤 기차</em></a>
+    <a class="chip" href="#s3" data-for="s3" aria-label="03 골목"><span class="sw" data-world="alley"></span><b class="num">03</b><em>골목</em></a>
+    <a class="chip" href="#draw" data-for="draw" aria-label="연습"><i data-icon="pen"></i><em>연습</em></a>
+    <a class="btn small" data-start href="lesson.html?id=greenhouse"><span><i data-icon="play"></i><span data-start-short>강의 시작</span></span></a>
+  </nav>
+</body>
+</html>

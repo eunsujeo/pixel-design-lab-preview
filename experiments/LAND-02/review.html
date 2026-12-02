@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LAND-02 독립 리뷰 · 픽셀 공방</title><link rel="stylesheet" href="research.css"></head>
+<body><header><a href="index.html">픽셀 공방</a><nav><a href="research.html">원본과 연구판 비교</a></nav></header>
+<main class="review"><h1>LAND-02 · 독립 시각 리뷰</h1>
+<p>2026-12-02, 로컬 4180에서 Chrome 146의 1440×900, 390×844 CSS px를 사용했다. 확대율 100%, 모바일은 터치 에뮬레이션이다. 처음 연 화면과 각 장면을 방문한 뒤의 화면을 구분했다.</p>
+<p><strong>독립 판정.</strong> 학습에 들어갈 때는 LAND-02 쪽을 선호한다. 수업 번호와 장소가 첫 화면에서 시작해 목차·영상·이어보기까지 같은 의미를 유지한다. 1440에서 풍경을 처음 소개하는 장면으로는 LAND-01의 큰 두 줄 제목이 더 인상적이었다. 서비스 교정판 2에서는 빈 초록 버튼으로 보이던 주 행동 모두 글자와 아이콘을 읽고 실행할 수 있었다.</p>
+<h2>LAND-01 원본</h2>
+<p><strong>보존할 미감.</strong> 1440에서는 호숫가의 온실, 다리를 건너는 기차, 마을 간판이 한 수평선에 들어온다. 온실의 밝은 잎, 반복되는 여섯 창, 간판 아래 끊긴 반사가 각각 다음 수업에서 손댈 요소다. 모티프를 알아본 뒤 핀을 누르면 같은 소재가 확대된 장면으로 이어진다. 장면을 소개하는 글보다 이 연결이 먼저 와닿았다. 390에서도 지평선과 물에 반사된 불빛이 세 장소를 이어준다. <a href="../../reviews/evidence/LAND-02-review/original-1440-settled.png">1440 완성 제목과 풍경</a> · <a href="../../reviews/evidence/LAND-02-review/original-390-settled.png">390 완성 화면</a></p>
+<table>
+<thead>
+<tr>
+<th>조건과 조작</th>
+<th>재현한 관찰</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>새로 열고 글꼴 준비 뒤 약 0.3초</td>
+<td>두 폭 모두 소개와 노란 CTA는 완성된 상태였고, 첫 제목은 일부 획만 보였다. 390에서 완성 제목은 세 줄, 그림 면적은 330×234px다. 완성 때의 큰 글자와 작은 핀 사이 위계는 분명하다. 처음부터 제목을 읽을 수 있는지와 글자가 만들어지는 연출의 매력은 따로 판단했다. <a href="../../reviews/evidence/LAND-02-review/original-390-hero.png">초기 390</a> · <a href="../../reviews/evidence/LAND-02-review/original-1440-hero.png">초기 1440</a></td>
+</tr>
+<tr>
+<td>390 홈</td>
+<td>장면 핀은 12px 글자, 높이 26px. 별 안내는 숨겨져 있지만 하늘을 탭하니 별이 한 칸 추가됐다. ‘무료 입문 클래스·영상 3편·한국어 자막’도 모바일 첫 화면에서 사라진다. 시작 버튼은 높이 47px로 세 핀보다 먼저 읽혔다.</td>
+</tr>
+<tr>
+<td>온실·기차·골목 조작</td>
+<td>2색↔4색, 창문 ‘같은 간격’, 간판 청록·반사 ‘그대로’가 모두 반영됐다. 390에서 색 견본을 조작했을 때 424px 높이 온실 그림의 상단은 y=−279라 하단 일부만 볼 수 있었다. 1440에서는 그림 전체와 견본을 함께 볼 수 있었다. 2강에서는 글자 사이와 창문 사이 간격이 같은 개념을 말하고, 3강에서는 간판과 물에 비친 획이 같은 색을 공유한다. <a href="../../reviews/evidence/LAND-02-review/original-390-s1.png">온실</a> · <a href="../../reviews/evidence/LAND-02-review/original-390-s2.png">기차</a> · <a href="../../reviews/evidence/LAND-02-review/original-390-s3.png">골목</a></td>
+</tr>
+<tr>
+<td>연습과 수강 연결</td>
+<td>16×16 연습의 한 칸은 390에서 21px, 1440에서 28px였다. 두 폭 모두 표시된 세 칸을 찍자 ‘완성입니다’가 나왔다. 2강 영상 링크를 열면 기존 강의 사이트의 ‘창문 간격으로 움직임 그리기’로 이동했다.</td>
+</tr>
+<tr>
+<td>오프스크린 렌더</td>
+<td>첫 진입 때도 온실·기차·골목 캔버스에 여러 색의 불투명 픽셀이 있었다. 각 장면에 실제 진입한 뒤 전체 페이지를 촬영했다. 별도 실행에서 기차 장면에 머문 1.53초 동안 화면 밖 16×16 연습판의 2D 메서드 호출은 두 폭 모두 1,168회였다. fillRect·putImageData·drawImage·clearRect 합계이며 프레임 수나 CPU 사용률을 뜻하지 않는다. <a href="../../reviews/evidence/LAND-02-review/original-1440-full.png">1440 전체</a> · <a href="../../reviews/evidence/LAND-02-review/original-390-full.png">390 전체</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>원본의 대비와 정밀도.</strong> 움직임 줄이기를 켜고 두 폭에서 같은 소개 문장의 글자 안쪽 픽셀과 글자를 숨긴 같은 위치의 배경색을 대조했다. 390의 493개 표본 중 485개는 보라색 하늘 위에 있었고, 8개는 밝은 별과 겹쳤다. 중앙값은 10.23:1, 가장 밝은 별 위는 1.08:1이었다. 1440은 같은 방법으로 최소 7.63:1이었다. 390의 문장 전체를 저대비라고 판정할 근거는 없지만, 글자 뒤의 별을 비우면 국소적으로 획이 사라지는 현상을 줄일 수 있다. 면적이 작은 기법 핀은 배경을 짙게 막아 글자가 안정적인 반면, 버튼 자체의 높이는 26px였다.</p>
+<h2>LAND-02 랜딩 재검</h2>
+<table>
+<thead>
+<tr>
+<th>같은 조건</th>
+<th>원본에서 달라진 점</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>첫 제목과 첫 행동</td>
+<td>글꼴 준비 후 약 0.3초의 캡처에서도 문장 전체를 읽을 수 있다. 390에서 제목은 세 줄·높이 234px에서 두 줄·84px로, 시작 버튼 상단은 y=482에서 284로 바뀌었다. 수업이 세 편이고 한국어 자막이 있다는 설명도 첫 화면에 들어왔다. <a href="../../reviews/evidence/LAND-02-review/new-390-hero.png">390 첫 렌더</a> · <a href="../../reviews/evidence/LAND-02-review/new-1440-hero.png">1440 첫 렌더</a></td>
+</tr>
+<tr>
+<td>표식과 조작 발견성</td>
+<td>390의 세 장소 링크는 높이 26→44px, 이름은 12→14px로 커졌다. 하늘에 별을 찍는 안내도 첫 화면 하단의 버튼으로 보였다. 화면 탭과 버튼에서 Enter를 각각 사용해 별 수가 1이 되는 것을 확인했다. 1강 완료·2강 재생 후 홈의 세 표식에는 서로 다른 상태가 생기고 주 행동은 ‘이어서 보기 · 2강 0:05’로 바뀌었다. 누르면 실제 2강 영상의 약 5.03초로 돌아왔다. <a href="../../reviews/evidence/LAND-02-review/new-390-settled.png">390 홈</a></td>
+</tr>
+<tr>
+<td>그림과 조작 결과</td>
+<td>390 온실에서 2색을 누른 뒤 그림 전체가 y=20~377, 견본은 y=392~452에 보였다. 같은 조작 때 그림 상단이 화면 밖에 있던 원본과 차이가 크다. 두 폭 모두 4색으로 복구했고, 2강의 같은 간격, 3강의 청록 간판·온전한 반사도 선택했다. 2강 영상 링크는 새 수강 화면의 같은 제목으로 연결됐다. <a href="../../reviews/evidence/LAND-02-review/new-390-s1.png">390 온실</a> · <a href="../../reviews/evidence/LAND-02-review/new-1440-s2.png">1440 기차</a> · <a href="../../reviews/evidence/LAND-02-review/new-390-s3.png">390 골목</a></td>
+</tr>
+<tr>
+<td>소개문의 국소 대비</td>
+<td>원본과 같은 글자·배경 픽셀 비교에서 390은 460개 표본 중 최소 13.13:1, 1440은 1,116개 중 최소 7.89:1이었다. 원본 모바일에서 별 위로 획이 사라지던 현상은 이 위치와 움직임 줄이기 설정으로 다시 관찰되지 않았다.</td>
+</tr>
+<tr>
+<td>화면 밖 그리기와 복귀</td>
+<td>두 폭 모두 기차에서 1.53초 동안 화면 밖 연습판의 네 가지 그리기 메서드 호출이 1,168→0회였다. 복귀해 세 칸을 직접 칠하면 완성 문구가 나왔다. 각 장면에 진입해 그림을 확인한 후 전체를 캡처했다. <a href="../../reviews/evidence/LAND-02-review/new-390-draw.png">390 연습</a> · <a href="../../reviews/evidence/LAND-02-review/new-390-full.png">390 전체</a> · <a href="../../reviews/evidence/LAND-02-review/new-1440-full.png">1440 전체</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>미적 판단.</strong> Claude의 ‘세 수업은 한 노선의 세 역’이라는 의도는 잎의 색면, 전등을 켠 창문, 간판의 끊어진 반사가 실제 조작 결과로 변할 때 가장 설득력 있다. 반면 1440 첫 화면의 새 한 줄 제목은 원본의 두 줄 제목보다 하늘에서 차지하는 면적이 작다. 새 판은 버튼과 장소를 먼저 찾기 좋고, 원본은 멀리 보이는 기차와 큰 활자의 크기 차가 풍경을 기억하게 한다. 랜딩의 첫인상에 관한 내 선호와 학습 과업 결과를 함께 남긴다. <a href="../../reviews/evidence/LAND-02-review/original-1440-settled.png">원본 1440</a> · <a href="../../reviews/evidence/LAND-02-review/new-1440-settled.png">교정판 1440</a> · <a href="art-direction.html">Claude의 설계 의도</a></p>
+<h2>보조 화면 첫 관찰</h2>
+<p>390·1440에서 11월 23일 주간 대출 420권·반납 397권, 전주 대출 374권·반납 361권은 표시된 일별 일곱 값의 합계와 맞았다. 탐색에서는 두 번째 항목을 열면 상세 제목이 ‘계단의 마지막 한 단’으로 바뀌고 본문으로 초점이 이동했다. ‘소리’ 필터는 2편, 맞지 않는 검색어는 빈 결과, 초기화는 6편과 검색 초점을 복구했다. 390 첫 판에서 ‘주제’ 라벨은 검색칸 오른쪽, 해당 선택칸은 다음 줄 왼쪽에 놓였다. 조작 성공 여부와 별개로 라벨과 입력을 한 묶음으로 정렬하도록 요청했다. <a href="../../reviews/evidence/LAND-02-review/first-390-explore.png">첫 판 모바일 탐색</a></p>
+<h2>학습 서비스 · 공용 장면 첫 판</h2>
+<p><strong>수강 기능.</strong> 온실을 시작해 완료한 뒤 기차를 재생·일시정지하고 ‘내 학습’에서 이어봤다. 390에서는 5.015초, 1440에서는 5.075초로 저장과 복귀 값이 일치했다. ‘세 역 중 한 역을 지났습니다. 밤 기차 0:05에서 멈춰 있습니다.’라는 문장이 완료 수와 현재 위치를 함께 설명했다. 390에서는 영상 아래에 한국어 해설이 나왔고, 자막을 끈 뒤 다시 열어도 꺼진 상태였다. 3강은 12배속으로 실제 끝까지 재생해 종료가 43.667초에 도달했고, 세 강 완료 후 새로고침해도 최종 상태가 남았다. 별도 새 컨텍스트에서 Enter로 재생한 2강의 완료를 기존 Academy 탭에서 취소하면 LAND-02의 완료 버튼도 갱신됐다.</p>
+<p><strong>목록·수강·내 학습의 역할.</strong> 목록에서는 온실의 잎, 밤 기차의 창문, 골목의 반사 세 띠가 같은 크기의 카드에 갇히지 않고 가로로 이어진다. 1440은 왼쪽에서 수업을 읽으며 오른쪽에 그림을 볼 수 있고, 390은 한 장면과 그 설명이 위아래로 붙는다. 수강에서는 기차 창문 한가운데의 ‘영상 재생’이 그림을 보는 것에서 강의를 듣는 것으로 전환해 준다. 내 학습에서는 그림 대신 세 역과 마지막 시각 한 문장이 핵심이어서 다시 볼 수업을 고르기 쉬웠다. 이 세 가지 화면에 같은 모양을 쓰면서도 밀도를 달리한 점을 선호한다.</p>
+<table>
+<thead>
+<tr>
+<th>재현 가능한 첫 판 결함</th>
+<th>증거와 수정 요청</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>온실 주 행동 레이블 소실</td>
+<td>목차 ‘시작하기’, 빈 내 학습 ‘1강부터 출발’, 1강 ‘영상 재생’의 글자와 실제 바탕이 모두 <code>#12291F</code>여서 대비가 1:1이었다. 링크는 작동하지만 빈 초록 버튼으로 보인다. 2강 자막 스위치도 글자 <code>#100D28</code>·바탕 <code>#281A5A</code>였다. 세계별 글자·아이콘의 기본·호버·키보드 초점을 함께 고치도록 요청했다. <a href="../../reviews/evidence/LAND-02-review/first-390-catalog.png">목차</a> · <a href="../../reviews/evidence/LAND-02-review/first-390-learning.png">내 학습</a> · <a href="../../reviews/evidence/LAND-02-review/first-390-greenhouse.png">1강 재생</a> · <a href="../../reviews/evidence/LAND-02-review/first-390-train.png">2강 자막</a></td>
+</tr>
+<tr>
+<td>390 수강 상단 노선</td>
+<td>2강에서 ‘유리 온실’과 ‘밤 기차’가 한 글자 폭으로 감기고 점선이 이름 첫 줄에 겹쳤다. 1440에서도 첫 줄과 선의 높이가 겹쳤다. 역 이름의 폭을 확보하고 선과 글자의 높이를 나누도록 요청했다. <a href="../../reviews/evidence/LAND-02-review/first-route-390.png">390 노선</a> · <a href="../../reviews/evidence/LAND-02-review/first-route-1440.png">1440 노선</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>서비스 교정 재검.</strong> 같은 URL과 학습 기록에서 재생 준비를 기다리고 글자·SVG가 실제로 올라간 바탕색과의 대비를 측정했다. 선택 요소의 기본, 포인터 호버, 키보드 초점을 각각 확인했다. 390은 터치 뷰포트에 테스트용 포인터도 사용했다. 두 폭의 온실 목차 시작, 내 학습 첫 행동, 온실 재생은 모두 11.44:1이다. 재생 버튼은 기차 10.66:1, 골목 6.28:1이며, 각 버튼의 아이콘과 레이블은 같은 전경색으로 보였다. 390 자막 스위치는 온실 13.23:1, 기차 16.55:1, 골목 15.46:1이었다. 교정 후 390 노선은 숫자 옆으로 선을 잇고 그 아래에 이름을 한 줄로 놓는다. 1440은 선이 이웃 이름 사이에서 끝난다. <a href="../../reviews/evidence/LAND-02-review/buttons-390-three-states.png">버튼 세 상태</a> · <a href="../../reviews/evidence/LAND-02-review/revised-route-390.png">390 노선</a> · <a href="../../reviews/evidence/LAND-02-review/revised-route-1440.png">1440 노선</a> · <a href="../../reviews/evidence/LAND-02-review/revised-390-catalog.png">목차</a> · <a href="../../reviews/evidence/LAND-02-review/revised-390-greenhouse.png">수강</a> · <a href="../../reviews/evidence/LAND-02-review/revised-390-progress.png">진행 중 내 학습</a></p>
+<p><strong>교정판 2 추가 캡처.</strong> 세 상태를 두 폭에서 다시 촬영했다. 목차에서 키보드 초점은 1강 링크의 본문 영역을 두르고, 내 학습에서는 ‘1강부터 출발’을, 수강 화면에서는 장면 중앙의 ‘영상 재생’을 두른다. 초점 상태에서도 각 아이콘과 글자가 보인다. <a href="../../reviews/evidence/LAND-02-review/buttons-390-three-states.png">390 세 상태</a> · <a href="../../reviews/evidence/LAND-02-review/buttons-1440-three-states.png">1440 세 상태</a> · <a href="../../reviews/evidence/LAND-02-review/focus-390-catalog.png">390 목차 초점</a> · <a href="../../reviews/evidence/LAND-02-review/focus-390-start.png">390 내 학습 초점</a> · <a href="../../reviews/evidence/LAND-02-review/focus-1440-greenhouse.png">1440 재생 초점</a></p>
+<p><strong>총길이 교정 전후.</strong> 처음에는 두 폭 모두 랜딩의 1·2·3강이 0:42·0:43·0:44, 같은 수강 화면이 0:41·0:42·0:43이었다. 교정 뒤 새 Chrome 컨텍스트에서 세 수업을 모두 다시 열었다. 390과 1440 모두 표지와 수강의 총길이가 <strong>온실 0:42, 밤 기차 0:43, 골목 0:44</strong>로 일치했다. Chrome에서 읽은 원본 길이는 41.769·42.835·43.667초였다. <a href="../../reviews/evidence/LAND-02-review/new-390-s1.png">390 온실 표지</a> · <a href="../../reviews/evidence/LAND-02-review/focus-390-greenhouse.png">수강 교정 전</a> · <a href="../../reviews/evidence/LAND-02-review/duration-390-greenhouse.png">수강 교정 후</a></p>
+<p><strong>이어보기 시각 재검.</strong> 1강을 완료하고 2강 영상을 5초 후반에 멈췄다. 390은 5.757442초, 1440은 5.764022초였다. 내 학습을 새로고침한 뒤 두 폭 모두 ‘이어서 보기 · 2강 0:05’를 눌렀다. 실제 영상은 각각 멈춘 소수점 위치로 돌아왔다. 수강 화면에는 ‘0:05부터 이어 보기’와 총길이 ‘0:43’이 함께 보였다. <a href="../../reviews/evidence/LAND-02-review/duration-resume-390.png">390 복귀 화면</a> · <a href="../../reviews/evidence/LAND-02-review/duration-resume-1440.png">1440 복귀 화면</a></p>
+<p>320px 노선, 오류 재시도 초점, 전체화면, 서비스 첫 콘텐츠 표시 시간은 담당자의 별도 측정 범위다. <a href="service-qa.html">Design Engineer 교정판 2 QA</a></p>
+<h2>활자 실험</h2>
+<p>같은 ‘한 칸씩 그리는 픽셀 아트’를 48px 상자에 놓으면 가는 칸 글자는 ‘그’의 ㄱ과 ‘리’의 ㄹ 사이 흰 공간이 넓고, 굵은 칸 글자는 ‘픽셀’의 받침을 포함해 단어 덩어리가 짙다. 서체 취향을 결정하는 데에는 같은 문구와 크기를 고정한 이 비교가 특히 유효했다. ‘닭 값 읽기 · PIXEL 02’를 입력하고 높이·너비·획·자간·칸 크기 및 틈을 바꿨다. 최대 조합에서 2744×224px가 된 비교 캔버스는 390 안의 307px 폭 견본에서 끝까지 옆으로 넘길 수 있었다. <a href="../../reviews/evidence/LAND-02-review/type-1440-equal.png">1440 동일 문구</a> · <a href="../../reviews/evidence/LAND-02-review/type-390-controls.png">390 조절</a></p>
+<p><strong>첫 판의 모바일 결함.</strong> 크기 사다리에서 Pretendard 72px 행은 <code>픽셀 공방 내 학습 03</code>의 끝이 x=589가 되었고, 390px 문서의 스크롤 폭도 589px였다. 이 줄에는 다른 두 서체 행과 같은 내부 가로 스크롤이 없어 끝의 ‘03’을 같은 조건으로 비교하기 어려웠다. Claude와 Leader에게 해당 행도 문서 안에서 넘길 수 있게 해 달라고 전달했다. <a href="../../reviews/evidence/LAND-02-review/first-390-type-overflow.png">첫 판 크기 사다리</a></p>
+<p><strong>활자 교정 재검.</strong> 같은 390의 72px Pretendard 견본을 다시 열었다. 페이지 폭은 589→390px가 됐다. 563px짜리 문구가 폭 339px인 자기 행 안에서 224px 움직여 마지막 ‘03’까지 읽힌다. 48px의 세 디자인을 한 화면에서 동시에 훑기는 1440이 더 좋다. 좁은 화면에서는 각 줄의 스크롤 위치가 독립적이므로 같은 받침을 비교할 때 각 줄을 다시 맞춰야 한다. <a href="../../reviews/evidence/LAND-02-review/revised-390-type-end03.png">교정판의 끝 글자</a></p>
+<h2>보조 화면 교정 재검과 문법의 확장</h2>
+<ul>
+<li><strong>데이터 분석.</strong> 390에서도 ‘토요일 대출이 103권으로 가장 많았습니다’가 먼저 나오고, 아래에서 420권 합계·하루 평균·일별 정수를 대조할 수 있다. ‘반납’을 선택하면 노란 체크가 옮겨가고, 같은 주의 합계가 397권으로 바뀐다. 1440에서는 합계와 표를 좌우로 나눠 긴 화면을 읽지 않아도 관계가 보인다. 같은 120권 눈금을 유지한 막대와 오른쪽 끝의 정수 열이 정보 전달에 기여한다. 픽셀 숫자의 모양만 보고 값의 크기를 추정할 필요가 없다. <a href="../../reviews/evidence/LAND-02-review/aux-390-analytics.png">390 분석</a> · <a href="../../reviews/evidence/LAND-02-review/aux-1440-analytics.png">1440 분석</a></li>
+<li><strong>콘텐츠 탐색.</strong> 390 교정판에서는 검색과 주제 라벨 각각의 바로 아래에 자기 필드가 놓인다. 02를 열면 선택선·굵기·밑줄이 동시에 바뀌고 상세의 제목과 번호도 바뀐다. ‘소리’ 필터, 빈 결과, 초기화 후 여섯 편 복귀를 다시 확인했다. 항목의 네 칸 색 견본은 1440에서 목록과 상세를 잇는 색인으로 잘 보인다. 390에서는 상세가 여섯 행 아래에 놓이므로 검색으로 좁히지 않고 글끼리 비교하려면 더 많이 이동해야 한다. <a href="../../reviews/evidence/LAND-02-review/aux-390-explore.png">390 탐색</a> · <a href="../../reviews/evidence/LAND-02-review/aux-1440-explore.png">1440 탐색</a></li>
+</ul>
+<h2>CD 마감판 재검</h2>
+<ul>
+<li>2강 수강 노선에서 세 역명이 한 줄씩 읽히고 선로가 이름을 가리지 않았다. 역 링크 높이는 390에서 61.6px, 1440에서 44px였다. 1강 완료 후 2강을 0:01에 멈추자 내 학습의 실선은 02까지, 점선은 03까지 이어졌다. 390은 세로, 1440은 가로로 배치됐고 기차 표식은 모두 02에 있었다. <a href="../../reviews/evidence/LAND-02-review/close-390-lesson-route.png">390 수강</a> · <a href="../../reviews/evidence/LAND-02-review/close-390-learning-route.png">390 내 학습</a> · <a href="../../reviews/evidence/LAND-02-review/close-1440-lesson-route.png">1440 수강</a> · <a href="../../reviews/evidence/LAND-02-review/close-1440-learning-route.png">1440 내 학습</a></li>
+<li>두 폭에서 온실의 ‘시작하기’, ‘1강부터 출발’, ‘영상 재생’은 기본·호버·키보드 초점 모두 글자와 아이콘 대비가 11.44:1이었다. 기차 구간에서 같은 1.53초 동안 보이는 기차 캔버스의 그리기 호출은 390에서 14회, 1440에서 17회였고 화면 밖 연습판은 양쪽 모두 0회였다. <a href="../../reviews/evidence/LAND-02-review/close-390-catalog.png">목차 시작</a> · <a href="../../reviews/evidence/LAND-02-review/close-390-learning.png">내 학습 첫 행동</a> · <a href="../../reviews/evidence/LAND-02-review/close-1440-play.png">온실 재생</a></li>
+</ul></main></body></html>

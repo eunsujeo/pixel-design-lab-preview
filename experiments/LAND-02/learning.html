@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>내 학습 · 픽셀 공방</title>
+  <link rel="preload" href="fonts/pretendard-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="kit.css">
+  <link rel="stylesheet" href="service.css">
+  <script src="glyphs.js" defer></script>
+  <script src="px.js" defer></script>
+  <script src="kan.js" defer></script>
+  <script src="scenes.js" defer></script>
+  <script src="kit.js" defer></script>
+  <script type="module" src="service-pages.js"></script>
+</head>
+<body class="service-page" data-page="learning" data-world="greenhouse">
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="service-masthead">
+    <div class="service-shell service-masthead-inner">
+      <a class="service-brand" href="index.html">
+        <svg viewBox="0 0 9 9" aria-hidden="true"><path d="M0 2h3v3H0zM0 6h3v3H0zM4 6h3v3H4z"/><path class="brand-light" d="M5 1h3v3H5z"/></svg>
+        <span>픽셀 공방</span>
+      </a>
+      <nav aria-label="공방 메뉴">
+        <a href="catalog.html">수업 목차</a>
+        <a href="learning.html" aria-current="page">내 학습</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="service-shell learning-main" tabindex="-1">
+    <header class="service-intro learning-intro">
+      <h1 class="service-display">
+        <span class="sr">내 학습</span><canvas data-kan="내 학습" data-size="l" aria-hidden="true"></canvas>
+        <span class="service-display-fallback" aria-hidden="true">내 학습</span>
+      </h1>
+      <p class="learning-statement" data-statement>첫 수업에서 여정을 시작해 보세요.</p>
+    </header>
+    <section class="learning-route-section" aria-label="수업 노선과 현재 위치">
+      <ol class="route train learning-route" id="learning-route"></ol>
+      <a class="btn learning-start" href="lesson.html?id=greenhouse"><span><i data-icon="play" aria-hidden="true"></i><span data-start-label>1강부터 출발</span></span></a>
+    </section>
+    <section class="learning-records" aria-labelledby="records-title">
+      <h2 id="records-title">수업 기록</h2>
+      <ol id="learning-records"></ol>
+      <p class="sr" data-record-notice role="status"></p>
+    </section>
+  </main>
+  <noscript><p class="service-shell">수업과 학습 기록을 보려면 자바스크립트를 켜세요.</p></noscript>
+  <footer class="service-footer">
+    <div class="service-shell"><a href="index.html">픽셀 공방</a><span>픽셀 아트 무료 입문 클래스</span></div>
+  </footer>
+</body>
+</html>

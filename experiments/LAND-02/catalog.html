@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>수업 목차 · 픽셀 공방</title>
+  <link rel="preload" href="fonts/pretendard-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="kit.css">
+  <link rel="stylesheet" href="service.css">
+  <script src="glyphs.js" defer></script>
+  <script src="px.js" defer></script>
+  <script src="kan.js" defer></script>
+  <script src="scenes.js" defer></script>
+  <script src="kit.js" defer></script>
+  <script type="module" src="service-pages.js"></script>
+</head>
+<body class="service-page" data-page="catalog" data-world="dawn">
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="service-masthead">
+    <div class="service-shell service-masthead-inner">
+      <a class="service-brand" href="index.html">
+        <svg viewBox="0 0 9 9" aria-hidden="true"><path d="M0 2h3v3H0zM0 6h3v3H0zM4 6h3v3H4z"/><path class="brand-light" d="M5 1h3v3H5z"/></svg>
+        <span>픽셀 공방</span>
+      </a>
+      <nav aria-label="공방 메뉴">
+        <a href="catalog.html" aria-current="page">수업 목차</a>
+        <a href="learning.html">내 학습</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <header class="service-shell service-intro catalog-intro">
+      <div>
+        <h1 class="service-display">
+          <span class="sr">수업 목차</span><canvas data-kan="수업 목차" data-size="l" aria-hidden="true"></canvas>
+          <span class="service-display-fallback" aria-hidden="true">수업 목차</span>
+        </h1>
+        <p>온실에서 밤 기차를 타고 골목까지. 한 역마다 픽셀 기법 하나를 배웁니다.</p>
+      </div>
+      <p class="catalog-progress" aria-label="수강 진도"><strong class="num" data-total>0 / 3</strong><span>완료한 수업</span></p>
+    </header>
+    <ol class="catalog-line" id="catalog-line" aria-label="세 수업의 순서"></ol>
+  </main>
+  <noscript><p class="service-shell">수업과 학습 기록을 보려면 자바스크립트를 켜세요.</p></noscript>
+  <footer class="service-footer">
+    <div class="service-shell"><a href="index.html">픽셀 공방</a><span>픽셀 아트 무료 입문 클래스</span></div>
+  </footer>
+</body>
+</html>

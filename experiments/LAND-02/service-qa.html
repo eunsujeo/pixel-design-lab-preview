@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>학습 화면 검증 기록 · 픽셀 공방</title><link rel="stylesheet" href="research.css"></head>
+<body><header><a href="index.html">픽셀 공방</a><nav><a href="research.html">원본과 연구판 비교</a></nav></header>
+<main class="review"><h1>LAND-02 · 학습 서비스 교정판 2</h1>
+<p><a href="catalog.html">목차</a> · <a href="lesson.html?id=night-train">수강</a> · <a href="learning.html">내 학습</a> · <a href="art-direction.html">시각 브리프</a></p>
+<p>목차는 한 역씩 이어지는 장면 띠, 수강은 영상과 실습 문장이 놓인 한 역, 내 학습은 세 역과 마지막 위치를 보여 주는 노선입니다. 재생 전에는 장면 띠를 표시합니다. 영상은 원본 Academy MP4를 한 번 일반 GET으로 받아 Blob URL에서 재생하고, 화면을 떠날 때 요청과 URL을 정리합니다. 한국어 자막은 인라인 재생 때 영상 아래에 표시하고 전체화면에서는 기본 자막을 사용합니다.</p>
+<p>완료·재생 위치를 따로 쓰는 Academy v2 저장 키를 그대로 사용합니다. v2 값이 없는 필드는 기존 v1 기록을 읽습니다. 같은 origin에서 다른 탭의 완료·취소와 마지막 위치가 갱신됩니다. 첫 방문과 모든 수업을 마친 상태, 마지막으로 본 수업 복귀, 처음부터 재생을 각각 확인했습니다. 총 길이는 반올림해 랜딩과 같은 0:42, 0:43, 0:44로 표시합니다. 이어보기 표시는 경과 초를 내림하고 실제 재생 위치는 소수점까지 복구합니다. <a href="../../reviews/evidence/LAND-02-review/duration-resume-390.png">독립 이어보기 캡처</a></p>
+<h2>버튼과 수강 노선 교정</h2>
+<p>온실 주 행동의 전경과 바탕이 모두 <code>#12291F</code>인 첫 판은 1:1이었습니다. 교정판은 공용 키트가 정하는 전경과 바탕을 사용합니다. 온실 수강의 어두운 장면에는 키트의 <code>data-tone="deep"</code>을 적용했습니다. 완료 직후 주 행동이 다음 역으로 옮겨가거나 자막 상태가 바뀔 때 전경과 바탕이 함께 바뀌도록 했습니다.</p>
+<p>Chrome 146, 390×844와 1440×900 CSS px에서 버튼의 기본·호버·키보드 초점 상태를 확인했습니다. 아래는 정상 상태의 전경과 실제 단추 바탕의 대비입니다. 같은 색으로 칠한 아이콘도 확인했습니다.</p>
+<table>
+<thead>
+<tr>
+<th>세계</th>
+<th style="text-align: right;">재생·수업 완료 표시·다음 역</th>
+<th style="text-align: right;">자막 켜짐</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>온실</td>
+<td style="text-align: right;">11.44:1</td>
+<td style="text-align: right;">13.23:1</td>
+</tr>
+<tr>
+<td>밤 기차</td>
+<td style="text-align: right;">10.66:1</td>
+<td style="text-align: right;">16.55:1</td>
+</tr>
+<tr>
+<td>골목</td>
+<td style="text-align: right;">6.28:1</td>
+<td style="text-align: right;">15.46:1</td>
+</tr>
+</tbody>
+</table>
+<p>390에서 수강 상단의 세 역명은 진행선 아래 한 줄에 놓입니다. 1440에서는 진행선이 링크 사이의 여유 폭에 놓입니다. 세 역의 링크 높이는 각각 약 62px와 44px입니다. 320에서도 역 이름과 링크가 한 화면 폭에 들어왔습니다. 초판은 <a href="review.html">독립 리뷰와 비교 캡처</a>에 보존했습니다.</p>
+<table>
+<thead>
+<tr>
+<th>확인 화면</th>
+<th>390×844</th>
+<th>1440×900</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>목차</td>
+<td><a href="service-captures/390-catalog-focus.webp">첫 수업 CTA</a></td>
+<td><a href="service-captures/1440-catalog-focus.webp">목차</a></td>
+</tr>
+<tr>
+<td>수강 준비</td>
+<td><a href="service-captures/390-ready-greenhouse.webp">온실</a></td>
+<td><a href="service-captures/1440-ready-night-train.webp">밤 기차</a></td>
+</tr>
+<tr>
+<td>자막과 완료</td>
+<td><a href="service-captures/390-captions-night-train.webp">밤 기차 자막</a></td>
+<td><a href="service-captures/1440-complete-alley.webp">골목 완료</a></td>
+</tr>
+<tr>
+<td>내 학습</td>
+<td><a href="service-captures/390-learning-first.webp">첫 방문</a> · <a href="service-captures/390-learning-complete.webp">모두 완료</a></td>
+<td><a href="service-captures/1440-learning-complete.webp">모두 완료</a></td>
+</tr>
+</tbody>
+</table>
+<h2>재현</h2>
+<p>저장소 루트를 로컬 4180에 서빙하고, Playwright와 macOS Chrome을 사용할 수 있는 환경에서 실행합니다.</p>
+<pre><code class="language-sh">LAND_CAPTURE_DIR=/tmp/land02-captures node experiments/LAND-02/service-qa.cjs http://127.0.0.1:4180/
+</code></pre>
+<p>이미 설치된 Playwright를 가리키려면 <code>PLAYWRIGHT_PATH</code>에 모듈 디렉터리를 지정합니다. 스크립트는 재생·다음 수업·완료 취소·이어보기, 세 세계의 버튼, 기존 Academy와 두 탭 동기화, 320px에서 재시도 뒤 키보드 초점과 전체화면 자막을 확인합니다. 구조 및 화면 캡처에서는 실제 장면 픽셀이 그려졌는지 확인합니다.</p>
+<h2>로컬 표시 시점과 보이지 않는 장면</h2>
+<p>390×844, 로컬 HTTP, 화면별 새 Chrome 컨텍스트 5회에서 탐색 시작 기준 밀리초 중앙값과 범위를 기록했습니다. 로컬 파일 전송과 이 장치의 브라우저 실행·화면 프레임 타이밍을 포함합니다. 외부 네트워크 성능이나 원본 대비 속도 개선으로 해석하지 않습니다. 검증에서 페이지 오류나 실패 응답은 없었습니다.</p>
+<table>
+<thead>
+<tr>
+<th>화면</th>
+<th style="text-align: right;">처음 내용이 그려진 시점</th>
+<th style="text-align: right;">동작 가능한 DOM</th>
+<th style="text-align: right;">영상 메타데이터와 재생 준비</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>목차</td>
+<td style="text-align: right;">64ms (64–64)</td>
+<td style="text-align: right;">31ms (31–34)</td>
+<td style="text-align: right;">해당 없음</td>
+</tr>
+<tr>
+<td>온실 수강</td>
+<td style="text-align: right;">64ms (64–72)</td>
+<td style="text-align: right;">29ms (28–30)</td>
+<td style="text-align: right;">32ms (31–33)</td>
+</tr>
+</tbody>
+</table>
+<p>목차 첫 장면의 <code>putImageData</code> 호출을 별도로 셌습니다. 기본 설정에서 화면 안 550ms에 4회, 같은 장면을 화면 아래로 벗어나게 한 뒤 같은 시간에 0회였습니다. 움직임 줄이기를 켜면 처음 그린 그림은 남고, 화면 안과 밖에서 반복 호출이 각각 0회였습니다. 이 값은 장면 그리기 횟수입니다.</p></main></body></html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e6">
+  <title>범용 검증 · 픽셀 공방</title>
+  <link rel="stylesheet" href="kit.css">
+  <link rel="stylesheet" href="service.css">
+  <link rel="stylesheet" href="transfer.css">
+  <script defer src="px.js"></script>
+  <script defer src="kan.js"></script>
+  <script defer src="kit.js"></script>
+  <script defer src="transfer.js"></script>
+</head>
+<body class="service-page" data-world="dawn">
+  <a class="skip" href="#main">본문으로 이동</a>
+  <header class="service-masthead">
+    <div class="service-shell service-masthead-inner">
+      <a class="service-brand" href="index.html">
+        <svg viewBox="0 0 9 9" aria-hidden="true"><path d="M0 2h3v3H0zM0 6h3v3H0zM4 6h3v3H4z"/><path class="brand-light" d="M5 1h3v3H5z"/></svg>
+        <span>픽셀 공방</span>
+      </a>
+      <nav aria-label="공방 메뉴"><a href="catalog.html">수업 목차</a><a href="type.html">활자 실험</a></nav>
+    </div>
+  </header>
+  <main class="service-shell transfer-shell" id="main" tabindex="-1">
+    <nav class="switch" aria-label="범용 검증 화면">
+      <a href="#analytics" aria-current="page">데이터 분석</a><a href="#explore">콘텐츠 탐색</a>
+    </nav>
+    <section id="analytics-panel" aria-labelledby="analytics-title">
+      <header class="heading"><p class="folio">가상 도서관 · 2026년 11월</p><h1 class="service-display" id="analytics-title"><span class="sr">도서관 이용 기록</span><canvas aria-hidden="true" data-kan="도서관 이용 기록" data-size="l"></canvas><span class="service-display-fallback" aria-hidden="true">도서관 이용 기록</span></h1>
+        <p id="insight"></p></header>
+      <div class="controls">
+        <label class="field" for="period"><span>집계 기간</span>
+        <select id="period">
+          <option value="1">2026.11.23 – 11.29</option><option value="0">2026.11.16 – 11.22</option>
+        </select></label>
+        <fieldset class="choices"><legend>집계 항목</legend>
+          <label><input type="radio" name="metric" value="loans" checked><span>대출</span></label>
+          <label><input type="radio" name="metric" value="returns"><span>반납</span></label>
+        </fieldset>
+      </div>
+      <div class="data-grid">
+        <div class="total"><p id="total-label">주간 대출 합계</p><p><strong class="num" id="total">0</strong> 권</p>
+          <p id="peak"></p></div>
+        <table class="ledger"><caption>요일별 <span id="metric-name">대출</span></caption>
+          <thead><tr><th scope="col">날짜</th><th scope="col" class="bar-cell" aria-hidden="true"><span class="ticks" aria-hidden="true"><span>0</span><span>60</span><span>120</span></span></th><th scope="col">권수</th></tr></thead><tbody id="days"></tbody></table>
+      </div>
+      <p class="source">시각 비교용 가상 도서관 집계 · 단위는 권</p>
+    </section>
+    <section id="explore-panel" aria-labelledby="explore-title" hidden>
+      <header class="heading"><p class="folio">현장 기록 · 여섯 편</p><h1 class="service-display" id="explore-title"><span class="sr">도시 관찰 노트</span><canvas aria-hidden="true" data-kan="도시 관찰 노트" data-size="l"></canvas><span class="service-display-fallback" aria-hidden="true">도시 관찰 노트</span></h1>
+        <p>걷다가 만난 형태와 소리, 재료에 관한 짧은 현장 기록입니다.</p></header>
+      <div class="controls archive-controls">
+        <label class="field" for="search"><span>노트 찾기</span><input type="search" id="search" placeholder="제목 또는 내용 검색" autocomplete="off"></label>
+        <label class="field" for="subject"><span>주제</span><select id="subject"><option value="">전체 주제</option><option>형태</option><option>소리</option><option>재료</option></select></label>
+      </div>
+      <div class="archive-grid">
+        <section class="results" aria-labelledby="results-title">
+          <h2 id="results-title">목록 <small id="count"></small></h2>
+          <ul id="entries"></ul>
+          <div id="empty" hidden><p>일치하는 기록이 없습니다.</p><button id="reset" type="button">필터 초기화</button></div>
+        </section>
+        <article id="entry" tabindex="-1" aria-labelledby="entry-title">
+          <div class="entry-heading"><span class="sample" id="entry-mark" aria-hidden="true"></span><p id="entry-meta" class="folio"></p></div><h2 id="entry-title"></h2><div id="entry-text"></div>
+        </article>
+      </div>
+      <p class="source">시각 비교용 가상 관찰 노트 · 이 실험을 위해 작성한 글</p>
+    </section>
+    <p id="status" class="sr" role="status"></p>
+  </main>
+</body>
+</html>

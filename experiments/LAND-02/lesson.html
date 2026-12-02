@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>수강 · 픽셀 공방</title>
+  <link rel="preload" href="fonts/pretendard-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="kit.css">
+  <link rel="stylesheet" href="service.css">
+  <script src="glyphs.js" defer></script>
+  <script src="px.js" defer></script>
+  <script src="kan.js" defer></script>
+  <script src="scenes.js" defer></script>
+  <script src="kit.js" defer></script>
+  <script type="module" src="service-pages.js"></script>
+</head>
+<body class="service-page" data-page="lesson" data-world="dawn">
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="service-masthead">
+    <div class="service-shell service-masthead-inner">
+      <a class="service-brand" href="index.html">
+        <svg viewBox="0 0 9 9" aria-hidden="true"><path d="M0 2h3v3H0zM0 6h3v3H0zM4 6h3v3H4z"/><path class="brand-light" d="M5 1h3v3H5z"/></svg>
+        <span>픽셀 공방</span>
+      </a>
+      <nav aria-label="공방 메뉴">
+        <a href="catalog.html">수업 목차</a>
+        <a href="learning.html">내 학습</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="service-shell lesson-main" tabindex="-1">
+    <nav class="lesson-route-bar" aria-label="수업 이동">
+      <a class="more lesson-back" href="catalog.html"><i data-icon="back" aria-hidden="true"></i> 수업 목차</a>
+      <ol class="route lesson-route" id="lesson-route"></ol>
+    </nav>
+    <div class="lesson-grid" data-lesson-body hidden>
+      <section class="lesson-player" aria-label="강의 영상">
+        <div class="lesson-monitor" data-tone="deep">
+          <video class="stair" controls playsinline preload="metadata" tabindex="-1" aria-label="수업 영상">
+            <track kind="captions" label="한국어" srclang="ko">
+            이 브라우저에서는 영상을 재생할 수 없습니다.
+          </video>
+          <div class="lesson-preplay stair">
+            <div class="stage lesson-scene" aria-hidden="true"><canvas></canvas></div>
+            <div class="lesson-play-actions">
+              <button type="button" class="btn big lesson-play" disabled><span><i data-icon="play" aria-hidden="true"></i><span data-play-label>영상 재생</span></span></button>
+              <button type="button" class="more lesson-restart" hidden>처음부터</button>
+              <p class="video-loading" data-video-loading role="status">영상을 불러오는 중입니다.</p>
+              <div class="video-error" data-video-error hidden>
+                <p role="status">영상을 불러오지 못했습니다.</p>
+                <button type="button" class="more">다시 시도</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="lesson-captions" data-captions hidden>
+          <p data-cue></p>
+          <button class="seg" type="button" aria-pressed="true"><i data-icon="cc" aria-hidden="true"></i> 한국어 자막 <span aria-hidden="true">켜짐</span></button>
+        </div>
+      </section>
+      <section class="lesson-copy" aria-labelledby="lesson-title">
+        <p class="tag"><b data-lesson-number></b><span data-topic></span><span class="num" data-duration hidden></span></p>
+        <h1 id="lesson-title"></h1>
+        <p class="lesson-summary"></p>
+        <p class="lesson-practice"><strong>연습</strong><span></span></p>
+        <div class="lesson-completion">
+          <p class="lesson-completed" hidden><span class="state" data-state="done" aria-hidden="true"></span>완료됨</p>
+          <button type="button" class="more lesson-complete"><span><i data-icon="check" aria-hidden="true"></i><span data-complete-label>수업 완료로 표시</span></span></button>
+          <p class="completion-notice" role="status"></p>
+        </div>
+        <a class="more lesson-next"><span><i data-icon="right" aria-hidden="true"></i><span data-next-label></span></span></a>
+      </section>
+    </div>
+    <section class="lesson-missing" hidden>
+      <h1>수업을 찾을 수 없습니다</h1>
+      <p>목차에서 온실, 밤 기차, 골목 중 하나를 여세요.</p>
+      <a class="more" href="catalog.html">수업 목차로 돌아가기</a>
+    </section>
+  </main>
+  <noscript><p class="service-shell">수업과 학습 기록을 보려면 자바스크립트를 켜세요.</p></noscript>
+  <footer class="service-footer">
+    <div class="service-shell"><a href="index.html">픽셀 공방</a><span>픽셀 아트 무료 입문 클래스</span></div>
+  </footer>
+</body>
+</html>

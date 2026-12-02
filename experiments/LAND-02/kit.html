@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>공용 키트 견본 · 픽셀 공방</title>
+  <link rel="stylesheet" href="kit.css">
+  <script src="glyphs.js" defer></script><script src="px.js" defer></script>
+  <script src="kan.js" defer></script><script src="scenes.js" defer></script><script src="kit.js" defer></script>
+  <style>
+    .world { padding: clamp(28px, 4vw, 56px) clamp(20px, 6.6vw, 96px); background: var(--surface); color: var(--text); display: grid; gap: 28px; }
+    .row { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 32px; }
+    .stage { height: 220px; margin-inline: calc(clamp(20px, 6.6vw, 96px) * -1); }
+    .states { display: flex; gap: 24px; font-weight: 600; font-size: 14px; }
+    .states span { display: inline-flex; gap: 8px; align-items: center; }
+    .stop { display: flex; align-items: center; gap: 8px; height: 24px; }
+    .route small { display: block; font-size: 14px; font-weight: 600; margin-top: 6px; color: var(--muted); }
+    .route b { display: block; font-size: 17px; margin-top: 8px; }
+    @media (max-width: 600px) { .stage { height: 140px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="world" data-world="dawn">
+      <h1><span class="sr">공용 키트</span><canvas data-kan="공용 키트" data-accent="키"></canvas></h1>
+      <p>LAND-02 서비스 화면이 함께 쓰는 부품입니다. 아래 네 띠는 같은 마크업에 <code>data-world</code>만 바꾼 것입니다.</p>
+    </section>
+    <template id="t">
+      <h2><span class="sr"></span><canvas data-kan="" data-size="m"></canvas></h2>
+      <p class="tag"><b>2강</b><span>간격과 리듬</span><span class="num">0:43</span></p>
+      <p class="t-title">창문 간격으로 움직임 그리기</p>
+      <div class="row">
+        <a class="btn" href="#"><span><i data-icon="play"></i>이어서 보기 · 0:21</span></a>
+        <a class="btn small" href="#"><span><i data-icon="replay"></i>처음부터</span></a>
+        <a class="more" href="#"><i data-icon="back"></i>수업 목차</a>
+        <a class="more" href="#">다음 역 <i data-icon="right"></i></a>
+        <button class="seg" aria-pressed="true"><i data-icon="cc"></i>자막 켜짐</button>
+        <button class="seg" aria-pressed="false">자막 꺼짐</button>
+      </div>
+      <div class="row">
+        <b class="num xl">02</b><span class="num">1 / 3</span>
+        <span class="sw l" data-world="greenhouse"></span><span class="sw l" data-world="night-train"></span><span class="sw l" data-world="alley"></span><span class="sw" data-world="dawn"></span>
+        <p class="states"><span><i class="state" data-state="todo"></i>안 봄</span><span><i class="state" data-state="doing"></i>보는 중 · 0:21</span><span><i class="state" data-state="done"></i>완료</span></p>
+      </div>
+      <ol class="route train">
+        <li data-state="done"><a href="#"><span class="stop"><i class="state" data-state="done"></i><span class="num">01</span></span><b>유리 온실</b><small>완료</small></a></li>
+        <li data-state="doing"><a href="#" aria-current="step"><span class="stop"><i class="state" data-state="doing"></i><span class="num">02</span></span><b>밤 기차</b><small>보는 중 · 0:21</small></a></li>
+        <li data-state="todo"><a href="#"><span class="stop"><i class="state" data-state="todo"></i><span class="num">03</span></span><b>비 갠 골목</b><small>안 봄</small></a></li>
+      </ol>
+      <ol class="route">
+        <li data-state="done"><a href="#"><span class="stop"><i class="state" data-state="done"></i><span class="num">01</span></span><span class="sr">유리 온실</span></a></li>
+        <li data-state="doing"><a href="#" aria-current="step"><span class="stop"><i class="state" data-state="doing"></i><span class="num">02</span></span><span>밤 기차</span></a></li>
+        <li data-state="todo"><a href="#"><span class="stop"><i class="state" data-state="todo"></i><span class="num">03</span></span><span class="sr">비 갠 골목</span></a></li>
+      </ol>
+      <div class="stage"><canvas></canvas></div>
+    </template>
+    <section class="world" data-world="greenhouse" data-name="유리 온실"></section>
+    <section class="world" data-world="night-train" data-name="밤 기차"></section>
+    <section class="world" data-world="alley" data-name="비 갠 골목"></section>
+  </main>
+  <script>
+    addEventListener('DOMContentLoaded', () => {
+      for (const s of document.querySelectorAll('.world[data-name]')) {
+        s.append(document.getElementById('t').content.cloneNode(true));
+        s.querySelector('.sr').textContent = s.dataset.name; s.querySelector('canvas[data-kan]').dataset.kan = s.dataset.name;
+        s.querySelector('.stage').dataset.scene = s.dataset.world;
+      }
+      KIT.refresh();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8efdc">
+  <title>활자 실험 · 픽셀 공방</title>
+  <link rel="preload" href="fonts/pretendard-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="kit.css">
+  <link rel="stylesheet" href="type.css">
+  <script src="glyphs.js" defer></script><script src="px.js" defer></script>
+  <script src="kan.js" defer></script><script src="scenes.js" defer></script><script src="kit.js" defer></script>
+  <script src="type.js" defer></script>
+</head>
+<body data-world="paper">
+  <a class="skip" href="#same">본문으로 건너뛰기</a>
+  <header class="top wrap">
+    <a class="brand" href="index.html"><svg viewBox="0 0 9 9" aria-hidden="true"><path d="M0 2h3v3H0zM0 6h3v3H0zM4 6h3v3H4z"/><path class="lit" d="M5 1h3v3H5z"/></svg>픽셀 공방</a>
+    <nav aria-label="활자 실험 목차"><a href="#same">같은 문구</a><a href="#play">직접 조절</a><a href="#ladder">크기</a><a href="#jamo">자소</a><a href="#credit">출처</a></nav>
+  </header>
+
+  <main>
+    <section class="lead wrap">
+      <h1><span class="sr">칸으로 쓴 글자</span><canvas data-kan="칸으로 쓴 글자" data-accent="칸"></canvas></h1>
+      <p class="intro">화면 제목에 쓸 픽셀 글자를 두 가지로 만들어 같은 문구에 나란히 놓았습니다. 하나는 기존 글꼴 Galmuri11을 고유 크기 12px로 떠서 키운 것, 다른 하나는 이 실험에서 자소의 획 규칙부터 새로 그린 <b>칸 글자</b>입니다.</p>
+      <dl class="legend">
+        <div><dt><i class="key g"></i>Galmuri11 확대</dt><dd>12칸 높이의 비트맵을 정수 배로 키운다. 글자가 커질수록 한 칸도 같이 커진다.</dd></div>
+        <div><dt><i class="key k"></i>칸 글자</dt><dd>글자 상자와 획 굵기를 정하면 자소를 그 자리에서 조립한다. 같은 높이에 더 많은 칸을 쓸 수 있다.</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap" id="same" aria-labelledby="same-h">
+      <h2 id="same-h" class="t-title">같은 문구, 같은 높이</h2>
+      <p class="note">세 줄 모두 화면에서 글자 높이가 48px입니다. 위에서부터 Galmuri11 ×4, 칸 글자 가는 획(12칸 ×4), 칸 글자 굵은 획(16칸 ×3).</p>
+      <div id="same-list" class="rows"></div>
+    </section>
+
+    <section class="wrap" id="play" aria-labelledby="play-h">
+      <h2 id="play-h" class="t-title">공간과 획을 직접 조절하기</h2>
+      <p class="note">문구를 바꾸고 글자 상자, 획, 사이 간격을 움직여 보세요. 아래 줄은 같은 화면 높이에 맞춘 Galmuri11입니다.</p>
+      <form class="knobs" id="knobs" onsubmit="return false">
+        <label class="wide">문구 <input type="text" id="k-text" value="한 칸씩 그리는 픽셀 아트" maxlength="40" autocomplete="off"></label>
+        <label>글자 상자 높이 <output id="o-H"></output><input type="range" id="k-H" min="9" max="28" value="18"></label>
+        <label>너비 비율 <output id="o-W"></output><input type="range" id="k-W" min="60" max="110" step="5" value="85"></label>
+        <label>획 굵기 <output id="o-t"></output><input type="range" id="k-t" min="1" max="3" value="2"></label>
+        <label>글자 사이 <output id="o-track"></output><input type="range" id="k-track" min="0" max="5" value="2"></label>
+        <label>한 칸의 크기 <output id="o-cell"></output><input type="range" id="k-cell" min="1" max="8" value="3"></label>
+        <label class="check"><input type="checkbox" id="k-gap"> 칸 사이에 틈 두기</label>
+      </form>
+      <div class="bench" data-world="dawn">
+        <p class="who"><i class="key k"></i>칸 글자 <span id="play-read"></span></p>
+        <div class="scroll"><canvas id="play-kan" role="img" aria-label="조절한 값으로 그린 칸 글자"></canvas></div>
+        <p class="who"><i class="key g"></i>Galmuri11 <span id="play-read-g"></span></p>
+        <div class="scroll"><canvas id="play-gal" role="img" aria-label="같은 높이의 Galmuri11"></canvas></div>
+      </div>
+    </section>
+
+    <section class="wrap" id="ladder" aria-labelledby="ladder-h">
+      <h2 id="ladder-h" class="t-title">크기를 바꾸면</h2>
+      <p class="note">같은 문구를 화면 높이 24, 36, 48, 72px로 놓았습니다. 맨 아래는 읽는 글에 쓰는 Pretendard입니다.</p>
+      <div id="ladder-list" class="rows"></div>
+    </section>
+
+    <section class="wrap" id="jamo" aria-labelledby="jamo-h">
+      <h2 id="jamo-h" class="t-title">직접 그린 자소</h2>
+      <p class="note">초성 19, 중성 21, 종성 27과 영문 대문자, 숫자입니다. 닿소리마다 획 규칙 하나를 적고 놓이는 자리에 맞춰 늘이거나 줄입니다. 가는 획 13칸과 굵은 획 18칸으로 그렸습니다.</p>
+      <div id="jamo-list" class="rows"></div>
+    </section>
+
+    <section class="wrap verdict" aria-labelledby="verdict-h">
+      <h2 id="verdict-h" class="t-title">그래서 어디에 쓰나</h2>
+      <ol>
+        <li><b>화면 제목은 칸 글자 굵은 획.</b> 48px 이상에서 Galmuri11 확대는 한 칸이 4px을 넘어 풍경 그림(한 칸 3~4px)보다 거칠어집니다. 칸 글자는 그림과 같은 칸 크기를 유지한 채 커집니다.</li>
+        <li><b>숫자와 작은 표식은 Galmuri11 두 배(24px).</b> 12칸 안에서 손으로 다듬은 글꼴이 24px에서는 더 고르게 읽힙니다. 칸 글자는 높이 11칸 아래에서 ㄹ·ㅌ·ㅎ 받침이 뭉칩니다.</li>
+        <li><b>읽는 글은 Pretendard.</b> 문장, 라벨, 자막에는 픽셀 글자를 쓰지 않습니다.</li>
+        <li><b>칸 글자의 남은 문제.</b> ㅅ·ㅈ·ㅊ의 사선은 굵은 획에서 계단이 두꺼워집니다. 쌍자음과 겹받침은 자리가 좁으면 획을 한 칸 덜어 내어, 굵은 제목 안에서 그 낱자만 가늘게 보입니다(찍, 씩, 닭). 낱자마다 손으로 고친 글꼴이 아니라 규칙으로 조립한 레터링이어서 제목처럼 짧은 문구에만 씁니다.</li>
+      </ol>
+    </section>
+
+    <section class="wrap credit" id="credit" aria-labelledby="credit-h">
+      <h2 id="credit-h" class="t-title">출처와 사용 조건</h2>
+      <dl>
+        <div><dt>Galmuri11</dt><dd>Copyright © 2019–2025 Lee Minseo. SIL Open Font License 1.1. 함께 넣은 <a href="fonts/licenses/galmuri.txt">라이선스 전문</a>에는 예약 글꼴 이름(Reserved Font Name) 선언이 없습니다. 이 실험은 원본 woff2를 고치지 않고 웹폰트로 싣고, 제목용으로 12px 비트맵을 떠서(<code>glyphs.js</code>) 캔버스에 키워 그립니다. 글꼴 파일로 다시 배포하거나 이름을 바꿔 내놓지 않습니다.</dd></div>
+        <div><dt>Pretendard</dt><dd>Copyright © 2021 Kil Hyung-jin. SIL Open Font License 1.1. 예약 글꼴 이름은 'Pretendard'이고, 바탕이 된 글꼴의 예약 이름 'Source', 'Inter', 'M PLUS 1'도 <a href="fonts/licenses/pretendard.txt">라이선스 전문</a>에 적혀 있습니다. 원본 가변 글꼴을 고치지 않고 씁니다.</dd></div>
+        <div><dt>칸 글자</dt><dd>이 저장소의 <code>kan.js</code>에서 자소별 획 규칙으로 새로 그렸습니다. 다른 글꼴의 윤곽이나 비트맵을 가져오지 않았고, 위 글꼴들의 이름을 쓰지 않습니다. 글꼴 파일이 아니라 캔버스에 그리는 레터링이며, 화면 낭독기에는 같은 문구의 숨은 글이 읽힙니다.</dd></div>
+      </dl>
+      <p class="fine">LAND-02 연구판 · <a href="index.html">랜딩</a> · <a href="catalog.html">수업 목차</a> · <a href="learning.html">내 학습</a> · <a href="kit.html">공용 키트 견본</a></p>
+    </section>
+  </main>
+</body>
+</html>

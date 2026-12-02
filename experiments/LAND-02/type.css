@@ -1,0 +1,60 @@
+/* type.css — 활자 실험 지면 */
+:root { --pad: clamp(20px, 6.6vw, 96px); }
+.wrap { padding-inline: var(--pad); max-width: 1500px; margin-inline: auto; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; padding-block: 20px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 800; text-decoration: none; }
+.brand svg { width: 18px; height: 18px; fill: currentColor; shape-rendering: crispEdges; }
+.brand .lit { fill: var(--w3); }
+.top nav { display: flex; flex-wrap: wrap; gap: 0 20px; font-weight: 600; font-size: 14px; }
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: var(--muted); }
+.top nav a:hover { color: var(--text); }
+.lead { padding-block: clamp(28px, 5vw, 72px) clamp(32px, 5vw, 64px); }
+.lead h1 canvas { color: var(--text); --light: var(--w3); }
+.intro { max-width: 34em; margin-top: 28px; font-size: clamp(17px, 1.4vw, 20px); text-wrap: pretty; }
+.legend { display: grid; grid-template-columns: repeat(2, minmax(0, 26em)); gap: 16px 48px; margin-top: 28px; }
+.legend dt, .who { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; }
+.legend dd { font-size: 15px; line-height: 1.65; color: var(--muted); margin-top: 4px; }
+.key { display: inline-block; width: 12px; height: 12px; background: var(--w2); }
+.key.k { background: var(--w3); }
+.key.p { background: none; box-shadow: inset 0 0 0 2px currentColor; }
+main > section + section { padding-block: clamp(36px, 5vw, 72px); box-shadow: inset 0 1px 0 var(--hair); }
+.note { max-width: 40em; margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.65; }
+.rows { display: grid; gap: 28px; margin-top: 32px; }
+.set { display: grid; gap: 14px; }
+.set + .set { padding-top: 28px; box-shadow: inset 0 1px 0 var(--hair); }
+.line { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); align-items: center; gap: 16px; }
+.line .who { font-weight: 600; color: var(--muted); }
+.line .who small { display: block; font-size: 13px; font-weight: 500; }
+.scroll { overflow-x: auto; overflow-y: hidden; padding-block: 2px; min-width: 0; }
+.line > * { min-width: 0; }
+main { overflow-x: clip; }
+.scroll canvas { max-width: none; }
+.pret { font-weight: 850; letter-spacing: -0.035em; white-space: nowrap; line-height: 1.1; }
+.knobs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 28px; margin-top: 28px; max-width: 900px; font-weight: 600; font-size: 14px; }
+.knobs label { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 8px; }
+.knobs .wide { grid-column: 1 / -1; grid-template-columns: auto 1fr; gap: 12px; }
+.knobs output { font: 400 12px/16px var(--pixf); color: var(--muted); }
+.knobs input[type="range"] { grid-column: 1 / -1; width: 100%; height: 28px; margin: 0; accent-color: var(--w3); }
+.knobs input[type="text"] { min-height: 44px; padding: 8px 12px; font: inherit; font-weight: 500; font-size: 16px; color: var(--text); background: var(--raise); border: 0; box-shadow: inset 0 -3px 0 var(--text); border-radius: 0; }
+.knobs .check { display: flex; gap: 8px; min-height: 44px; }
+.knobs .check input { width: 18px; height: 18px; accent-color: var(--w3); }
+.bench { margin-top: 24px; padding: 24px clamp(16px, 3vw, 36px) 28px; background: var(--surface); color: var(--text); display: grid; gap: 12px; }
+.bench .who { color: var(--muted); }
+.bench .who span { font-weight: 500; }
+.bench .who + .scroll + .who { margin-top: 16px; }
+.bench .key { background: #9d8fd0; }
+.bench .key.k { background: var(--light); }
+.verdict ol { display: grid; gap: 16px; margin-top: 24px; max-width: 44em; counter-reset: v; }
+.verdict li { position: relative; padding-left: 44px; counter-increment: v; }
+.verdict li::before { content: counter(v); position: absolute; left: 0; top: 2px; font: 700 24px/24px var(--pixf); color: var(--w3); }
+.credit dl { display: grid; gap: 20px; margin-top: 24px; max-width: 46em; }
+.credit dt { font-weight: 800; }
+.credit dd { font-size: 15px; line-height: 1.7; color: var(--muted); margin-top: 2px; }
+code { font: 400 12px/1 var(--pixf); background: var(--raise); padding: 3px 5px; }
+.fine { margin-top: 32px; font-size: 14px; color: var(--muted); padding-bottom: 40px; }
+@media (max-width: 760px) {
+  .legend { grid-template-columns: minmax(0, 1fr); }
+  .line { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .line .who small { display: inline; margin-left: 6px; }
+  .knobs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+}

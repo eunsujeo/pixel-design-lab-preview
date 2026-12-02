@@ -1,0 +1,182 @@
+/* kit.css — 픽셀 공방 공용 키트 (LAND-02)
+   두 해상도: 그림·화면 제목·숫자·상태 기호는 '칸', 읽는 글은 Pretendard.
+   --light 는 한 화면에서 지금 할 행동 하나와 현재 위치에만 쓴다. */
+
+@font-face { font-family: "LAND Pretendard"; src: url("fonts/pretendard-variable.woff2") format("woff2"); font-weight: 45 930; font-display: swap; }
+@font-face { font-family: "LAND Galmuri"; src: url("fonts/galmuri11.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "LAND Galmuri"; src: url("fonts/galmuri11-bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+:root {
+  --ink: #120f2e;
+  --cream: #f8efdc;
+  --u: 4px;                       /* 화면 픽셀 한 칸 */
+  --sans: "LAND Pretendard", "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --pixf: "LAND Galmuri", "Galmuri11", ui-monospace, monospace;
+  --step: steps(4, end);
+}
+@media (max-width: 600px) { :root { --u: 3px; } }
+
+/* ───────── 수업 세계: 네 색과 그 위에서 쓰는 글·행동색 ───────── */
+:root, [data-world="dawn"] {
+  --w1: #19143f; --w2: #6b2d78; --w3: #de6a59; --w4: #fbd883;
+  --surface: #0f0c29; --raise: #1c1740; --hair: #3d3175; --text: #f8efdc; --muted: #b7a9e6;
+  --light: #ffc95c; --on-light: #120f2e; --btn-shadow: #7a3a12;
+}
+[data-world="greenhouse"] {
+  --w1: #12291f; --w2: #2e6a44; --w3: #62ab52; --w4: #cdea6e;
+  --surface: #eef0d2; --raise: #e0e5ba; --hair: #b9c78c; --text: #12291f; --muted: #46633a;
+  --light: #12291f; --on-light: #cdea6e; --btn-shadow: #62ab52;
+}
+[data-world="night-train"] {
+  --w1: #281a5a; --w2: #6b2d78; --w3: #e8735a; --w4: #ffc95c;
+  --surface: #100d28; --raise: #1c1740; --hair: #3d3175; --text: #f8efdc; --muted: #b9aee0;
+  --light: #ffc95c; --on-light: #2b1838; --btn-shadow: #7a3a12;
+}
+[data-world="alley"] {
+  --w1: #16273d; --w2: #3d6f8c; --w3: #44e0d0; --w4: #ff5c9d;
+  --surface: #0b1626; --raise: #16273d; --hair: #2c4560; --text: #e4eef8; --muted: #9db4cc;
+  --light: #ff5c9d; --on-light: #0b1626; --btn-shadow: #7b1d4a;
+}
+
+[data-world="paper"] {
+  --w1: #120f2e; --w2: #6a5f85; --w3: #e8735a; --w4: #ffc95c;
+  --surface: #f8efdc; --raise: #eadcc0; --hair: #cbbd9f; --text: #120f2e; --muted: #645a80;
+  --light: #120f2e; --on-light: #ffc95c; --btn-shadow: #e8735a;
+}
+/* 밝은 세계 안의 어두운 자리(영상 틀, 장면 띠 위): 그 안에서는 글과 행동색이 뒤집힌다 */
+[data-world="greenhouse"][data-tone="deep"], [data-world="greenhouse"] [data-tone="deep"] {
+  --surface: #12291f; --raise: #1d3d2c; --hair: #2e6a44; --text: #eef0d2; --muted: #a9c48a;
+  --light: #cdea6e; --on-light: #12291f; --btn-shadow: #2e6a44;
+}
+[data-tone="deep"] { color: var(--text); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--surface); color: var(--text);
+  font: 400 17px/1.75 var(--sans); word-break: keep-all; overflow-wrap: anywhere;
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+@media (max-width: 600px) { body { font-size: 16px; } }
+h1, h2, h3, p, ol, ul, dl, dd, figure { margin: 0; }
+ol, ul { padding: 0; list-style: none; }
+a { color: inherit; }
+button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; }
+canvas { display: block; image-rendering: pixelated; }
+[hidden] { display: none !important; }
+.sr, .skip:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip:focus { position: fixed; z-index: 99; left: 16px; top: 16px; padding: 10px 14px; background: var(--light); color: var(--on-light); font-weight: 700; }
+:focus-visible { outline: 2px solid var(--light); outline-offset: 4px; }
+
+/* ───────── 활자 역할 ───────── */
+.t-title { font-weight: 850; letter-spacing: -0.035em; font-size: clamp(28px, 2.8vw, 40px); line-height: 1.14; text-wrap: balance; }
+.t-label { font-weight: 600; font-size: 14px; line-height: 1.4; }
+canvas[data-kan] { max-width: 100%; }
+/* 픽셀 숫자: 고유 크기 12px의 두 배·네 배로만 쓴다 */
+.num { font: 700 24px/24px var(--pixf); letter-spacing: 0; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.num.xl { font-size: 48px; line-height: 48px; }
+
+/* 아이콘: 칸 비트맵 → SVG */
+i[data-icon] { display: inline-block; vertical-align: -0.12em; line-height: 0; flex: none; }
+i[data-icon] svg { display: block; width: 14px; height: 14px; fill: currentColor; shape-rendering: crispEdges; }
+
+/* 장면 띠 · 망점 전환 */
+.stage { position: relative; overflow: hidden; background: var(--w1); }
+.stage > canvas { position: absolute; left: 0; top: 0; }
+.dither { position: relative; height: calc(var(--u) * 36); overflow: hidden; margin-block: -1px; }
+.dither canvas { position: absolute; left: 0; top: 0; }
+
+/* 계단 모서리 */
+.btn > span, .seg, .tag b, .stair {
+  --c1: var(--u); --c2: calc(var(--u) * 2);
+  clip-path: polygon(0 var(--c2), var(--c1) var(--c2), var(--c1) var(--c1), var(--c2) var(--c1), var(--c2) 0,
+    calc(100% - var(--c2)) 0, calc(100% - var(--c2)) var(--c1), calc(100% - var(--c1)) var(--c1), calc(100% - var(--c1)) var(--c2), 100% var(--c2),
+    100% calc(100% - var(--c2)), calc(100% - var(--c1)) calc(100% - var(--c2)), calc(100% - var(--c1)) calc(100% - var(--c1)), calc(100% - var(--c2)) calc(100% - var(--c1)), calc(100% - var(--c2)) 100%,
+    var(--c2) 100%, var(--c2) calc(100% - var(--c1)), var(--c1) calc(100% - var(--c1)), var(--c1) calc(100% - var(--c2)), 0 calc(100% - var(--c2)));
+}
+.tag b, .seg { --c1: 2px; --c2: 2px; }
+
+/* ───────── 주 행동: 빛 한 칸 ───────── */
+.btn { display: inline-block; text-decoration: none; min-height: 0; filter: drop-shadow(0 var(--u) 0 var(--btn-shadow)); transition: transform .12s var(--step), filter .12s var(--step); }
+.btn > span { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 12px 26px 12px 20px; background: var(--light); color: var(--on-light); font-weight: 800; font-size: 17px; line-height: 1.3; letter-spacing: -0.01em; white-space: nowrap; transition: background .3s var(--step); }
+.btn > span > span { display: contents; }
+.btn i[data-icon] svg { width: 18px; height: 18px; }
+.btn:hover { transform: translateY(calc(var(--u) * -1)); filter: drop-shadow(0 calc(var(--u) * 2) 0 var(--btn-shadow)); }
+.btn:active { transform: translateY(var(--u)); filter: drop-shadow(0 0 0 var(--btn-shadow)); }
+.btn:disabled, .btn[aria-disabled="true"] { filter: none; transform: none; cursor: default; }
+.btn:disabled > span, .btn[aria-disabled="true"] > span { background: var(--raise); color: var(--muted); }
+.btn.big > span { min-height: 64px; padding: 16px 34px 16px 26px; font-size: 20px; }
+.btn.small > span { min-height: 44px; padding: 8px 16px 8px 12px; font-size: 15px; gap: 8px; }
+.btn.small i[data-icon] svg { width: 14px; height: 14px; }
+
+/* 보조 행동: 밑줄 링크 */
+.more { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 700; font-size: 16px; line-height: 1.3; text-decoration: none; color: inherit;
+  background: linear-gradient(var(--line, var(--muted)), var(--line, var(--muted))) 0 calc(50% + .92em) / 100% 3px no-repeat; transition: gap .16s var(--step); }
+.more > span { display: inline-flex; align-items: center; gap: 10px; }
+.more > span > span { display: contents; }
+.more:hover { gap: 16px; --line: currentColor; }
+
+/* 꼬리표 */
+.tag { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 0; font-weight: 600; font-size: 14px; line-height: 1.4; }
+.tag b { font-weight: 800; background: var(--text); color: var(--surface); padding: 3px 9px; }
+.tag > * + *::before { content: ""; display: inline-block; width: 4px; height: 4px; background: currentColor; margin: 0 10px; vertical-align: 3px; opacity: .5; }
+.tag > .sw + *::before { content: none; }
+.tag > .sw { margin-right: 10px; }
+.tag .num { font-weight: 400; }
+.tag .num::before { vertical-align: 6px; }
+
+/* 둘 중 하나 */
+.seg { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 14px; font-weight: 600; font-size: 14px; line-height: 1.3; background: var(--raise); color: var(--muted); transition: background .16s var(--step), color .16s var(--step); }
+.seg:hover { color: var(--text); }
+.seg[aria-pressed="true"], .seg[aria-checked="true"] { background: var(--text); color: var(--surface); }
+
+/* ───────── 상태는 모양으로: 빈 칸 · 반 칸 · 찬 칸 ───────── */
+.state { display: inline-block; flex: none; width: 16px; height: 16px; vertical-align: -2px; box-shadow: inset 0 0 0 2px currentColor; }
+.state[data-state="doing"] { background: linear-gradient(currentColor, currentColor) 0 100% / 100% 50% no-repeat; }
+.state[data-state="done"] { background: currentColor; }
+.state[data-state="todo"] { opacity: .62; }
+
+/* 팔레트 견본: 2×2칸 */
+.sw { display: inline-block; flex: none; width: 16px; height: 16px; vertical-align: -2px;
+  background: linear-gradient(90deg, var(--w1) 50%, var(--w2) 0) 0 0 / 100% 50% no-repeat, linear-gradient(90deg, var(--w3) 50%, var(--w4) 0) 0 100% / 100% 50% no-repeat;
+  outline: 1px solid color-mix(in srgb, currentColor 34%, transparent); }
+.sw.l { width: 24px; height: 24px; }
+
+/* ───────── 노선: 역 셋과 잇는 선 ─────────
+   li > a 의 첫 자식이 역 표식(.state + 번호)이다. 지난 구간은 찬 선, 남은 구간은 점선.
+   .route        한 줄 노선. 선은 글자 옆의 남는 자리에만 놓여 글자와 겹치지 않는다.
+   .route.train  큰 노선. 역 이름·상태는 표식 아래에 쌓이고 현재 역 위에 기차가 선다.
+   .route.v      세로 노선. */
+.route { --stop: 16px; --rail-y: 12px; --rail: 4px; display: flex; position: relative; min-width: 0; }
+.route > li { position: relative; display: flex; align-items: flex-start; flex: 1 1 auto; min-width: 0; }
+.route > li:last-child { flex: 0 0 auto; }
+.route > li > a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; position: relative; text-decoration: none; white-space: nowrap; }
+.route > li > a > :first-child { display: inline-flex; align-items: center; gap: 8px; flex: none; }
+.route > li:not(:last-child)::after { content: ""; flex: 1 1 0; min-width: 12px; height: var(--rail); margin: calc(22px - var(--rail) / 2) 10px 0;
+  background: repeating-linear-gradient(90deg, var(--muted) 0 var(--rail), transparent 0 calc(var(--rail) * 2)); }
+.route > li[data-state="done"]:not(:last-child)::after { background: currentColor; }
+.route [aria-current="step"] .state { color: var(--light); box-shadow: inset 0 0 0 2px var(--light), 0 0 0 2px var(--surface), 0 0 0 4px var(--light); }
+.route [aria-current="step"] { font-weight: 700; }
+
+.route.train { --lead: calc(var(--stop) + 46px); padding-top: 24px; }   /* --lead: 표식과 번호가 차지하는 폭. 선은 그 뒤에서 시작한다 */
+.route.train > li { display: block; flex: 1 1 0; }
+.route.train > li:last-child { flex: 0 1 auto; }
+.route.train > li > a { display: block; white-space: normal; }
+.route.train > li:not(:last-child)::after { position: absolute; left: var(--lead); right: 10px; top: calc(var(--rail-y) - var(--rail) / 2); margin: 0; pointer-events: none; }
+.route.train > li > a[aria-current="step"]::before { content: ""; position: absolute; left: -4px; top: calc(var(--rail-y) - 32px); width: 36px; height: 14px; background: var(--light);
+  -webkit-mask: var(--train) 0 0 / 100% 100% no-repeat; mask: var(--train) 0 0 / 100% 100% no-repeat; }
+.route { --train: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 7' shape-rendering='crispEdges'%3E%3Cpath d='M1 0h13v1h1v1h1v1h1v2H0V1h1zM3 2v2h2V2zM7 2v2h2V2zM11 2v2h2V2zM2 6h3v1H2zM11 6h3v1h-3z' fill-rule='evenodd'/%3E%3C/svg%3E"); }
+
+.route.v { flex-direction: column; padding-top: 0; }
+.route.v > li, .route.v > li:last-child { display: block; flex: none; padding-bottom: 20px; }
+.route.v > li:last-child { padding-bottom: 0; }
+.route.v > li > a { display: block; white-space: normal; }
+.route.v > li:not(:last-child)::after { position: absolute; left: calc(var(--stop) / 2 - var(--rail) / 2); right: auto; width: var(--rail); min-width: 0; top: calc(var(--rail-y) + var(--stop) / 2 + 6px); bottom: calc(6px - var(--rail-y) + var(--stop) / 2); height: auto; margin: 0;
+  background: repeating-linear-gradient(180deg, var(--muted) 0 var(--rail), transparent 0 calc(var(--rail) * 2)); }
+.route.v > li[data-state="done"]:not(:last-child)::after { background: currentColor; }
+.route.v.train > li > a[aria-current="step"]::before { left: auto; right: 0; top: calc(var(--rail-y) - 7px); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0s !important; animation: none !important; }
+}
