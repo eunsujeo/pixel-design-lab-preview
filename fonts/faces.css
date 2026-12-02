@@ -1,0 +1,30 @@
+@font-face {
+  font-family: "Lab Galmuri11";
+  src: url("galmuri11.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lab Galmuri11";
+  src: url("galmuri11-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lab Geist Pixel";
+  src: url("geist-pixel-square.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lab Pixelify";
+  src: url("pixelify-sans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lab Pretendard";
+  src: url("pretendard-variable.woff2") format("woff2");
+  font-weight: 45 930;
+  font-display: swap;
+}

@@ -1,0 +1,49 @@
+/* The academy and the specimens use the same tokens and role rules. */
+:root {
+  --type-original-display-size: clamp(3.2rem, 5.25vw, 5.2rem);
+  --type-original-plate-size: clamp(1.08rem, 1.59vw, 1.4rem);
+  --type-original-wordmark-size: 1.24rem;
+  --type-original-copy-size: clamp(1rem, 1.28vw, 1.19rem);
+  --type-original-section-size: clamp(2.2rem, 4.2vw, 3.65rem);
+}
+
+[data-workshop-type] {
+  --type-section-size: clamp(1.2rem, calc(var(--type-heading-size) * .73), 2.9rem);
+  --type-card-size: clamp(1rem, calc(var(--type-heading-size) * .50), 1.875rem);
+  --type-wordmark-size: clamp(.95rem, calc(var(--type-heading-size) * .45), 1.25rem);
+  font-synthesis: none;
+}
+[data-workshop-type] :is([data-type-role="heading"], [data-type-role="section"], [data-type-role="card"], [data-type-role="wordmark"]) {
+  font-family: var(--type-heading-family);
+  font-weight: var(--type-heading-weight);
+  letter-spacing: var(--type-heading-spacing);
+  line-height: var(--type-heading-leading);
+}
+[data-workshop-type] [data-type-role="heading"] { font-size: var(--type-heading-size); }
+[data-workshop-type] [data-type-role="section"] { font-size: var(--type-section-size); }
+[data-workshop-type] [data-type-role="card"] { font-size: var(--type-card-size); }
+[data-workshop-type] [data-type-role="wordmark"] { font-size: var(--type-wordmark-size); }
+[data-workshop-type] [data-type-role="body"] {
+  font-family: var(--type-body-family);
+  font-size: var(--type-body-size);
+  font-weight: var(--type-body-weight);
+  letter-spacing: var(--type-body-spacing);
+  line-height: var(--type-body-leading);
+}
+[data-workshop-type] [data-type-role] {
+  min-inline-size: 0;
+  white-space: normal;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 58rem) {
+  :root { --type-original-display-size: clamp(2.9rem, 6.05vw, 4.65rem); }
+}
+@media (max-width: 43rem) {
+  :root {
+    --type-original-display-size: clamp(2.75rem, 11.8vw, 4.3rem);
+    --type-original-plate-size: 1.22rem;
+    --type-original-wordmark-size: 1.14rem;
+  }
+}

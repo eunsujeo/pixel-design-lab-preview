@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko" data-typography-site>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e7">
+  <meta name="description" content="색, 간격, 빛의 반사를 세 영상 수업으로 익히는 무료 픽셀 아트 입문 클래스.">
+  <title>픽셀 공방 · 픽셀 아트 입문</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="typography-roles.css">
+  <link rel="stylesheet" href="fonts/faces.css">
+  <script src="typography-settings.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-type-role="body">
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a href="#home" class="wordmark" data-type-role="wordmark"><span class="mark" aria-hidden="true"></span>픽셀 공방</a>
+      <nav aria-label="공방 메뉴">
+        <a href="#home" data-nav="home" data-type-role="body">홈</a>
+        <a href="#curriculum" data-nav="curriculum" data-type-role="body">강의 목록</a>
+        <a href="#learning" data-nav="learning" data-type-role="body">내 학습</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="course">
+      <section class="hero wrap" id="home" aria-labelledby="home-title">
+        <div class="hero-copy">
+          <p class="eyebrow" data-type-role="body"><span class="pixel-dot" aria-hidden="true"></span> 무료 입문 클래스</p>
+          <h1 id="home-title" data-type-role="heading" tabindex="-1">한 칸씩 그리는<br>픽셀 아트<span>.</span></h1>
+          <p class="hero-description" data-type-role="body">네 가지 녹색의 온실, 불 켜진 밤 기차, 비 갠 골목. 세 장면을 그리며 작은 픽셀로 깊이와 움직임, 빛을 표현하는 법을 배웁니다.</p>
+          <div class="hero-actions">
+            <a id="start-course" data-type-role="body" class="button button-primary" href="#lesson/greenhouse">강의 시작하기 <span aria-hidden="true">↗</span></a>
+            <a class="inline-link" data-type-role="body" href="#curriculum">수업 목차 <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <figure class="studio">
+          <div class="studio-frame">
+            <img src="media/studio.webp" width="1400" height="933" fetchpriority="high" alt="해 질 무렵, 초록 잎의 픽셀 그림을 띄운 모니터가 놓인 작업실">
+          </div>
+        </figure>
+      </section>
+
+      <section class="curriculum wrap" id="curriculum" aria-labelledby="curriculum-title">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow" data-type-role="body"><span class="pixel-dot" aria-hidden="true"></span> 픽셀 아트 입문</p>
+            <h2 id="curriculum-title" data-type-role="section" tabindex="-1">수업 목차</h2>
+          </div>
+          <p>작품 한 장에 표현 기법 하나를 익힙니다.</p>
+        </div>
+        <ol class="plates" id="plates">
+          <li>
+            <a class="plate" href="#lesson/greenhouse">
+              <img src="media/greenhouse.png" width="320" height="170" alt="초록 잎이 겹쳐 보이는 유리 온실">
+              <span class="plate-meta"><span data-type-role="body">01</span><span>색과 명도</span><span class="plate-status" data-plate="greenhouse" hidden>완료</span></span>
+              <h3 data-type-role="card">네 가지 녹색으로 깊이 만들기</h3>
+              <span class="plate-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="plate" href="#lesson/night-train">
+              <img src="media/night-train.png" width="320" height="170" alt="달빛 아래 창문이 밝혀진 밤 기차">
+              <span class="plate-meta"><span data-type-role="body">02</span><span>간격과 리듬</span><span class="plate-status" data-plate="night-train" hidden>완료</span></span>
+              <h3 data-type-role="card">창문 간격으로 움직임 그리기</h3>
+              <span class="plate-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="plate" href="#lesson/alley">
+              <img src="media/alley.png" width="320" height="170" alt="간판 불빛이 물웅덩이에 비치는 골목">
+              <span class="plate-meta"><span data-type-role="body">03</span><span>빛과 반사</span><span class="plate-status" data-plate="alley" hidden>완료</span></span>
+              <h3 data-type-role="card">반사로 젖은 골목 그리기</h3>
+              <span class="plate-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ol>
+      </section>
+    </div>
+    <div id="learning-view" hidden></div>
+    <div id="lesson-view" hidden></div>
+    <noscript><p class="wrap noscript">공방에서 영상을 재생하고 학습 기록을 저장하려면 자바스크립트를 켜세요.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a href="#home" class="wordmark" data-type-role="wordmark"><span class="mark" aria-hidden="true"></span>픽셀 공방</a>
+      <div class="footer-links"><span data-type-role="body">픽셀 아트 무료 입문 클래스</span><a href="typography.html" data-type-role="body">타이포그래피 실험 <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </footer>
+</body>
+</html>
