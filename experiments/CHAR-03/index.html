@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="사용자 원본과 새 SD 시안의 정면, 측면, 표정, 원본 픽셀 크기를 비교하는 캐릭터 디자인 시트.">
+  <title>캐릭터 디자인 시트 · Personal Pixel Design Lab</title>
+  <link rel="stylesheet" href="sheet.css">
+  <script src="sheet.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#comparison">원본 비교로 건너뛰기</a>
+  <header class="masthead shell">
+    <a class="lab" href="#top"><span aria-hidden="true"></span> Personal Pixel Design Lab</a>
+    <nav aria-label="시트 안에서 이동">
+      <a href="#comparison">원본 비교</a><a href="#expressions">표정</a><a href="#resolutions">크기</a>
+    </nav>
+  </header>
+
+  <main class="shell" id="top">
+    <div class="intro">
+      <p class="folio">CHAR-03 · Character Design Sheet</p>
+      <h1>캐릭터 디자인 시트</h1>
+      <p class="lede">사용자가 승인한 원본과 새 SD 전신 시안의 윤곽, 표정, 픽셀 크기를 비교합니다.</p>
+    </div>
+
+    <section id="comparison" tabindex="-1" aria-labelledby="comparison-title" data-board data-tone="light">
+      <div class="section-head">
+        <h2 id="comparison-title">원본과 SD 시안</h2>
+        <div class="surface-controls">
+          <fieldset class="surface-options">
+            <legend class="sr">SD 비교 바탕</legend>
+            <label><input type="radio" name="tone" value="light" checked><span>밝은 바탕</span></label>
+            <label><input type="radio" name="tone" value="dark"><span>어두운 바탕</span></label>
+          </fieldset>
+          <label class="grid-option"><input id="show-grid" type="checkbox"> 픽셀 그리드</label>
+        </div>
+      </div>
+
+      <div class="comparison">
+        <figure class="source-plate">
+          <figcaption><strong>사용자 원본</strong><span>원본 승인</span></figcaption>
+          <div class="source-picture">
+            <img src="../../references/character-original.png" width="1254" height="1254" alt="파란 바탕의 상반신 픽셀 초상화. 검은 단발과 비대칭 앞머리, 남색 집업과 흰 어깨선이 보인다.">
+          </div>
+        </figure>
+        <figure class="sd-plate">
+          <figcaption>
+            <strong id="sd-plate-type">새 SD 전신</strong><span>원화 승인 대기</span>
+          </figcaption>
+          <div id="main-plate" class="sprite-plate hero-plate">
+            <p class="sprite-note">SD 원화를 준비하고 있습니다.</p>
+          </div>
+        </figure>
+      </div>
+
+      <div class="inspection">
+        <fieldset class="inspection-set">
+          <legend>전신 시점 · 기본 얼굴</legend>
+          <label><input type="radio" name="view" value="front" checked><span>정면</span></label>
+          <label><input type="radio" name="view" value="side"><span>오른측면</span></label>
+          <label><input type="radio" name="view" value="three-quarter"><span>3/4</span></label>
+          <label><input type="radio" name="view" value="neutral"><span>기본 얼굴</span></label>
+        </fieldset>
+        <fieldset class="inspection-set">
+          <legend>원도 크기</legend>
+          <label><input type="radio" name="size" value="32"><span>32px</span></label>
+          <label><input type="radio" name="size" value="48"><span>48px</span></label>
+          <label><input type="radio" name="size" value="64" checked><span>64px</span></label>
+          <label><input type="radio" name="size" value="128"><span>128px</span></label>
+        </fieldset>
+        <p id="plate-caption" class="plate-caption" role="status">정면 · 64 × 64px</p>
+      </div>
+
+      <dl class="design-notes">
+        <div><dt>원본에서 이어받은 특징</dt><dd>검은 단발과 비대칭 앞머리, 남색 집업과 흰 어깨선</dd></div>
+        <div><dt>SD에서 새로 제안한 부분</dt><dd>전신 비례와 방향별 실루엣, 하의와 신발</dd></div>
+      </dl>
+    </section>
+
+    <section id="expressions" tabindex="-1" aria-labelledby="expression-title" data-board data-tone="light">
+      <div class="section-head">
+        <h2 id="expression-title">표정</h2>
+        <p class="section-detail" id="expression-size">64 × 64px 원도</p>
+      </div>
+      <ul class="expressions" id="expression-plates"></ul>
+    </section>
+
+    <section id="resolutions" tabindex="-1" aria-labelledby="size-title" data-board data-tone="light">
+      <div class="section-head">
+        <h2 id="size-title">원도와 정수 확대</h2>
+        <p class="section-detail" id="size-view">정면 · 32 / 48 / 64 / 128px</p>
+      </div>
+      <p class="comparison-note">선택한 그림을 1배와 정수 배율로 나란히 봅니다. 그리드는 확대 도판에 표시됩니다.</p>
+      <ul class="resolutions" id="resolution-plates"></ul>
+    </section>
+  </main>
+</body>
+</html>
