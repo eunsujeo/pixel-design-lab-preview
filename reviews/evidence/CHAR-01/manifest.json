@@ -1,0 +1,1367 @@
+{
+  "browser": "146.0.7680.165",
+  "deviceScaleFactor": 1,
+  "method": "Fresh light-theme contexts at 1440×900 / 390×844 with reduced motion. Full PNG ink compared to opaque source sprite pixels. Character plates use CHAR.pose at native 64px and the midpoint pose of each Design Sheet expression option. Native 32/48/64 front rasters appear at 1× and at the same 192px display height. Motion plates show every native 48px frame at ×2; RGBA of each frame is compared against CHAR.sheet and checked after enlargement. Digests for native sprites use unencoded RGBA bytes; file digests use PNG bytes.",
+  "files": [
+    {
+      "filename": "1440-playground.png",
+      "heading": "캐릭터 모션 작업실",
+      "artwork": [
+        {
+          "label": "한결 · 대기 · 1번 프레임",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 507,
+          "opaqueSamples": 507
+        },
+        {
+          "label": "canvas-2",
+          "raster": [
+            32,
+            32
+          ],
+          "matching": 256,
+          "opaqueSamples": 256
+        },
+        {
+          "label": "canvas-3",
+          "raster": [
+            32,
+            32
+          ],
+          "matching": 283,
+          "opaqueSamples": 283
+        },
+        {
+          "label": "canvas-4",
+          "raster": [
+            32,
+            32
+          ],
+          "matching": 333,
+          "opaqueSamples": 333
+        },
+        {
+          "label": "preview-sprite",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 469,
+          "opaqueSamples": 469
+        }
+      ],
+      "route": "experiments/CHAR-01/index.html",
+      "version": "char-01.6",
+      "sourceSHA256": {
+        "/experiments/CHAR-01/index.html": "2704329649c59cda3671cb4f8e912e798359b68329736c29598deb6ff76e9898",
+        "/experiments/CHAR-01/playground.css": "d39bb2deb1bc0e7d6e8b4bfd07ba0e18b48167e63a38edcd77cf673c119bc556",
+        "/experiments/CHAR-01/art.js": "9fae58ed4df4536a4a6f46f56f849c38b30b1af59ea6a6d699aed92f626a9c40",
+        "/experiments/CHAR-01/player.js": "ee0316342e7ed856201e84b9f5916fb008f726ab736b25769f705ec3be7558a2",
+        "/experiments/CHAR-01/art-motion.js": "727d334ceba48b7bd5e413ffbd18fe909fcb910f893aabc51b157acdad0ad498",
+        "/experiments/CHAR-01/playground.js": "445292892017e8789e69e78a4c7f4a706a933901de84b29a7eb0114065e1721f",
+        "/experiments/LAND-02/fonts/galmuri11.woff2": "8bad9322b3340bfb5cb26cb00f4752bf4c8e7d1b526bb07205f4af458eebed31",
+        "/experiments/LAND-02/fonts/pretendard-variable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+      },
+      "dimensions": [
+        1440,
+        1512
+      ],
+      "sha256": "4801c63e1f15e4d6d486a50030d4e1b4421769bb95b0b15ac7972b5dec8d2474"
+    },
+    {
+      "filename": "1440-sheet.png",
+      "heading": "캐릭터 원화 시트",
+      "artwork": [
+        {
+          "label": "한결 정면",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 529,
+          "opaqueSamples": 529
+        },
+        {
+          "label": "소이 정면",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 565,
+          "opaqueSamples": 565
+        },
+        {
+          "label": "다온 정면",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 678,
+          "opaqueSamples": 678
+        },
+        {
+          "label": "한결 측면",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 426,
+          "opaqueSamples": 426
+        },
+        {
+          "label": "소이 측면",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 403,
+          "opaqueSamples": 403
+        },
+        {
+          "label": "다온 측면",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 453,
+          "opaqueSamples": 453
+        },
+        {
+          "label": "한결 정면 실루엣",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 529,
+          "opaqueSamples": 529
+        },
+        {
+          "label": "소이 정면 실루엣",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 565,
+          "opaqueSamples": 565
+        },
+        {
+          "label": "다온 정면 실루엣",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 678,
+          "opaqueSamples": 678
+        },
+        {
+          "label": "한결 기쁨 표정",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 548,
+          "opaqueSamples": 548
+        },
+        {
+          "label": "소이 기쁨 표정",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 509,
+          "opaqueSamples": 509
+        },
+        {
+          "label": "다온 기쁨 표정",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 792,
+          "opaqueSamples": 792
+        },
+        {
+          "label": "한결 32px 원도",
+          "raster": [
+            32,
+            32
+          ],
+          "matching": 256,
+          "opaqueSamples": 256
+        },
+        {
+          "label": "한결 32px 원도",
+          "raster": [
+            32,
+            32
+          ],
+          "matching": 256,
+          "opaqueSamples": 256
+        },
+        {
+          "label": "한결 48px 원도",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 529,
+          "opaqueSamples": 529
+        },
+        {
+          "label": "한결 48px 원도",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 529,
+          "opaqueSamples": 529
+        },
+        {
+          "label": "한결 64px 원도",
+          "raster": [
+            64,
+            64
+          ],
+          "matching": 847,
+          "opaqueSamples": 847
+        },
+        {
+          "label": "한결 64px 원도",
+          "raster": [
+            64,
+            64
+          ],
+          "matching": 847,
+          "opaqueSamples": 847
+        }
+      ],
+      "route": "experiments/CHAR-01/sheet.html",
+      "version": "char-01.6",
+      "sourceSHA256": {
+        "/experiments/CHAR-01/sheet.html": "b2ca501c7f255b456f17b702c06d25abe6dc01bbe661bffd2a5e914d5160aa3c",
+        "/experiments/CHAR-01/sheet.css": "3586b182db4f7d9a6b6ce5ef9431cb0b6603bbb80107e745bb68a5fbb9c0fa18",
+        "/experiments/CHAR-01/playground.css": "d39bb2deb1bc0e7d6e8b4bfd07ba0e18b48167e63a38edcd77cf673c119bc556",
+        "/experiments/CHAR-01/sheet.js": "0e1934f3800c879dc2b78c00645586df390ed0d41e96227bf1579930c667639d",
+        "/experiments/CHAR-01/art-motion.js": "727d334ceba48b7bd5e413ffbd18fe909fcb910f893aabc51b157acdad0ad498",
+        "/experiments/CHAR-01/art.js": "9fae58ed4df4536a4a6f46f56f849c38b30b1af59ea6a6d699aed92f626a9c40",
+        "/experiments/LAND-02/fonts/pretendard-variable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+      },
+      "dimensions": [
+        1440,
+        2066
+      ],
+      "sha256": "de571104c1df18b4408a04ea6e04aa05d45e294dc5239f9b73e06ee0f1834c14"
+    },
+    {
+      "filename": "390-playground.png",
+      "heading": "캐릭터 모션 작업실",
+      "artwork": [
+        {
+          "label": "한결 · 대기 · 1번 프레임",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 507,
+          "opaqueSamples": 507
+        },
+        {
+          "label": "canvas-2",
+          "raster": [
+            32,
+            32
+          ],
+          "matching": 256,
+          "opaqueSamples": 256
+        },
+        {
+          "label": "canvas-3",
+          "raster": [
+            32,
+            32
+          ],
+          "matching": 283,
+          "opaqueSamples": 283
+        },
+        {
+          "label": "canvas-4",
+          "raster": [
+            32,
+            32
+          ],
+          "matching": 333,
+          "opaqueSamples": 333
+        },
+        {
+          "label": "preview-sprite",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 469,
+          "opaqueSamples": 469
+        }
+      ],
+      "route": "experiments/CHAR-01/index.html",
+      "version": "char-01.6",
+      "sourceSHA256": {
+        "/experiments/CHAR-01/index.html": "2704329649c59cda3671cb4f8e912e798359b68329736c29598deb6ff76e9898",
+        "/experiments/CHAR-01/playground.css": "d39bb2deb1bc0e7d6e8b4bfd07ba0e18b48167e63a38edcd77cf673c119bc556",
+        "/experiments/CHAR-01/art.js": "9fae58ed4df4536a4a6f46f56f849c38b30b1af59ea6a6d699aed92f626a9c40",
+        "/experiments/CHAR-01/art-motion.js": "727d334ceba48b7bd5e413ffbd18fe909fcb910f893aabc51b157acdad0ad498",
+        "/experiments/CHAR-01/player.js": "ee0316342e7ed856201e84b9f5916fb008f726ab736b25769f705ec3be7558a2",
+        "/experiments/CHAR-01/playground.js": "445292892017e8789e69e78a4c7f4a706a933901de84b29a7eb0114065e1721f",
+        "/experiments/LAND-02/fonts/galmuri11.woff2": "8bad9322b3340bfb5cb26cb00f4752bf4c8e7d1b526bb07205f4af458eebed31",
+        "/experiments/LAND-02/fonts/pretendard-variable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+      },
+      "dimensions": [
+        390,
+        1892
+      ],
+      "sha256": "bf5624ddc6ac87e6855997eb66b467f945db190b0b9a274d841a265b0eef29d5"
+    },
+    {
+      "filename": "390-sheet.png",
+      "heading": "캐릭터 원화 시트",
+      "artwork": [
+        {
+          "label": "한결 정면",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 529,
+          "opaqueSamples": 529
+        },
+        {
+          "label": "소이 정면",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 565,
+          "opaqueSamples": 565
+        },
+        {
+          "label": "다온 정면",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 678,
+          "opaqueSamples": 678
+        },
+        {
+          "label": "한결 측면",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 426,
+          "opaqueSamples": 426
+        },
+        {
+          "label": "소이 측면",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 403,
+          "opaqueSamples": 403
+        },
+        {
+          "label": "다온 측면",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 453,
+          "opaqueSamples": 453
+        },
+        {
+          "label": "한결 정면 실루엣",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 529,
+          "opaqueSamples": 529
+        },
+        {
+          "label": "소이 정면 실루엣",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 565,
+          "opaqueSamples": 565
+        },
+        {
+          "label": "다온 정면 실루엣",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 678,
+          "opaqueSamples": 678
+        },
+        {
+          "label": "한결 기쁨 표정",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 548,
+          "opaqueSamples": 548
+        },
+        {
+          "label": "소이 기쁨 표정",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 509,
+          "opaqueSamples": 509
+        },
+        {
+          "label": "다온 기쁨 표정",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 792,
+          "opaqueSamples": 792
+        },
+        {
+          "label": "한결 32px 원도",
+          "raster": [
+            32,
+            32
+          ],
+          "matching": 256,
+          "opaqueSamples": 256
+        },
+        {
+          "label": "한결 32px 원도",
+          "raster": [
+            32,
+            32
+          ],
+          "matching": 256,
+          "opaqueSamples": 256
+        },
+        {
+          "label": "한결 48px 원도",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 529,
+          "opaqueSamples": 529
+        },
+        {
+          "label": "한결 48px 원도",
+          "raster": [
+            48,
+            48
+          ],
+          "matching": 529,
+          "opaqueSamples": 529
+        },
+        {
+          "label": "한결 64px 원도",
+          "raster": [
+            64,
+            64
+          ],
+          "matching": 847,
+          "opaqueSamples": 847
+        },
+        {
+          "label": "한결 64px 원도",
+          "raster": [
+            64,
+            64
+          ],
+          "matching": 847,
+          "opaqueSamples": 847
+        }
+      ],
+      "route": "experiments/CHAR-01/sheet.html",
+      "version": "char-01.6",
+      "sourceSHA256": {
+        "/experiments/CHAR-01/sheet.html": "b2ca501c7f255b456f17b702c06d25abe6dc01bbe661bffd2a5e914d5160aa3c",
+        "/experiments/CHAR-01/playground.css": "d39bb2deb1bc0e7d6e8b4bfd07ba0e18b48167e63a38edcd77cf673c119bc556",
+        "/experiments/CHAR-01/sheet.js": "0e1934f3800c879dc2b78c00645586df390ed0d41e96227bf1579930c667639d",
+        "/experiments/CHAR-01/sheet.css": "3586b182db4f7d9a6b6ce5ef9431cb0b6603bbb80107e745bb68a5fbb9c0fa18",
+        "/experiments/CHAR-01/art.js": "9fae58ed4df4536a4a6f46f56f849c38b30b1af59ea6a6d699aed92f626a9c40",
+        "/experiments/CHAR-01/art-motion.js": "727d334ceba48b7bd5e413ffbd18fe909fcb910f893aabc51b157acdad0ad498",
+        "/experiments/LAND-02/fonts/pretendard-variable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+      },
+      "dimensions": [
+        390,
+        2211
+      ],
+      "sha256": "7ed790efb620a1d6aa84a1d467c16e9efd08d469222ce7ef90c9dd9506a95521"
+    },
+    {
+      "route": "experiments/CHAR-01/sheet.html",
+      "version": "char-01.6",
+      "sourceSHA256": {
+        "/experiments/CHAR-01/sheet.html": "b2ca501c7f255b456f17b702c06d25abe6dc01bbe661bffd2a5e914d5160aa3c",
+        "/experiments/CHAR-01/sheet.css": "3586b182db4f7d9a6b6ce5ef9431cb0b6603bbb80107e745bb68a5fbb9c0fa18",
+        "/experiments/CHAR-01/playground.css": "d39bb2deb1bc0e7d6e8b4bfd07ba0e18b48167e63a38edcd77cf673c119bc556",
+        "/experiments/CHAR-01/sheet.js": "0e1934f3800c879dc2b78c00645586df390ed0d41e96227bf1579930c667639d",
+        "/experiments/CHAR-01/art-motion.js": "727d334ceba48b7bd5e413ffbd18fe909fcb910f893aabc51b157acdad0ad498",
+        "/experiments/CHAR-01/art.js": "9fae58ed4df4536a4a6f46f56f849c38b30b1af59ea6a6d699aed92f626a9c40",
+        "/experiments/LAND-02/fonts/pretendard-variable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+      },
+      "filename": "character-daon.png",
+      "character": "다온",
+      "shapes": [
+        {
+          "view": "정면",
+          "sha256": "f56b486d550f8a95656290b7d55fb4f50a772d3337d25a8488aca0d2a6abfd2e",
+          "opaque": 1076,
+          "colors": 15
+        },
+        {
+          "view": "측면",
+          "sha256": "107079481dfc02f0741f54276b6d5af00b21974ee401395cccca8d58885ff81b",
+          "opaque": 727,
+          "colors": 16
+        },
+        {
+          "view": "정면 실루엣",
+          "ink": "#253037",
+          "sha256": "d2dd7310637055277d78f50f2a224d482a299de047d9f3ca6e07b4e59eba13cc",
+          "opaque": 1076,
+          "colors": 1
+        },
+        {
+          "view": "측면 실루엣",
+          "ink": "#253037",
+          "sha256": "ebfc83c976c291fa2e5e9ff94ade60565f737d06f01e18139086eb99ed9a5094",
+          "opaque": 727,
+          "colors": 1
+        }
+      ],
+      "expressions": [
+        {
+          "state": "success",
+          "frame": 4,
+          "opaque": 1219,
+          "colors": 16
+        },
+        {
+          "state": "thinking",
+          "frame": 4,
+          "opaque": 975,
+          "colors": 14
+        },
+        {
+          "state": "error",
+          "frame": 4,
+          "opaque": 980,
+          "colors": 15
+        },
+        {
+          "state": "sleeping",
+          "frame": 4,
+          "opaque": 1037,
+          "colors": 14
+        }
+      ],
+      "sizes": [
+        {
+          "size": 32,
+          "zoom": 6,
+          "sha256": "e67acd520cee89c0bfdf545f766d1ce9d7ce207a6536d3db51b890f30b7d62da",
+          "differentFromNearest64": 169,
+          "opaque": 333,
+          "colors": 11
+        },
+        {
+          "size": 48,
+          "zoom": 4,
+          "sha256": "f34e7762783950df20f4f1caf2ff1953fd95107bcf75347337d82135207aa85d",
+          "differentFromNearest64": 213,
+          "opaque": 678,
+          "colors": 15
+        },
+        {
+          "size": 64,
+          "zoom": 3,
+          "sha256": "f56b486d550f8a95656290b7d55fb4f50a772d3337d25a8488aca0d2a6abfd2e",
+          "differentFromNearest64": 0,
+          "opaque": 1076,
+          "colors": 15
+        }
+      ],
+      "dimensions": [
+        1160,
+        1010
+      ],
+      "sha256": "164cad3bb76236abf0040ddc1e1c66b8427dec49a3b4d35bd10f48aa14f63a14"
+    },
+    {
+      "route": "experiments/CHAR-01/sheet.html",
+      "version": "char-01.6",
+      "sourceSHA256": {
+        "/experiments/CHAR-01/sheet.html": "b2ca501c7f255b456f17b702c06d25abe6dc01bbe661bffd2a5e914d5160aa3c",
+        "/experiments/CHAR-01/sheet.css": "3586b182db4f7d9a6b6ce5ef9431cb0b6603bbb80107e745bb68a5fbb9c0fa18",
+        "/experiments/CHAR-01/playground.css": "d39bb2deb1bc0e7d6e8b4bfd07ba0e18b48167e63a38edcd77cf673c119bc556",
+        "/experiments/CHAR-01/sheet.js": "0e1934f3800c879dc2b78c00645586df390ed0d41e96227bf1579930c667639d",
+        "/experiments/CHAR-01/art-motion.js": "727d334ceba48b7bd5e413ffbd18fe909fcb910f893aabc51b157acdad0ad498",
+        "/experiments/CHAR-01/art.js": "9fae58ed4df4536a4a6f46f56f849c38b30b1af59ea6a6d699aed92f626a9c40",
+        "/experiments/LAND-02/fonts/pretendard-variable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+      },
+      "filename": "character-hangyeol.png",
+      "character": "한결",
+      "shapes": [
+        {
+          "view": "정면",
+          "sha256": "054abb1c39b1626d0bd6441339fa7a5fdc8c86a7713de4cc2b3f238709953871",
+          "opaque": 847,
+          "colors": 14
+        },
+        {
+          "view": "측면",
+          "sha256": "a064c70d8381ec9867c0854051411e2cf64e7805bc22758d7e2a5f10a5b2e4f4",
+          "opaque": 642,
+          "colors": 13
+        },
+        {
+          "view": "정면 실루엣",
+          "ink": "#253037",
+          "sha256": "e568284ee434c628765d471aa7cd73e4feaf20e4c4899947cb9a2668ebd4e847",
+          "opaque": 847,
+          "colors": 1
+        },
+        {
+          "view": "측면 실루엣",
+          "ink": "#253037",
+          "sha256": "7df3b5eb0fdd6a67f0c044bd59c0084ab5e960a1d1bb1b4d2ea4a5610f49755e",
+          "opaque": 642,
+          "colors": 1
+        }
+      ],
+      "expressions": [
+        {
+          "state": "success",
+          "frame": 4,
+          "opaque": 887,
+          "colors": 15
+        },
+        {
+          "state": "thinking",
+          "frame": 4,
+          "opaque": 903,
+          "colors": 14
+        },
+        {
+          "state": "error",
+          "frame": 4,
+          "opaque": 867,
+          "colors": 15
+        },
+        {
+          "state": "sleeping",
+          "frame": 4,
+          "opaque": 898,
+          "colors": 14
+        }
+      ],
+      "sizes": [
+        {
+          "size": 32,
+          "zoom": 6,
+          "sha256": "c5d2d3fbeb2db42ed5fa75b28c3962be7d7d40fa05716e6cbf81e04590b296bc",
+          "differentFromNearest64": 151,
+          "opaque": 256,
+          "colors": 13
+        },
+        {
+          "size": 48,
+          "zoom": 4,
+          "sha256": "037a1cef850260b935e350586d802aa7b4ca6b711448d512929eb58d0274c02a",
+          "differentFromNearest64": 206,
+          "opaque": 529,
+          "colors": 14
+        },
+        {
+          "size": 64,
+          "zoom": 3,
+          "sha256": "054abb1c39b1626d0bd6441339fa7a5fdc8c86a7713de4cc2b3f238709953871",
+          "differentFromNearest64": 0,
+          "opaque": 847,
+          "colors": 14
+        }
+      ],
+      "dimensions": [
+        1160,
+        1010
+      ],
+      "sha256": "0e56e760c9fbb8205a2e7619924a7d4457e0bbdd1e9e5262952f91760e3155e2"
+    },
+    {
+      "route": "experiments/CHAR-01/sheet.html",
+      "version": "char-01.6",
+      "sourceSHA256": {
+        "/experiments/CHAR-01/sheet.html": "b2ca501c7f255b456f17b702c06d25abe6dc01bbe661bffd2a5e914d5160aa3c",
+        "/experiments/CHAR-01/sheet.css": "3586b182db4f7d9a6b6ce5ef9431cb0b6603bbb80107e745bb68a5fbb9c0fa18",
+        "/experiments/CHAR-01/playground.css": "d39bb2deb1bc0e7d6e8b4bfd07ba0e18b48167e63a38edcd77cf673c119bc556",
+        "/experiments/CHAR-01/sheet.js": "0e1934f3800c879dc2b78c00645586df390ed0d41e96227bf1579930c667639d",
+        "/experiments/CHAR-01/art-motion.js": "727d334ceba48b7bd5e413ffbd18fe909fcb910f893aabc51b157acdad0ad498",
+        "/experiments/CHAR-01/art.js": "9fae58ed4df4536a4a6f46f56f849c38b30b1af59ea6a6d699aed92f626a9c40",
+        "/experiments/LAND-02/fonts/pretendard-variable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+      },
+      "filename": "character-soi.png",
+      "character": "소이",
+      "shapes": [
+        {
+          "view": "정면",
+          "sha256": "458f555965600545585da830879bf7253b0a9b1b0b4283296469997ad0737f15",
+          "opaque": 926,
+          "colors": 17
+        },
+        {
+          "view": "측면",
+          "sha256": "bd9b80ad6fecda578e8ee3580dbf7d31aa07d34e91616a0389acd2432e02b301",
+          "opaque": 631,
+          "colors": 16
+        },
+        {
+          "view": "정면 실루엣",
+          "ink": "#253037",
+          "sha256": "801b120c7bbd2b02f1118ce5b3e30821f37e5d4076ca8eaaf1f88d41797537bd",
+          "opaque": 926,
+          "colors": 1
+        },
+        {
+          "view": "측면 실루엣",
+          "ink": "#253037",
+          "sha256": "5a7735648510c85b37b59f08993fbcd1690d2ae0362237d60f8ca8be304a1c21",
+          "opaque": 631,
+          "colors": 1
+        }
+      ],
+      "expressions": [
+        {
+          "state": "success",
+          "frame": 4,
+          "opaque": 839,
+          "colors": 18
+        },
+        {
+          "state": "thinking",
+          "frame": 4,
+          "opaque": 913,
+          "colors": 17
+        },
+        {
+          "state": "error",
+          "frame": 4,
+          "opaque": 938,
+          "colors": 17
+        },
+        {
+          "state": "sleeping",
+          "frame": 4,
+          "opaque": 552,
+          "colors": 15
+        }
+      ],
+      "sizes": [
+        {
+          "size": 32,
+          "zoom": 6,
+          "sha256": "4df3e5f9576a3f7e2fd598115b926dff54298a8b9dd8e01a9a09be83203b745e",
+          "differentFromNearest64": 188,
+          "opaque": 283,
+          "colors": 15
+        },
+        {
+          "size": 48,
+          "zoom": 4,
+          "sha256": "074f2c939d94e9870d514302020dd165e1c984dac2c9d94b1a70dfa675356470",
+          "differentFromNearest64": 186,
+          "opaque": 565,
+          "colors": 17
+        },
+        {
+          "size": 64,
+          "zoom": 3,
+          "sha256": "458f555965600545585da830879bf7253b0a9b1b0b4283296469997ad0737f15",
+          "differentFromNearest64": 0,
+          "opaque": 926,
+          "colors": 17
+        }
+      ],
+      "dimensions": [
+        1160,
+        1010
+      ],
+      "sha256": "05e40af551e17df4bda57412eb81fb1db40b36557e7baf11734919fa3a4eb2ed"
+    },
+    {
+      "route": "experiments/CHAR-01/sheet.html",
+      "version": "char-01.6",
+      "sourceSHA256": {
+        "/experiments/CHAR-01/sheet.html": "b2ca501c7f255b456f17b702c06d25abe6dc01bbe661bffd2a5e914d5160aa3c",
+        "/experiments/CHAR-01/sheet.css": "3586b182db4f7d9a6b6ce5ef9431cb0b6603bbb80107e745bb68a5fbb9c0fa18",
+        "/experiments/CHAR-01/playground.css": "d39bb2deb1bc0e7d6e8b4bfd07ba0e18b48167e63a38edcd77cf673c119bc556",
+        "/experiments/CHAR-01/sheet.js": "0e1934f3800c879dc2b78c00645586df390ed0d41e96227bf1579930c667639d",
+        "/experiments/CHAR-01/art-motion.js": "727d334ceba48b7bd5e413ffbd18fe909fcb910f893aabc51b157acdad0ad498",
+        "/experiments/CHAR-01/art.js": "9fae58ed4df4536a4a6f46f56f849c38b30b1af59ea6a6d699aed92f626a9c40",
+        "/experiments/LAND-02/fonts/pretendard-variable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+      },
+      "filename": "motions-daon.png",
+      "character": "다온",
+      "motions": [
+        {
+          "state": "idle",
+          "loop": true,
+          "durationMs": [
+            450,
+            280,
+            440,
+            170,
+            120,
+            450
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "136e891deec7c01ccbe7b1ce9acdd7bb7bd142efddbeb62221e92003034d8f93"
+        },
+        {
+          "state": "walking",
+          "loop": true,
+          "durationMs": [
+            160,
+            135,
+            114,
+            125,
+            160,
+            135,
+            114,
+            125
+          ],
+          "distinctFrames": 8,
+          "nativeSheetSHA256": "f0c766223da17be6c0183f3d56edd5f6b7f4ab751d325ba18196e99308a95306"
+        },
+        {
+          "state": "running",
+          "loop": true,
+          "durationMs": [
+            105,
+            100,
+            80,
+            98,
+            105,
+            100,
+            80,
+            98
+          ],
+          "distinctFrames": 8,
+          "nativeSheetSHA256": "96c24408f14c3ae2d219519b208257d5556cc36cd851f0ce59b59f1f833dc266"
+        },
+        {
+          "state": "loading",
+          "loop": true,
+          "durationMs": [
+            340,
+            170,
+            155,
+            265,
+            240,
+            160,
+            140
+          ],
+          "distinctFrames": 7,
+          "nativeSheetSHA256": "86612fa6c11314d8548b0959d2f22eb38e146ad5a43cf9cc3d049db344d0dd8b"
+        },
+        {
+          "state": "working",
+          "loop": true,
+          "durationMs": [
+            180,
+            135,
+            160,
+            215,
+            105,
+            160,
+            300
+          ],
+          "distinctFrames": 7,
+          "nativeSheetSHA256": "ebb5c1c67f4f87a4e441a36805363b9b1016a0619099c8f09306f94be00c763c"
+        },
+        {
+          "state": "thinking",
+          "loop": true,
+          "durationMs": [
+            320,
+            280,
+            440,
+            175,
+            310,
+            330
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "74ab9c5cf04ce99941b5c6361ede764f960b6660b6eebdf839e274e8e3dc20f2"
+        },
+        {
+          "state": "searching",
+          "loop": true,
+          "durationMs": [
+            230,
+            270,
+            400,
+            150,
+            265,
+            420,
+            165
+          ],
+          "distinctFrames": 7,
+          "nativeSheetSHA256": "b71dbee4442fd4314ecbeb90d1e942067db091336f7dc2178350dd0d7d804cd8"
+        },
+        {
+          "state": "sleeping",
+          "loop": true,
+          "durationMs": [
+            500,
+            350,
+            510,
+            420,
+            240,
+            410
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "3a0a0a9a640f06afac93308920d9ace3250d439fc392c01ba32bbb8c3a42d845"
+        },
+        {
+          "state": "success",
+          "loop": false,
+          "durationMs": [
+            170,
+            145,
+            105,
+            235,
+            175,
+            540
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "58faedb2ac7013e32514fd979e9e5c2856b37319df9a4a24d74fda07c1388847"
+        },
+        {
+          "state": "error",
+          "loop": false,
+          "durationMs": [
+            150,
+            160,
+            205,
+            310,
+            250,
+            520
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "944d91c03295b91d1d7c94e8b271ed04c8b6b8bbaea79b01c802b03128b604ae"
+        },
+        {
+          "state": "celebration",
+          "loop": false,
+          "durationMs": [
+            165,
+            155,
+            110,
+            190,
+            95,
+            165,
+            190,
+            540
+          ],
+          "distinctFrames": 8,
+          "nativeSheetSHA256": "b21cc9aa3aee90d8bc4a5e67c0a40ec876f4440620cdada767ceeca61bec2d04"
+        }
+      ],
+      "dimensions": [
+        1208,
+        1754
+      ],
+      "sha256": "3cf45778e30139601b9ab46fe24fd5bf761cc13cd5b563bec0e3c0d6dec1e8bd"
+    },
+    {
+      "route": "experiments/CHAR-01/sheet.html",
+      "version": "char-01.6",
+      "sourceSHA256": {
+        "/experiments/CHAR-01/sheet.html": "b2ca501c7f255b456f17b702c06d25abe6dc01bbe661bffd2a5e914d5160aa3c",
+        "/experiments/CHAR-01/sheet.css": "3586b182db4f7d9a6b6ce5ef9431cb0b6603bbb80107e745bb68a5fbb9c0fa18",
+        "/experiments/CHAR-01/playground.css": "d39bb2deb1bc0e7d6e8b4bfd07ba0e18b48167e63a38edcd77cf673c119bc556",
+        "/experiments/CHAR-01/sheet.js": "0e1934f3800c879dc2b78c00645586df390ed0d41e96227bf1579930c667639d",
+        "/experiments/CHAR-01/art-motion.js": "727d334ceba48b7bd5e413ffbd18fe909fcb910f893aabc51b157acdad0ad498",
+        "/experiments/CHAR-01/art.js": "9fae58ed4df4536a4a6f46f56f849c38b30b1af59ea6a6d699aed92f626a9c40",
+        "/experiments/LAND-02/fonts/pretendard-variable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+      },
+      "filename": "motions-hangyeol.png",
+      "character": "한결",
+      "motions": [
+        {
+          "state": "idle",
+          "loop": true,
+          "durationMs": [
+            710,
+            330,
+            650,
+            230,
+            95,
+            410,
+            730
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "11b3d4cd269d51b26fe29310a68babd650fd93540093319035806e2d666bdafe"
+        },
+        {
+          "state": "walking",
+          "loop": true,
+          "durationMs": [
+            170,
+            115,
+            118,
+            140,
+            170,
+            115,
+            118,
+            140
+          ],
+          "distinctFrames": 8,
+          "nativeSheetSHA256": "2288de27132df466154c2ac1f5e46e81269f916fe7f69e8d9948fd357467262c"
+        },
+        {
+          "state": "running",
+          "loop": true,
+          "durationMs": [
+            95,
+            78,
+            75,
+            110,
+            95,
+            78,
+            75,
+            110
+          ],
+          "distinctFrames": 8,
+          "nativeSheetSHA256": "b98edb82f740e5beba3faae6fff078a1828a3a6e7e1daad53539954406a66dea"
+        },
+        {
+          "state": "loading",
+          "loop": true,
+          "durationMs": [
+            420,
+            110,
+            135,
+            185,
+            130,
+            650
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "3dd51d710807173ea3d190b7c8404bbf9e46f42c6da629cd9254486322d40d17"
+        },
+        {
+          "state": "working",
+          "loop": true,
+          "durationMs": [
+            290,
+            170,
+            210,
+            350,
+            570,
+            210
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "ccf5298f5326a5984f9cb9e91a8bb35b16d543a6e1e8a4d18b80b176c7e23bb0"
+        },
+        {
+          "state": "thinking",
+          "loop": true,
+          "durationMs": [
+            360,
+            290,
+            160,
+            125,
+            180,
+            580,
+            280
+          ],
+          "distinctFrames": 7,
+          "nativeSheetSHA256": "0a197d2f57690712d39ac51efce24d1d021873d283f1174ad97854728e3c6338"
+        },
+        {
+          "state": "searching",
+          "loop": true,
+          "durationMs": [
+            520,
+            250,
+            420,
+            190,
+            500,
+            250
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "ee1d3809fb7d157d4ad69cbc27502ba115cc7294aa367f03ff8498176c71deff"
+        },
+        {
+          "state": "sleeping",
+          "loop": true,
+          "durationMs": [
+            580,
+            430,
+            510,
+            120,
+            200,
+            510
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "5779ea0e2c5a8c26f1abbd29ffb4c8c4922c9df8c302ab611dfcccd82138756e"
+        },
+        {
+          "state": "success",
+          "loop": false,
+          "durationMs": [
+            180,
+            140,
+            170,
+            380,
+            260,
+            600
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "bd86db35f6787b2d3cdcc6b833759559cb42be22a3026a316db96ded7387d7ed"
+        },
+        {
+          "state": "error",
+          "loop": false,
+          "durationMs": [
+            270,
+            430,
+            205,
+            180,
+            460,
+            540
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "0e4da96372bcc56b3480243179d9ecd761eb47c97a6989eb1d5784b890fe0df2"
+        },
+        {
+          "state": "celebration",
+          "loop": false,
+          "durationMs": [
+            220,
+            230,
+            240,
+            300,
+            145,
+            150,
+            500
+          ],
+          "distinctFrames": 7,
+          "nativeSheetSHA256": "9a7b2930b35d18bb6da6caa0079fe7e8bf9c05c9430c7240a3a17a31c6ea70c0"
+        }
+      ],
+      "dimensions": [
+        1208,
+        1754
+      ],
+      "sha256": "35e521c4948beaccd541393028ac4ff62f15b7b0f58b59095e06df92eeb18230"
+    },
+    {
+      "route": "experiments/CHAR-01/sheet.html",
+      "version": "char-01.6",
+      "sourceSHA256": {
+        "/experiments/CHAR-01/sheet.html": "b2ca501c7f255b456f17b702c06d25abe6dc01bbe661bffd2a5e914d5160aa3c",
+        "/experiments/CHAR-01/sheet.css": "3586b182db4f7d9a6b6ce5ef9431cb0b6603bbb80107e745bb68a5fbb9c0fa18",
+        "/experiments/CHAR-01/playground.css": "d39bb2deb1bc0e7d6e8b4bfd07ba0e18b48167e63a38edcd77cf673c119bc556",
+        "/experiments/CHAR-01/sheet.js": "0e1934f3800c879dc2b78c00645586df390ed0d41e96227bf1579930c667639d",
+        "/experiments/CHAR-01/art-motion.js": "727d334ceba48b7bd5e413ffbd18fe909fcb910f893aabc51b157acdad0ad498",
+        "/experiments/CHAR-01/art.js": "9fae58ed4df4536a4a6f46f56f849c38b30b1af59ea6a6d699aed92f626a9c40",
+        "/experiments/LAND-02/fonts/pretendard-variable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+      },
+      "filename": "motions-soi.png",
+      "character": "소이",
+      "motions": [
+        {
+          "state": "idle",
+          "loop": true,
+          "durationMs": [
+            460,
+            100,
+            145,
+            140,
+            125,
+            150,
+            350
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "28ac8045f7624550ed36d487829ce9b363e844456cf5a38fb03b1306744285fe"
+        },
+        {
+          "state": "walking",
+          "loop": true,
+          "durationMs": [
+            105,
+            85,
+            83,
+            90,
+            105,
+            85,
+            83,
+            90
+          ],
+          "distinctFrames": 8,
+          "nativeSheetSHA256": "3d88b038ac83387b8951248773f9a4422f6e46b7285507431c90328dec79334e"
+        },
+        {
+          "state": "running",
+          "loop": true,
+          "durationMs": [
+            76,
+            70,
+            65,
+            79,
+            76,
+            70,
+            65,
+            79
+          ],
+          "distinctFrames": 8,
+          "nativeSheetSHA256": "f22f2867d93dbf6e6f32295cca2f4ed68805d31008a9e453627e72b3d2d146be"
+        },
+        {
+          "state": "loading",
+          "loop": true,
+          "durationMs": [
+            260,
+            125,
+            100,
+            120,
+            165,
+            300,
+            145
+          ],
+          "distinctFrames": 7,
+          "nativeSheetSHA256": "44ceec867c34495eb7f433c0e2afb5441b19e4f6c347e949cc14f7e5a285a8e2"
+        },
+        {
+          "state": "working",
+          "loop": true,
+          "durationMs": [
+            165,
+            80,
+            75,
+            95,
+            140,
+            140,
+            170
+          ],
+          "distinctFrames": 7,
+          "nativeSheetSHA256": "daf4ae485e933bea20b63bcfbe309b5385bd612b75b357fc054bd9d93452f1ad"
+        },
+        {
+          "state": "thinking",
+          "loop": true,
+          "durationMs": [
+            280,
+            175,
+            115,
+            170,
+            190,
+            105,
+            250
+          ],
+          "distinctFrames": 7,
+          "nativeSheetSHA256": "537d3ab8d340052ef9d5d52d3b69d9063e3e8613ac8a3207a58fd6c3b8468d95"
+        },
+        {
+          "state": "searching",
+          "loop": true,
+          "durationMs": [
+            260,
+            140,
+            220,
+            100,
+            200,
+            180,
+            100
+          ],
+          "distinctFrames": 7,
+          "nativeSheetSHA256": "598d3d122734ef3d3fc2def1d0e5ba85eda42eb877cd8170e91c9b12b35c6cad"
+        },
+        {
+          "state": "sleeping",
+          "loop": true,
+          "durationMs": [
+            520,
+            300,
+            500,
+            300,
+            430,
+            220
+          ],
+          "distinctFrames": 6,
+          "nativeSheetSHA256": "80b8c476085e8d8cc7732e3d7b14a06e9b38d9c8b47281d1861eb385f2b9241c"
+        },
+        {
+          "state": "success",
+          "loop": false,
+          "durationMs": [
+            140,
+            90,
+            95,
+            95,
+            145,
+            100,
+            420
+          ],
+          "distinctFrames": 7,
+          "nativeSheetSHA256": "ad64965fabdb5f578948211ed827eac1adb0cce894cfb02b1381c2ff4ec0d345"
+        },
+        {
+          "state": "error",
+          "loop": false,
+          "durationMs": [
+            150,
+            120,
+            120,
+            135,
+            190,
+            260,
+            460
+          ],
+          "distinctFrames": 7,
+          "nativeSheetSHA256": "c01595fd37eb3ef79ee51a328b2b364311d20f8272c4732da6df7d73618a9fa9"
+        },
+        {
+          "state": "celebration",
+          "loop": false,
+          "durationMs": [
+            145,
+            105,
+            95,
+            90,
+            95,
+            120,
+            480
+          ],
+          "distinctFrames": 7,
+          "nativeSheetSHA256": "5c432acca9233a43b064dfb0e808473dc1e2f6ddd99c66b675b023d0a5fe72f1"
+        }
+      ],
+      "dimensions": [
+        1208,
+        1754
+      ],
+      "sha256": "b4959327358c44cc2402ba9139e541e4c4bbbb799756af1b506aa94160008d66"
+    }
+  ]
+}

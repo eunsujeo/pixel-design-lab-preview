@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="세 사람의 픽셀 캐릭터 동작을 프레임 단위로 살펴보고 실제 화면에 적용해 보는 작업실.">
+  <title>캐릭터 모션 작업실 · 픽셀 공방</title>
+  <link rel="stylesheet" href="playground.css">
+  <script src="art.js" defer></script>
+  <script src="art-motion.js" defer></script>
+  <script src="player.js" defer></script>
+  <script src="playground.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#workbench">작업대로 건너뛰기</a>
+  <header class="site-head shell">
+    <a class="brand" href="./"><i aria-hidden="true"></i> 픽셀 공방</a>
+    <nav aria-label="캐릭터 실험">
+      <a href="#previews">UI 미리보기</a>
+      <a href="sheet.html" data-sheet>디자인 시트 <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <div>
+        <h1>캐릭터 모션 작업실</h1>
+        <p>세 사람의 동작을 재생하고 한 프레임씩 살펴보세요.</p>
+      </div>
+      <div class="preferences">
+        <fieldset class="themes">
+          <legend class="sr">화면 테마</legend>
+          <label class="segment"><input type="radio" name="theme" value="light" checked><span>밝게</span></label>
+          <label class="segment"><input type="radio" name="theme" value="dark"><span>어둡게</span></label>
+        </fieldset>
+        <label class="visibility"><input type="checkbox" id="characters-visible" checked><span>캐릭터 표시</span></label>
+      </div>
+    </div>
+
+    <section id="workbench" tabindex="-1" aria-label="모션 작업대">
+      <div class="rig">
+        <div class="assembly">
+          <div class="stage" id="stage" tabindex="-1" role="group" aria-labelledby="person-name">
+            <div class="stage-head">
+              <div><h2 id="person-name">캐릭터 무대</h2><p id="person-description"></p></div>
+              <span class="readout" id="stage-state">대기</span>
+            </div>
+            <div class="stage-picture">
+              <canvas id="stage-sprite" width="48" height="48" role="img" aria-label="캐릭터 동작 프레임" hidden></canvas>
+              <p id="stage-message">캐릭터 원화를 불러오는 중입니다.</p>
+              <span class="stage-floor" aria-hidden="true"></span>
+            </div>
+            <div class="stage-foot"><span id="raster-label">48 × 48 px</span><span id="display-label">실제 래스터</span></div>
+          </div>
+          <div class="transport" role="group" aria-label="프레임 재생 제어">
+            <button id="toggle-play" class="button play" type="button" disabled><span class="play-mark" aria-hidden="true">▶</span> <span class="play-text">재생</span></button>
+            <button id="prev-frame" class="button step" type="button" disabled><span aria-hidden="true">←</span><span>이전 프레임</span></button>
+            <button id="next-frame" class="button step" type="button" disabled><span aria-hidden="true">→</span><span>다음 프레임</span></button>
+            <output id="frame-index" class="readout" aria-hidden="true">01 / 01</output>
+          </div>
+          <ol id="frame-strip" class="frame-strip" aria-label="프레임 바로가기"></ol>
+          <p id="play-status" class="sr" role="status"></p>
+        </div>
+
+        <div class="inspector">
+          <fieldset>
+            <legend>인물</legend>
+            <div id="people" class="people"></div>
+            <p id="art-status" class="support" role="status" hidden></p>
+          </fieldset>
+          <fieldset class="resolution">
+            <legend>원본 해상도</legend>
+            <label class="segment"><input type="radio" name="size" value="32"><span>32 px</span></label>
+            <label class="segment"><input type="radio" name="size" value="48" checked><span>48 px</span></label>
+            <label class="segment"><input type="radio" name="size" value="64"><span>64 px</span></label>
+          </fieldset>
+          <div class="motion-inspector">
+            <div class="motion-head">
+              <h2 id="motion-title">동작</h2>
+              <a class="stage-return" href="#stage">무대에서 보기 <span aria-hidden="true">↑</span></a>
+            </div>
+            <div id="motions" class="motions" role="group" aria-labelledby="motion-title"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contexts" id="previews" aria-labelledby="preview-title">
+      <div class="contexts-head">
+        <div><h2 id="preview-title">UI에서 보기</h2><p>캐릭터 표시를 꺼도 문구와 작업은 그대로 사용할 수 있습니다.</p></div>
+        <a href="sheet.html" class="sheet-link" data-sheet>디자인 시트 열기 <span aria-hidden="true">↗</span></a>
+      </div>
+      <fieldset class="contexts-picker">
+        <legend class="sr">미리 볼 UI 상황</legend>
+        <label class="segment"><input type="radio" name="context" value="loading"><span>불러오기</span></label>
+        <label class="segment"><input type="radio" name="context" value="analysis" checked><span>데이터 분석</span></label>
+        <label class="segment"><input type="radio" name="context" value="search"><span>검색</span></label>
+        <label class="segment"><input type="radio" name="context" value="empty"><span>빈 상태</span></label>
+        <label class="segment"><input type="radio" name="context" value="success"><span>완료</span></label>
+      </fieldset>
+      <div class="preview" id="ui-preview">
+        <div class="preview-copy" id="preview-copy"></div>
+        <div class="preview-art" id="preview-art" aria-hidden="true" hidden>
+          <canvas id="preview-sprite" width="48" height="48"></canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

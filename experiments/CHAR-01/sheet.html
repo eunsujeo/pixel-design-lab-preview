@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>캐릭터 원화 시트 · Personal Pixel Design Lab</title>
+  <link rel="stylesheet" href="playground.css">
+  <link rel="stylesheet" href="sheet.css">
+  <script defer src="art.js"></script>
+  <script defer src="art-motion.js"></script>
+  <script defer src="sheet.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 이동</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="player-link brand" href="index.html"><i aria-hidden="true"></i> 픽셀 공방</a>
+      <nav aria-label="캐릭터 연구"><a class="player-link" href="index.html">모션 작업실</a><a href="sheet.html" aria-current="page">원화 시트</a><button type="button" id="theme">테마 변경</button></nav>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <header class="sheet-intro"><h1>캐릭터 원화 시트</h1><p>같은 자세에서 머리와 옷의 윤곽을 비교하고, 작은 원도에서 어떤 선이 남는지 살펴보세요.</p></header>
+    <p id="load-status" role="status"></p>
+    <section aria-labelledby="lineup-title">
+      <div class="section-head"><h2 id="lineup-title">세 인물 비교</h2><div class="sheet-controls"><label for="base-size">원도 <select id="base-size"><option value="32">32px</option><option value="48" selected>48px</option><option value="64">64px</option></select></label><label for="expression">표정 <select id="expression"><option value="success">기쁨</option><option value="thinking">생각</option><option value="error">당황</option><option value="sleeping">잠듦</option></select></label><label><input type="checkbox" id="hide-names"> 이름 가리기</label><label><input type="checkbox" id="show-art" checked> 인물 표시</label></div></div>
+      <div id="lineup"></div>
+    </section>
+    <section class="study" aria-labelledby="study-title">
+      <div class="section-head"><h2 id="study-title">크기별 원도</h2><label for="study-person">인물 <select id="study-person"></select></label></div>
+      <p class="help">각 원도를 실제 크기와 192px 확대로 나란히 봅니다. 확대 칸은 픽셀을 정수 배로 표시합니다.</p>
+      <div id="sizes"></div>
+    </section>
+    <section class="files" aria-labelledby="files-title">
+      <h2 id="files-title">원화 파일</h2>
+      <ul id="original-files"></ul>
+    </section>
+    
+  </main>
+</body>
+</html>
