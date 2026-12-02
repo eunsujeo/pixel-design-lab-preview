@@ -1,0 +1,20 @@
+#compare { width:min(100% - 2rem, 75rem); margin:3rem auto; padding-block:2rem; border-top:1px solid currentColor; }
+#compare h2 { margin:0 0 1rem; font:inherit; font-size:clamp(1.5rem,3vw,2.3rem); font-weight:750; }
+#compare .compare-controls, #compare figcaption { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem 1.2rem; }
+#compare label { display:inline-flex; align-items:center; gap:.6rem; }
+#compare select { font:inherit; min-height:44px; padding:.25rem .4rem; color:inherit; background-color:transparent; border:1px solid currentColor; }
+#compare option { color:#211f24; background:#fff; }
+#compare .compare-frames { display:grid; grid-template-columns:repeat(var(--compare-count), minmax(0,1fr)); gap:1.1rem; margin-top:1rem; }
+#compare figure { min-width:0; margin:0; }
+#compare figcaption { justify-content:space-between; margin-bottom:.4rem; }
+#compare a { color:inherit; text-underline-offset:.2em; }
+#compare figure img { display:block; width:100%; height:auto; border:1px solid currentColor; box-sizing:border-box; }
+#compare [data-width="390"] figure img { max-width:390px; }
+#compare .compare-notes { margin:1.25rem 0 .75rem; max-width:56rem; line-height:1.7; word-break:keep-all; }
+#compare .compare-evidence { margin:.5rem 0; }
+@media(max-width:700px) { #compare .compare-frames { grid-template-columns:1fr; } }
+#compare .compare-grammar { margin:.8rem 0; width:100%; table-layout:fixed; border-collapse:collapse; }
+#compare .compare-grammar[hidden] { display:none; }
+#compare .compare-grammar caption { text-align:left; font-weight:700; margin-bottom:.5rem; }
+#compare .compare-grammar th, #compare .compare-grammar td { text-align:left; padding:.6rem .7rem .6rem 0; border-top:1px solid currentColor; line-height:1.5; vertical-align:top; word-break:keep-all; overflow-wrap:anywhere; }
+#compare .compare-grammar th:first-child { width:18%; }

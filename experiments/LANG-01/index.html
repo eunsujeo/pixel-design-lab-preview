@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f0c29">
+  <meta name="description" content="온실의 녹색, 밤 기차의 창문, 비 갠 골목의 반사. 세 장면으로 배우는 무료 픽셀 아트 입문 클래스.">
+  <title>픽셀 공방 — 한 칸씩 그리는 픽셀 아트</title>
+  <link rel="stylesheet" href="../LAND-02/kit.css">
+  <link rel="stylesheet" href="landing.css">
+  <script src="../LAND-02/px.js" defer></script>
+  <script src="../LAND-02/kan.js" defer></script>
+  <script src="../LAND-02/scenes.js" defer></script>
+  <script src="hand.js" defer></script>
+  <script src="landing.js" defer></script>
+  <script type="module" src="../LAND-02/landing-progress.js"></script>
+</head>
+<body>
+  <a class="skip" href="#lesson-links">수업 링크로 건너뛰기</a>
+  <main>
+    <section class="lang-hero" data-world="dawn" data-tone="deep" aria-labelledby="hero-title">
+      <div class="stage">
+        <canvas id="hero-scene" role="img" aria-label="노을 진 호숫가. 왼쪽에 불 켜진 유리 온실, 가운데에 다리를 건너는 밤 기차, 오른쪽에 네온 골목이 호수에 비친다."></canvas>
+      </div>
+      <header class="lang-top">
+        <a class="lang-wordmark" href="./">
+          <svg class="lang-mark" viewBox="0 0 9 9" aria-hidden="true">
+            <path d="M0 2h3v3H0zM0 6h3v3H0zM4 6h3v3H4z"/>
+            <path class="lang-mark-light" d="M5 1h3v3H5z"/>
+          </svg>
+          <span>픽셀 공방</span>
+        </a>
+        <nav class="lang-nav" aria-label="공방 메뉴">
+          <a href="../LAND-02/catalog.html">수업 목차</a>
+          <a href="../LAND-02/learning.html">내 학습<span class="lang-count" hidden></span></a>
+        </nav>
+      </header>
+
+      <div class="lang-copy">
+        <h1 id="hero-title">
+          <span id="headline-text">한 칸씩 그리는 픽셀 아트</span>
+          <canvas id="headline" aria-hidden="true" hidden></canvas>
+        </h1>
+        <p class="lang-lede">온실의 네 가지 녹색, 밤 기차의 창문 간격, 비 갠 골목의 반사.<span class="lang-lede-tail"> 세 장면을 직접 그리며 작은 칸으로 깊이와 움직임, 빛을 만드는 법을 배웁니다.</span></p>
+        <div class="lang-actions">
+          <a class="btn" id="start" href="../LAND-02/lesson.html?id=greenhouse">
+            <span><i data-icon="play" aria-hidden="true"></i><span id="start-label">1강부터 시작하기</span></span>
+          </a>
+          <a class="lang-secondary" href="../LAND-02/index.html#s1">세 장면 먼저 보기 <i data-icon="right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <nav class="lang-pins" aria-label="풍경 속 세 역">
+        <a class="lang-pin" href="../LAND-02/index.html#s1" data-station="greenhouse">
+          <i class="state" data-state="todo" aria-hidden="true"></i><b class="num">01</b><span>온실</span><span class="sr" data-status>안 봄</span>
+        </a>
+        <a class="lang-pin" href="../LAND-02/index.html#s2" data-station="night-train">
+          <i class="state" data-state="todo" aria-hidden="true"></i><b class="num">02</b><span>밤 기차</span><span class="sr" data-status>안 봄</span>
+        </a>
+        <a class="lang-pin" href="../LAND-02/index.html#s3" data-station="alley">
+          <i class="state" data-state="todo" aria-hidden="true"></i><b class="num">03</b><span>골목</span><span class="sr" data-status>안 봄</span>
+        </a>
+      </nav>
+
+      <div class="lang-paint" hidden>
+        <span id="paint-world" role="status">노을</span>
+        <button id="paint-next" type="button">
+          <span class="lang-swatch" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          색 바꾸기
+        </button>
+      </div>
+    </section>
+  </main>
+  <footer class="lang-footer" id="lesson-links" tabindex="-1">
+    <p class="lang-lede-extra">세 장면을 직접 그리며 작은 칸으로 깊이와 움직임, 빛을 만드는 법을 배웁니다.</p>
+    <nav aria-label="수업과 디자인 연구">
+      <a href="../LAND-02/catalog.html">수업 목차</a>
+      <a href="../LAND-02/learning.html">내 학습</a>
+      <a href="../LAND-01/index.html">LAND-01 랜딩</a>
+      <a href="../LAND-02/index.html">LAND-02 랜딩</a>
+      <a href="product.html">Product 분석</a>
+      <a href="type.html#compare">새 활자 비교</a>
+    </nav>
+  </footer>
+</body>
+</html>

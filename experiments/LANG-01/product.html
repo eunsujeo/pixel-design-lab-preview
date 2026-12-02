@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f0c29">
+  <title>도서관 이용 기록 · 픽셀 공방</title>
+  <link rel="stylesheet" href="../LAND-02/kit.css">
+  <link rel="stylesheet" href="product.css">
+  <script>if (new URLSearchParams(location.search).get('font') === 'system') document.documentElement.dataset.font = 'system';</script>
+  <script defer src="../LAND-02/kan.js"></script>
+  <script defer src="hand.js"></script>
+  <script type="module" src="product-view.js"></script>
+</head>
+<body data-world="dawn" data-metric="loans">
+  <a class="skip" href="#main">본문으로 이동</a>
+  <header class="top">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 9 9" aria-hidden="true"><path d="M0 2h3v3H0zM0 6h3v3H0zM4 6h3v3H4z"/><path class="brand-light" d="M5 1h3v3H5z"/></svg>
+      <span>픽셀 공방</span>
+    </a>
+    <nav aria-label="공방 메뉴"><a href="./">수강 랜딩</a><a href="type.html">활자 견본</a></nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <header class="heading">
+      <p class="folio">가상 도서관 · 2026년 11월</p>
+      <h1 id="page-title"><span class="plain">도서관 이용 기록</span><canvas id="title" aria-hidden="true"></canvas></h1>
+      <p class="insight" id="insight"></p>
+    </header>
+
+    <div class="board">
+      <section class="read" aria-label="합계와 집계 조건">
+        <div class="total">
+          <p class="total-label" id="total-label">주간 대출 합계</p>
+          <p class="figure"><strong class="num" id="total">0</strong><span class="unit">권</span></p>
+          <p class="mean" id="mean"></p>
+        </div>
+
+        <form id="controls" onsubmit="return false">
+          <fieldset class="periods">
+            <legend>집계 기간</legend>
+            <div class="period-list" id="periods"></div>
+          </fieldset>
+          <fieldset class="metrics">
+            <legend>집계 항목</legend>
+            <div class="metric-list">
+              <label class="metric"><input type="radio" name="metric" value="loans" checked>
+                <span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3h2v8H1zM4 5h2v6H4zM7 1h2v7H7zM10 3h1v1h-1zM10 1h1v1h-1zM9 2h1v1H9zM11 2h1v1h-1z"/></svg>대출</span></label>
+              <label class="metric"><input type="radio" name="metric" value="returns">
+                <span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3h2v8H1zM4 5h2v6H4zM7 4h2v7H7zM10 0h1v1h-1zM9 1h1v1H9zM11 1h1v1h-1zM10 2h1v1h-1z" transform="translate(0 0)"/></svg>반납</span></label>
+            </div>
+          </fieldset>
+        </form>
+      </section>
+
+      <section class="case" aria-labelledby="case-title">
+        <div class="case-head">
+          <h2 id="case-title">요일별 <span data-metric-name>대출</span></h2>
+          <p class="case-unit">책등 한 칸 = 1권 · 서가 한 줄 = 120권</p>
+        </div>
+        <div class="bookcase">
+          <table class="ledger" role="table">
+            <caption class="sr">요일별 <span data-metric-name>대출</span> 권수. 그림과 숫자가 같은 값을 보여 줍니다.</caption>
+            <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">날짜</th><th scope="col" role="columnheader" aria-hidden="true">서가</th><th scope="col" role="columnheader">권수</th></tr></thead>
+            <tbody id="days" role="rowgroup"></tbody>
+            <tfoot aria-hidden="true"><tr><td></td><td class="shelf"><div class="axis" id="axis"><span>0</span><span>60</span><span>120권</span></div></td><td></td></tr></tfoot>
+          </table>
+        </div>
+        <ul class="legend">
+          <li><i class="k k-ten"></i>밝은 책은 열 권째</li>
+          <li><i class="k k-peak"></i>깃발은 가장 많은 날</li>
+          <li><i class="k k-cat"></i>고양이는 가장 한가한 날</li>
+        </ul>
+      </section>
+    </div>
+    <p class="source">시각 비교용 가상 도서관 집계 · 단위는 권</p>
+  </main>
+  <p class="sr" id="status" role="status" aria-live="polite"></p>
+</body>
+</html>

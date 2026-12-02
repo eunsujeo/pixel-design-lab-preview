@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e6">
+  <title>활자 견본 · 픽셀 공방</title>
+  <link rel="stylesheet" href="../LAND-02/kit.css">
+  <link rel="stylesheet" href="type.css">
+  <script defer src="../LAND-02/kan.js"></script>
+  <script defer src="hand.js"></script>
+  <script defer src="type.js"></script>
+</head>
+<body data-world="paper">
+  <a class="skip" href="#main">본문으로 이동</a>
+  <header class="top">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 9 9" aria-hidden="true"><path d="M0 2h3v3H0zM0 6h3v3H0zM4 6h3v3H4z"/><path d="M5 1h3v3H5z"/></svg>
+      <span>픽셀 공방</span>
+    </a>
+    <nav aria-label="공방 메뉴"><a href="./">수강 랜딩</a><a href="product.html">도서관 이용 기록</a></nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <header class="heading">
+      <p class="folio">LANG-01 · 활자 견본</p>
+      <h1>손으로 찍은 글자를 같은 문구로 나란히 놓고 봅니다</h1>
+      <p class="lede">제목에 쓰는 글자 39자(한글 23, 숫자 10, 영문 5, 가운뎃점)를 18칸 높이로 한 칸씩 직접 놓았습니다. 조합 규칙으로 만든 칸 글자, Galmuri11과 나란히 두고 어색한 글자를 고칩니다. 어느 쪽을 쓸지는 정하지 않았습니다.</p>
+    </header>
+
+    <section aria-labelledby="t-same">
+      <h2 id="t-same">같은 문구, 네 가지 글자</h2>
+      <p class="note">칸은 정수 배로만 키우므로 네 줄의 글자 높이는 48 · 52 · 54 · 54px로 조금 다릅니다. 아래 두 줄(굵은 칸 글자와 수제 글리프)은 둘 다 18칸 × 3 = 54px, 획 2칸이어서 두 줄의 차이는 글자 모양뿐입니다. 수제 글리프에 없는 글자는 굵은 칸 글자로 대신 그리고 <b class="fb">갈색</b>으로 표시합니다. 마지막 문구의 ‘값’이 그런 글자입니다.</p>
+      <div class="pick" role="group" aria-label="비교할 문구">
+        <button type="button" aria-pressed="true" data-phrase="한 칸씩 그리는 픽셀 아트">한 칸씩 그리는 픽셀 아트</button>
+        <button type="button" aria-pressed="false" data-phrase="도서관 이용 기록">도서관 이용 기록</button>
+        <button type="button" aria-pressed="false" data-phrase="2주 대출 420권">2주 대출 420권</button>
+        <button type="button" aria-pressed="false" data-phrase="픽셀 공방 PIXEL 03">픽셀 공방 PIXEL 03</button>
+        <button type="button" aria-pressed="false" data-phrase="픽셀 값 PIXEL 03">픽셀 값 PIXEL 03 <small>없는 글자 포함</small></button>
+      </div>
+      <div class="rows" id="same">
+        <div class="row"><p class="name"><b>Galmuri11</b><span>12px 원도 × 4 = 48px</span></p><div class="scroll" tabindex="0" role="group" aria-label="Galmuri11로 그린 문구"><canvas data-face="galmuri" data-cell="4"></canvas></div></div>
+        <div class="row"><p class="name"><b>칸 글자 · 가는 획</b><span>13칸 × 4 = 52px, 획 1칸</span></p><div class="scroll" tabindex="0" role="group" aria-label="가는 칸 글자로 그린 문구"><canvas data-face="thin" data-cell="4"></canvas></div></div>
+        <div class="row"><p class="name"><b>칸 글자 · 굵은 획</b><span>18칸 × 3 = 54px, 획 2칸</span></p><div class="scroll" tabindex="0" role="group" aria-label="굵은 칸 글자로 그린 문구"><canvas data-face="bold" data-cell="3"></canvas></div></div>
+        <div class="row new"><p class="name"><b>수제 글리프</b><span>18칸 × 3 = 54px, 획 2칸</span><span class="fbnote" id="fbnote" role="status"></span></p><div class="scroll" tabindex="0" role="group" aria-label="수제 글리프로 그린 문구"><canvas data-face="hand" data-cell="3"></canvas></div></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-fix">
+      <h2 id="t-fix">어색했던 글자, 같은 칸 수로</h2>
+      <p class="note">왼쪽부터 Galmuri11, 굵은 칸 글자, 수제 글리프입니다. 칸 글자와 수제 글리프는 같은 18칸을 같은 배율로 키웠고, Galmuri11은 12px 원도를 비슷한 높이가 되게 키웠습니다. 여기 실린 수제 글리프 여덟 자는 모두 직접 찍은 것이고 대체한 글자는 없습니다.</p>
+      <div class="fixes" id="fixes"></div>
+    </section>
+
+    <section aria-labelledby="t-set">
+      <h2 id="t-set">찍어 둔 글자 전부</h2>
+      <p class="note">글자 상자는 한글 15~16칸, 숫자·영문 10칸 너비입니다. 여기에 없는 글자를 쓰면 굵은 칸 글자가 섞입니다.</p>
+      <div class="scroll" tabindex="0" role="group" aria-label="수제 글리프 39자"><div class="set" id="set"></div></div>
+    </section>
+
+    <section aria-labelledby="t-read" class="verdict">
+      <h2 id="t-read">보이는 것과 남는 한계</h2>
+      <ul>
+        <li><b>나아진 것.</b> 쌍시옷이 다른 획과 같은 굵기가 됐습니다. 받침 ㄹ과 첫소리 ㄹ의 세 가로획 사이에 한 칸씩 틈이 생겼습니다. ㄱ·ㅋ의 세로획 끝을 한 칸 안으로 들였고, ㅅ·ㅈ은 계단 사선으로 벌렸습니다. 숫자 2와 4가 한글 자모로 읽히지 않고, 숫자·영문 높이가 한글과 같아졌습니다.</li>
+        <li><b>잃은 것.</b> 39자뿐입니다. 본문이나 사용자가 쓰는 문구에는 쓸 수 없고, 제목이 바뀌면 글자를 새로 찍어야 합니다. 높이도 18칸 하나입니다.</li>
+        <li><b>섞일 때.</b> 없는 글자는 굵은 칸 글자가 대신합니다. 획 굵기와 높이가 같아 한 줄에 놓이지만, ㅇ의 모서리와 사선 처리가 달라 가까이서는 구별됩니다.</li>
+        <li><b>아직 어색한 것.</b> ‘출’과 ‘록’은 18칸 안에 가로획이 다섯 줄 이상 들어가 여전히 빽빽합니다. ‘씩’은 다른 글자보다 한 칸 넓습니다.</li>
+        <li><b>역할.</b> 숫자와 작은 표식은 Galmuri11을 24·48px로, 읽는 글은 Pretendard를 그대로 씁니다. 수제 글리프와 칸 글자는 화면 제목 한 줄에만 놓습니다.</li>
+      </ul>
+      <p class="note">수제 글리프와 칸 글자는 이 실험에서 직접 그린 것으로 기존 글꼴의 윤곽을 가져오지 않았습니다. 비교에 쓴 Galmuri11(Copyright © 2019–2025 Lee Minseo)과 본문 Pretendard(Copyright © 2021 Kil Hyung-jin)는 SIL OFL 1.1로 배포되며 고치지 않고 그대로 실었습니다. <a href="../LAND-02/fonts/licenses/galmuri.txt">Galmuri 라이선스</a> · <a href="../LAND-02/fonts/licenses/pretendard.txt">Pretendard 라이선스</a></p>
+    </section>
+  </main>
+
+  <section id="compare"></section><script defer src="compare.js"></script><link rel="stylesheet" href="compare.css">
+</body>
+</html>

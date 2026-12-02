@@ -1,0 +1,2878 @@
+{
+  "browser": "146.0.7680.165",
+  "deviceScaleFactor": 1,
+  "reducedMotion": "reduce",
+  "mockStorage": {},
+  "conditions": "Fresh context per route. Product initial view: 2026-11-23 through 2026-11-29, loans, 420 books. WebP encodes the first viewport losslessly; PNG captures the whole document after visiting its sections and waiting for fonts, images and canvas paint. Artwork records compare the corresponding visible pixels of the saved screenshot to an actual viewport.",
+  "captures": [
+    {
+      "filename": "1440-land01-hero.webp",
+      "dimensions": [
+        1440,
+        900
+      ],
+      "route": "experiments/LAND-01/",
+      "title": "한 칸씩 그리는 픽셀 아트",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "34880cfffc6d13821de439f18d0d182244f1495156159ebf4b5ab323e274ba50",
+      "sha256": "65be8432e7b748848546e5b63c2758ff7187cb578c4327e8f6e88fd2605d78a9",
+      "artwork": [
+        {
+          "id": "hero-scene",
+          "area": [
+            0,
+            0,
+            1440,
+            900
+          ],
+          "paintedSamples": 5917,
+          "viewportInk": 5573,
+          "matchingInk": 5573,
+          "confirmedColors": 89,
+          "sampledBitmapColors": 92
+        },
+        {
+          "id": "headline",
+          "area": [
+            95,
+            131,
+            948,
+            300
+          ],
+          "paintedSamples": 938,
+          "viewportInk": 880,
+          "matchingInk": 880,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        }
+      ],
+      "errors": []
+    },
+    {
+      "filename": "1440-land02-hero.webp",
+      "dimensions": [
+        1440,
+        900
+      ],
+      "route": "experiments/LAND-02/",
+      "title": "한 칸씩 그리는 픽셀 아트",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "91ad7ebe60b19265f105266b33de875858d75716b6cc877e96f23d8380763b41",
+      "sha256": "6bd017b13e4632f8bb2a37511d09a5b29c51f012eaf56df4099bfe733eaede86",
+      "artwork": [
+        {
+          "id": "hero-scene",
+          "area": [
+            0,
+            0,
+            1440,
+            900
+          ],
+          "paintedSamples": 5917,
+          "viewportInk": 5636,
+          "matchingInk": 5636,
+          "confirmedColors": 84,
+          "sampledBitmapColors": 94
+        },
+        {
+          "id": "headline",
+          "area": [
+            95,
+            131,
+            784,
+            72
+          ],
+          "paintedSamples": 1929,
+          "viewportInk": 1817,
+          "matchingInk": 1817,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        }
+      ],
+      "errors": []
+    },
+    {
+      "filename": "1440-landing.png",
+      "dimensions": [
+        1440,
+        992
+      ],
+      "route": "experiments/LANG-01/index.html",
+      "title": "한 칸씩 그리는 픽셀 아트",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "42db65fbb18409ea499932fbaf7b5545b50766c30f6379dfe5855f2a1db63e7d",
+      "sha256": "097969df754b27869c36c2fc9a12468ac67b2592990898fbec078272a79e16ed",
+      "artwork": [
+        {
+          "id": "hero-scene",
+          "area": [
+            0,
+            0,
+            1440,
+            900
+          ],
+          "paintedSamples": 5917,
+          "viewportInk": 5620,
+          "matchingInk": 5617,
+          "confirmedColors": 131,
+          "sampledBitmapColors": 132
+        },
+        {
+          "id": "headline",
+          "area": [
+            80,
+            135,
+            945,
+            90
+          ],
+          "paintedSamples": 1955,
+          "viewportInk": 1955,
+          "matchingInk": 1955,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        }
+      ],
+      "scrollOnly": [],
+      "errors": []
+    },
+    {
+      "filename": "1440-new-hero.webp",
+      "dimensions": [
+        1440,
+        900
+      ],
+      "route": "experiments/LANG-01/index.html",
+      "title": "한 칸씩 그리는 픽셀 아트",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "42db65fbb18409ea499932fbaf7b5545b50766c30f6379dfe5855f2a1db63e7d",
+      "sha256": "c5bd2423da37d07585eca7d0e3f76721ba0364e3d743f81016704942994b5ecc",
+      "artwork": [
+        {
+          "id": "hero-scene",
+          "area": [
+            0,
+            0,
+            1440,
+            900
+          ],
+          "paintedSamples": 5917,
+          "viewportInk": 5620,
+          "matchingInk": 5620,
+          "confirmedColors": 131,
+          "sampledBitmapColors": 132
+        },
+        {
+          "id": "headline",
+          "area": [
+            80,
+            135,
+            945,
+            90
+          ],
+          "paintedSamples": 1955,
+          "viewportInk": 1955,
+          "matchingInk": 1955,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        }
+      ],
+      "errors": []
+    },
+    {
+      "filename": "1440-new-product.webp",
+      "dimensions": [
+        1440,
+        900
+      ],
+      "route": "experiments/LANG-01/product.html",
+      "title": "도서관 이용 기록",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "d2aa130f7f808f8de6de3a8f9dd6e72f3d1671d197936ebabb2f6893476c6619",
+      "sha256": "43f6c05603cae7102fed90d810af7674c321c26daf25e2ddb4ab660c1121917b",
+      "artwork": [
+        {
+          "id": "title",
+          "area": [
+            64,
+            134,
+            524,
+            72
+          ],
+          "paintedSamples": 1855,
+          "viewportInk": 1855,
+          "matchingInk": 1855,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "canvas-1",
+          "area": [
+            82,
+            590,
+            81,
+            36
+          ],
+          "paintedSamples": 1026,
+          "viewportInk": 1026,
+          "matchingInk": 1026,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        },
+        {
+          "id": "canvas-2",
+          "area": [
+            256,
+            590,
+            81,
+            36
+          ],
+          "paintedSamples": 1161,
+          "viewportInk": 1161,
+          "matchingInk": 1161,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        },
+        {
+          "id": "canvas-3",
+          "area": [
+            535,
+            369,
+            732,
+            60
+          ],
+          "paintedSamples": 1329,
+          "viewportInk": 1329,
+          "matchingInk": 1329,
+          "confirmedColors": 12,
+          "sampledBitmapColors": 12
+        },
+        {
+          "id": "canvas-4",
+          "area": [
+            535,
+            429,
+            732,
+            60
+          ],
+          "paintedSamples": 2004,
+          "viewportInk": 2004,
+          "matchingInk": 2004,
+          "confirmedColors": 13,
+          "sampledBitmapColors": 13
+        },
+        {
+          "id": "canvas-5",
+          "area": [
+            535,
+            489,
+            732,
+            60
+          ],
+          "paintedSamples": 1764,
+          "viewportInk": 1764,
+          "matchingInk": 1764,
+          "confirmedColors": 13,
+          "sampledBitmapColors": 13
+        },
+        {
+          "id": "canvas-6",
+          "area": [
+            535,
+            549,
+            732,
+            60
+          ],
+          "paintedSamples": 2214,
+          "viewportInk": 2214,
+          "matchingInk": 2214,
+          "confirmedColors": 13,
+          "sampledBitmapColors": 13
+        },
+        {
+          "id": "canvas-7",
+          "area": [
+            535,
+            609,
+            732,
+            60
+          ],
+          "paintedSamples": 2454,
+          "viewportInk": 2454,
+          "matchingInk": 2454,
+          "confirmedColors": 13,
+          "sampledBitmapColors": 13
+        },
+        {
+          "id": "canvas-8",
+          "area": [
+            535,
+            669,
+            732,
+            60
+          ],
+          "paintedSamples": 3486,
+          "viewportInk": 3486,
+          "matchingInk": 3486,
+          "confirmedColors": 15,
+          "sampledBitmapColors": 15
+        },
+        {
+          "id": "canvas-9",
+          "area": [
+            535,
+            729,
+            732,
+            60
+          ],
+          "paintedSamples": 2769,
+          "viewportInk": 2769,
+          "matchingInk": 2769,
+          "confirmedColors": 13,
+          "sampledBitmapColors": 13
+        }
+      ],
+      "product": {
+        "total": 420,
+        "metric": "loans",
+        "period": "2026-11-23",
+        "counts": [
+          27,
+          49,
+          41,
+          58,
+          67,
+          103,
+          75
+        ]
+      },
+      "errors": []
+    },
+    {
+      "filename": "1440-old-product.webp",
+      "dimensions": [
+        1440,
+        900
+      ],
+      "route": "experiments/LAND-02/transfer.html#analytics",
+      "title": "도서관 이용 기록",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "1e3767dcc4cdbf3c16757a10e374cdcc265fb405e966d34a9286750c4d7f1d4a",
+      "sha256": "eb50b0a0e2a514d671c79b9cc6859a4e352250fe75741199ff435ff7da9c38d2",
+      "artwork": [
+        {
+          "id": "canvas-0",
+          "area": [
+            74,
+            207,
+            393,
+            54
+          ],
+          "paintedSamples": 1800,
+          "viewportInk": 1800,
+          "matchingInk": 1800,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        }
+      ],
+      "product": {
+        "total": 420,
+        "metric": "loans",
+        "period": "2026.11.23 – 11.29",
+        "counts": [
+          27,
+          49,
+          41,
+          58,
+          67,
+          103,
+          75
+        ]
+      },
+      "errors": []
+    },
+    {
+      "filename": "1440-product.png",
+      "dimensions": [
+        1440,
+        995
+      ],
+      "route": "experiments/LANG-01/product.html",
+      "title": "도서관 이용 기록",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "d2aa130f7f808f8de6de3a8f9dd6e72f3d1671d197936ebabb2f6893476c6619",
+      "sha256": "fb97e57b589d24f472c54dcb0448a0c8aa0898689141d44a24cab15e9929d14e",
+      "artwork": [
+        {
+          "id": "title",
+          "area": [
+            64,
+            134,
+            524,
+            72
+          ],
+          "paintedSamples": 1855,
+          "viewportInk": 1855,
+          "matchingInk": 1855,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "canvas-1",
+          "area": [
+            82,
+            590,
+            81,
+            36
+          ],
+          "paintedSamples": 1026,
+          "viewportInk": 1026,
+          "matchingInk": 1026,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        },
+        {
+          "id": "canvas-2",
+          "area": [
+            256,
+            590,
+            81,
+            36
+          ],
+          "paintedSamples": 1161,
+          "viewportInk": 1161,
+          "matchingInk": 1161,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        },
+        {
+          "id": "canvas-3",
+          "area": [
+            535,
+            369,
+            732,
+            60
+          ],
+          "paintedSamples": 1329,
+          "viewportInk": 1329,
+          "matchingInk": 1329,
+          "confirmedColors": 12,
+          "sampledBitmapColors": 12
+        },
+        {
+          "id": "canvas-4",
+          "area": [
+            535,
+            429,
+            732,
+            60
+          ],
+          "paintedSamples": 2004,
+          "viewportInk": 2004,
+          "matchingInk": 2004,
+          "confirmedColors": 13,
+          "sampledBitmapColors": 13
+        },
+        {
+          "id": "canvas-5",
+          "area": [
+            535,
+            489,
+            732,
+            60
+          ],
+          "paintedSamples": 1764,
+          "viewportInk": 1764,
+          "matchingInk": 1764,
+          "confirmedColors": 13,
+          "sampledBitmapColors": 13
+        },
+        {
+          "id": "canvas-6",
+          "area": [
+            535,
+            549,
+            732,
+            60
+          ],
+          "paintedSamples": 2214,
+          "viewportInk": 2214,
+          "matchingInk": 2214,
+          "confirmedColors": 13,
+          "sampledBitmapColors": 13
+        },
+        {
+          "id": "canvas-7",
+          "area": [
+            535,
+            609,
+            732,
+            60
+          ],
+          "paintedSamples": 2454,
+          "viewportInk": 2454,
+          "matchingInk": 2454,
+          "confirmedColors": 13,
+          "sampledBitmapColors": 13
+        },
+        {
+          "id": "canvas-8",
+          "area": [
+            535,
+            669,
+            732,
+            60
+          ],
+          "paintedSamples": 3486,
+          "viewportInk": 3486,
+          "matchingInk": 3486,
+          "confirmedColors": 15,
+          "sampledBitmapColors": 15
+        },
+        {
+          "id": "canvas-9",
+          "area": [
+            535,
+            729,
+            732,
+            60
+          ],
+          "paintedSamples": 2769,
+          "viewportInk": 2769,
+          "matchingInk": 2769,
+          "confirmedColors": 13,
+          "sampledBitmapColors": 13
+        }
+      ],
+      "scrollOnly": [],
+      "product": {
+        "total": 420,
+        "metric": "loans",
+        "period": "2026-11-23",
+        "counts": [
+          27,
+          49,
+          41,
+          58,
+          67,
+          103,
+          75
+        ]
+      },
+      "errors": []
+    },
+    {
+      "filename": "1440-type.png",
+      "dimensions": [
+        1440,
+        4576
+      ],
+      "route": "experiments/LANG-01/type.html",
+      "title": "손으로 찍은 글자를 같은 문구로 나란히 놓고 봅니다",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "94335636258855c8948ada92f8cf55c7a2259aa6cfec6cdbc729dd47cbd2903d",
+      "sha256": "68f8e87b2b74efe8702c5e53716a2c7a681041fc83352ab73fc34defda9fd661",
+      "artwork": [
+        {
+          "id": "canvas-0",
+          "area": [
+            334,
+            543,
+            540,
+            48
+          ],
+          "paintedSamples": 1076,
+          "viewportInk": 1076,
+          "matchingInk": 1076,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "canvas-1",
+          "area": [
+            334,
+            651,
+            556,
+            52
+          ],
+          "paintedSamples": 1112,
+          "viewportInk": 1112,
+          "matchingInk": 1112,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "canvas-2",
+          "area": [
+            334,
+            763,
+            588,
+            54
+          ],
+          "paintedSamples": 1713,
+          "viewportInk": 1713,
+          "matchingInk": 1713,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "canvas-3",
+          "area": [
+            334,
+            878,
+            591,
+            54
+          ],
+          "paintedSamples": 1692,
+          "viewportInk": 1692,
+          "matchingInk": 1692,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 씩-4",
+          "area": [
+            140,
+            1239,
+            132,
+            144
+          ],
+          "paintedSamples": 1311,
+          "viewportInk": 1311,
+          "matchingInk": 1311,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 씩-5",
+          "area": [
+            288,
+            1239,
+            120,
+            144
+          ],
+          "paintedSamples": 1598,
+          "viewportInk": 1598,
+          "matchingInk": 1598,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 씩-6",
+          "area": [
+            424,
+            1239,
+            128,
+            144
+          ],
+          "paintedSamples": 2047,
+          "viewportInk": 2047,
+          "matchingInk": 2047,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 록-7",
+          "area": [
+            748,
+            1217,
+            132,
+            144
+          ],
+          "paintedSamples": 2029,
+          "viewportInk": 2029,
+          "matchingInk": 2029,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 록-8",
+          "area": [
+            896,
+            1217,
+            120,
+            144
+          ],
+          "paintedSamples": 2380,
+          "viewportInk": 2380,
+          "matchingInk": 2380,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 록-9",
+          "area": [
+            1032,
+            1217,
+            120,
+            144
+          ],
+          "paintedSamples": 2476,
+          "viewportInk": 2476,
+          "matchingInk": 2476,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 출-10",
+          "area": [
+            140,
+            1540,
+            132,
+            144
+          ],
+          "paintedSamples": 2306,
+          "viewportInk": 2306,
+          "matchingInk": 2306,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 출-11",
+          "area": [
+            288,
+            1540,
+            120,
+            144
+          ],
+          "paintedSamples": 2802,
+          "viewportInk": 2802,
+          "matchingInk": 2802,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 출-12",
+          "area": [
+            424,
+            1540,
+            120,
+            144
+          ],
+          "paintedSamples": 2477,
+          "viewportInk": 2477,
+          "matchingInk": 2477,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 관-13",
+          "area": [
+            748,
+            1540,
+            132,
+            144
+          ],
+          "paintedSamples": 1507,
+          "viewportInk": 1507,
+          "matchingInk": 1507,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 관-14",
+          "area": [
+            896,
+            1540,
+            120,
+            144
+          ],
+          "paintedSamples": 1858,
+          "viewportInk": 1858,
+          "matchingInk": 1858,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 관-15",
+          "area": [
+            1032,
+            1540,
+            120,
+            144
+          ],
+          "paintedSamples": 1822,
+          "viewportInk": 1822,
+          "matchingInk": 1822,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 셀-16",
+          "area": [
+            140,
+            1841,
+            132,
+            144
+          ],
+          "paintedSamples": 1786,
+          "viewportInk": 1786,
+          "matchingInk": 1786,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 셀-17",
+          "area": [
+            288,
+            1841,
+            120,
+            144
+          ],
+          "paintedSamples": 2677,
+          "viewportInk": 2677,
+          "matchingInk": 2677,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 셀-18",
+          "area": [
+            424,
+            1841,
+            120,
+            144
+          ],
+          "paintedSamples": 2662,
+          "viewportInk": 2662,
+          "matchingInk": 2662,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 주-19",
+          "area": [
+            748,
+            1841,
+            132,
+            144
+          ],
+          "paintedSamples": 1278,
+          "viewportInk": 1278,
+          "matchingInk": 1278,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 주-20",
+          "area": [
+            896,
+            1841,
+            120,
+            144
+          ],
+          "paintedSamples": 1635,
+          "viewportInk": 1635,
+          "matchingInk": 1635,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 주-21",
+          "area": [
+            1032,
+            1841,
+            120,
+            144
+          ],
+          "paintedSamples": 1662,
+          "viewportInk": 1662,
+          "matchingInk": 1662,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 2-22",
+          "area": [
+            140,
+            2165,
+            84,
+            144
+          ],
+          "paintedSamples": 1078,
+          "viewportInk": 1012,
+          "matchingInk": 1012,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 2-23",
+          "area": [
+            240,
+            2165,
+            72,
+            144
+          ],
+          "paintedSamples": 1470,
+          "viewportInk": 1239,
+          "matchingInk": 1239,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 2-24",
+          "area": [
+            328,
+            2165,
+            80,
+            144
+          ],
+          "paintedSamples": 1554,
+          "viewportInk": 1302,
+          "matchingInk": 1302,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 4-25",
+          "area": [
+            748,
+            2165,
+            84,
+            144
+          ],
+          "paintedSamples": 1320,
+          "viewportInk": 1166,
+          "matchingInk": 1166,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 4-26",
+          "area": [
+            848,
+            2165,
+            72,
+            144
+          ],
+          "paintedSamples": 1134,
+          "viewportInk": 959,
+          "matchingInk": 959,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 4-27",
+          "area": [
+            936,
+            2165,
+            80,
+            144
+          ],
+          "paintedSamples": 1491,
+          "viewportInk": 1260,
+          "matchingInk": 1260,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "0-28",
+          "area": [
+            120,
+            2502,
+            30,
+            54
+          ],
+          "paintedSamples": 756,
+          "viewportInk": 756,
+          "matchingInk": 756,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "1-29",
+          "area": [
+            179,
+            2502,
+            30,
+            54
+          ],
+          "paintedSamples": 423,
+          "viewportInk": 423,
+          "matchingInk": 423,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "2-30",
+          "area": [
+            238,
+            2502,
+            30,
+            54
+          ],
+          "paintedSamples": 666,
+          "viewportInk": 666,
+          "matchingInk": 666,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "3-31",
+          "area": [
+            297,
+            2502,
+            30,
+            54
+          ],
+          "paintedSamples": 594,
+          "viewportInk": 594,
+          "matchingInk": 594,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "4-32",
+          "area": [
+            356,
+            2502,
+            30,
+            54
+          ],
+          "paintedSamples": 639,
+          "viewportInk": 639,
+          "matchingInk": 639,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "5-33",
+          "area": [
+            415,
+            2502,
+            30,
+            54
+          ],
+          "paintedSamples": 711,
+          "viewportInk": 711,
+          "matchingInk": 711,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "6-34",
+          "area": [
+            474,
+            2502,
+            30,
+            54
+          ],
+          "paintedSamples": 765,
+          "viewportInk": 765,
+          "matchingInk": 765,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "7-35",
+          "area": [
+            533,
+            2502,
+            30,
+            54
+          ],
+          "paintedSamples": 468,
+          "viewportInk": 468,
+          "matchingInk": 468,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "8-36",
+          "area": [
+            592,
+            2502,
+            30,
+            54
+          ],
+          "paintedSamples": 828,
+          "viewportInk": 828,
+          "matchingInk": 828,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "9-37",
+          "area": [
+            651,
+            2502,
+            30,
+            54
+          ],
+          "paintedSamples": 765,
+          "viewportInk": 765,
+          "matchingInk": 765,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "한-38",
+          "area": [
+            710,
+            2502,
+            45,
+            54
+          ],
+          "paintedSamples": 1098,
+          "viewportInk": 1098,
+          "matchingInk": 1098,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "칸-39",
+          "area": [
+            769,
+            2502,
+            45,
+            54
+          ],
+          "paintedSamples": 1008,
+          "viewportInk": 1008,
+          "matchingInk": 1008,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "씩-40",
+          "area": [
+            828,
+            2502,
+            48,
+            54
+          ],
+          "paintedSamples": 1188,
+          "viewportInk": 1188,
+          "matchingInk": 1188,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "그-41",
+          "area": [
+            120,
+            2574,
+            45,
+            54
+          ],
+          "paintedSamples": 666,
+          "viewportInk": 666,
+          "matchingInk": 666,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "리-42",
+          "area": [
+            179,
+            2574,
+            45,
+            54
+          ],
+          "paintedSamples": 1044,
+          "viewportInk": 1044,
+          "matchingInk": 1044,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "는-43",
+          "area": [
+            238,
+            2574,
+            45,
+            54
+          ],
+          "paintedSamples": 900,
+          "viewportInk": 900,
+          "matchingInk": 900,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "픽-44",
+          "area": [
+            297,
+            2574,
+            45,
+            54
+          ],
+          "paintedSamples": 1116,
+          "viewportInk": 1116,
+          "matchingInk": 1116,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "셀-45",
+          "area": [
+            356,
+            2574,
+            45,
+            54
+          ],
+          "paintedSamples": 1422,
+          "viewportInk": 1422,
+          "matchingInk": 1422,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "아-46",
+          "area": [
+            415,
+            2574,
+            45,
+            54
+          ],
+          "paintedSamples": 936,
+          "viewportInk": 936,
+          "matchingInk": 936,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "트-47",
+          "area": [
+            474,
+            2574,
+            45,
+            54
+          ],
+          "paintedSamples": 1026,
+          "viewportInk": 1026,
+          "matchingInk": 1026,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "도-48",
+          "area": [
+            533,
+            2574,
+            45,
+            54
+          ],
+          "paintedSamples": 882,
+          "viewportInk": 882,
+          "matchingInk": 882,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "서-49",
+          "area": [
+            592,
+            2574,
+            45,
+            54
+          ],
+          "paintedSamples": 864,
+          "viewportInk": 864,
+          "matchingInk": 864,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "관-50",
+          "area": [
+            651,
+            2574,
+            45,
+            54
+          ],
+          "paintedSamples": 972,
+          "viewportInk": 972,
+          "matchingInk": 972,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "이-51",
+          "area": [
+            710,
+            2574,
+            45,
+            54
+          ],
+          "paintedSamples": 900,
+          "viewportInk": 900,
+          "matchingInk": 900,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "용-52",
+          "area": [
+            769,
+            2574,
+            45,
+            54
+          ],
+          "paintedSamples": 1062,
+          "viewportInk": 1062,
+          "matchingInk": 1062,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "기-53",
+          "area": [
+            828,
+            2574,
+            45,
+            54
+          ],
+          "paintedSamples": 756,
+          "viewportInk": 756,
+          "matchingInk": 756,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "록-54",
+          "area": [
+            120,
+            2646,
+            45,
+            54
+          ],
+          "paintedSamples": 1314,
+          "viewportInk": 1314,
+          "matchingInk": 1314,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "공-55",
+          "area": [
+            179,
+            2646,
+            45,
+            54
+          ],
+          "paintedSamples": 936,
+          "viewportInk": 936,
+          "matchingInk": 936,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "방-56",
+          "area": [
+            238,
+            2646,
+            45,
+            54
+          ],
+          "paintedSamples": 1170,
+          "viewportInk": 1170,
+          "matchingInk": 1170,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "대-57",
+          "area": [
+            297,
+            2646,
+            45,
+            54
+          ],
+          "paintedSamples": 1116,
+          "viewportInk": 1116,
+          "matchingInk": 1116,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "출-58",
+          "area": [
+            356,
+            2646,
+            45,
+            54
+          ],
+          "paintedSamples": 1350,
+          "viewportInk": 1350,
+          "matchingInk": 1350,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "권-59",
+          "area": [
+            415,
+            2646,
+            45,
+            54
+          ],
+          "paintedSamples": 972,
+          "viewportInk": 972,
+          "matchingInk": 972,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "주-60",
+          "area": [
+            474,
+            2646,
+            45,
+            54
+          ],
+          "paintedSamples": 882,
+          "viewportInk": 882,
+          "matchingInk": 882,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "P-61",
+          "area": [
+            533,
+            2646,
+            30,
+            54
+          ],
+          "paintedSamples": 648,
+          "viewportInk": 648,
+          "matchingInk": 648,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "I-62",
+          "area": [
+            592,
+            2646,
+            18,
+            54
+          ],
+          "paintedSamples": 468,
+          "viewportInk": 468,
+          "matchingInk": 468,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "X-63",
+          "area": [
+            651,
+            2646,
+            30,
+            54
+          ],
+          "paintedSamples": 612,
+          "viewportInk": 612,
+          "matchingInk": 612,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "E-64",
+          "area": [
+            710,
+            2646,
+            30,
+            54
+          ],
+          "paintedSamples": 738,
+          "viewportInk": 738,
+          "matchingInk": 738,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "L-65",
+          "area": [
+            769,
+            2646,
+            30,
+            54
+          ],
+          "paintedSamples": 468,
+          "viewportInk": 468,
+          "matchingInk": 468,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "·-66",
+          "area": [
+            828,
+            2646,
+            6,
+            54
+          ],
+          "paintedSamples": 36,
+          "viewportInk": 36,
+          "matchingInk": 36,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        }
+      ],
+      "scrollOnly": [],
+      "gallery": [
+        "/reviews/evidence/LANG-01/1440-land01-hero.webp",
+        "/reviews/evidence/LANG-01/1440-land02-hero.webp",
+        "/reviews/evidence/LANG-01/1440-new-hero.webp",
+        "/reviews/evidence/LANG-01/1440-new-product.webp",
+        "/reviews/evidence/LANG-01/1440-old-product.webp",
+        "/reviews/evidence/LANG-01/390-land01-hero.webp",
+        "/reviews/evidence/LANG-01/390-land02-hero.webp",
+        "/reviews/evidence/LANG-01/390-new-hero.webp",
+        "/reviews/evidence/LANG-01/390-new-product.webp",
+        "/reviews/evidence/LANG-01/390-old-product.webp"
+      ],
+      "errors": []
+    },
+    {
+      "filename": "390-land01-hero.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "route": "experiments/LAND-01/",
+      "title": "한 칸씩 그리는 픽셀 아트",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "34880cfffc6d13821de439f18d0d182244f1495156159ebf4b5ab323e274ba50",
+      "sha256": "99283176e3071f910cefdb6599c410b2bdee970d50d20d1f40f1e00e0ec581de",
+      "artwork": [
+        {
+          "id": "hero-scene",
+          "area": [
+            0,
+            -1,
+            390,
+            846
+          ],
+          "paintedSamples": 5917,
+          "viewportInk": 5358,
+          "matchingInk": 4949,
+          "confirmedColors": 81,
+          "sampledBitmapColors": 93
+        },
+        {
+          "id": "headline",
+          "area": [
+            26,
+            122,
+            330,
+            234
+          ],
+          "paintedSamples": 1034,
+          "viewportInk": 1034,
+          "matchingInk": 1034,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        }
+      ],
+      "errors": []
+    },
+    {
+      "filename": "390-land02-hero.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "route": "experiments/LAND-02/",
+      "title": "한 칸씩 그리는 픽셀 아트",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "91ad7ebe60b19265f105266b33de875858d75716b6cc877e96f23d8380763b41",
+      "sha256": "882754666728e7886e0e8eff80a790a8a07d9aa4469dc2eb824d869f1c90cc06",
+      "artwork": [
+        {
+          "id": "hero-scene",
+          "area": [
+            0,
+            -1,
+            390,
+            846
+          ],
+          "paintedSamples": 5917,
+          "viewportInk": 5020,
+          "matchingInk": 4623,
+          "confirmedColors": 63,
+          "sampledBitmapColors": 91
+        },
+        {
+          "id": "headline",
+          "area": [
+            26,
+            84,
+            228,
+            84
+          ],
+          "paintedSamples": 1444,
+          "viewportInk": 1444,
+          "matchingInk": 1444,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        }
+      ],
+      "errors": []
+    },
+    {
+      "filename": "390-landing.png",
+      "dimensions": [
+        390,
+        1029
+      ],
+      "route": "experiments/LANG-01/index.html",
+      "title": "한 칸씩 그리는 픽셀 아트",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "42db65fbb18409ea499932fbaf7b5545b50766c30f6379dfe5855f2a1db63e7d",
+      "sha256": "11edca6f0e02c869970e6a3674fcacbd451ee094f0fbcede1721954bfaa267eb",
+      "artwork": [
+        {
+          "id": "hero-scene",
+          "area": [
+            0,
+            0,
+            392,
+            844
+          ],
+          "paintedSamples": 5917,
+          "viewportInk": 5294,
+          "matchingInk": 5290,
+          "confirmedColors": 84,
+          "sampledBitmapColors": 88
+        },
+        {
+          "id": "headline",
+          "area": [
+            20,
+            114,
+            333,
+            117
+          ],
+          "paintedSamples": 1595,
+          "viewportInk": 1595,
+          "matchingInk": 1595,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        }
+      ],
+      "scrollOnly": [],
+      "errors": []
+    },
+    {
+      "filename": "390-new-hero.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "route": "experiments/LANG-01/index.html",
+      "title": "한 칸씩 그리는 픽셀 아트",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "42db65fbb18409ea499932fbaf7b5545b50766c30f6379dfe5855f2a1db63e7d",
+      "sha256": "06a9b96fddf522154e9f27a2b3aaa024557146f96ed254f5e734467ed7afab57",
+      "artwork": [
+        {
+          "id": "hero-scene",
+          "area": [
+            0,
+            0,
+            392,
+            844
+          ],
+          "paintedSamples": 5917,
+          "viewportInk": 5294,
+          "matchingInk": 5294,
+          "confirmedColors": 84,
+          "sampledBitmapColors": 88
+        },
+        {
+          "id": "headline",
+          "area": [
+            20,
+            114,
+            333,
+            117
+          ],
+          "paintedSamples": 1595,
+          "viewportInk": 1595,
+          "matchingInk": 1595,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        }
+      ],
+      "errors": []
+    },
+    {
+      "filename": "390-new-product.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "route": "experiments/LANG-01/product.html",
+      "title": "도서관 이용 기록",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "d2aa130f7f808f8de6de3a8f9dd6e72f3d1671d197936ebabb2f6893476c6619",
+      "sha256": "44fe11a65bb90047455d19273b0d9584286f57727e581a98d9bed29ebdcbc637",
+      "artwork": [
+        {
+          "id": "title",
+          "area": [
+            16,
+            97,
+            262,
+            36
+          ],
+          "paintedSamples": 1063,
+          "viewportInk": 928,
+          "matchingInk": 928,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "canvas-1",
+          "area": [
+            72,
+            350,
+            54,
+            24
+          ],
+          "paintedSamples": 456,
+          "viewportInk": 456,
+          "matchingInk": 456,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        },
+        {
+          "id": "canvas-2",
+          "area": [
+            233,
+            350,
+            54,
+            24
+          ],
+          "paintedSamples": 516,
+          "viewportInk": 516,
+          "matchingInk": 516,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        },
+        {
+          "id": "canvas-3",
+          "area": [
+            9,
+            537,
+            372,
+            60
+          ],
+          "paintedSamples": 1308,
+          "viewportInk": 1308,
+          "matchingInk": 1308,
+          "confirmedColors": 6,
+          "sampledBitmapColors": 6
+        },
+        {
+          "id": "canvas-4",
+          "area": [
+            9,
+            616,
+            372,
+            60
+          ],
+          "paintedSamples": 1938,
+          "viewportInk": 1938,
+          "matchingInk": 1938,
+          "confirmedColors": 7,
+          "sampledBitmapColors": 7
+        },
+        {
+          "id": "canvas-5",
+          "area": [
+            9,
+            695,
+            372,
+            60
+          ],
+          "paintedSamples": 1716,
+          "viewportInk": 1716,
+          "matchingInk": 1716,
+          "confirmedColors": 7,
+          "sampledBitmapColors": 7
+        },
+        {
+          "id": "canvas-6",
+          "area": [
+            9,
+            774,
+            372,
+            60
+          ],
+          "paintedSamples": 2184,
+          "viewportInk": 2184,
+          "matchingInk": 2184,
+          "confirmedColors": 7,
+          "sampledBitmapColors": 7
+        }
+      ],
+      "product": {
+        "total": 420,
+        "metric": "loans",
+        "period": "2026-11-23",
+        "counts": [
+          27,
+          49,
+          41,
+          58,
+          67,
+          103,
+          75
+        ]
+      },
+      "errors": []
+    },
+    {
+      "filename": "390-old-product.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "route": "experiments/LAND-02/transfer.html#analytics",
+      "title": "도서관 이용 기록",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "1e3767dcc4cdbf3c16757a10e374cdcc265fb405e966d34a9286750c4d7f1d4a",
+      "sha256": "51231f360214f8d9ec706d86db969e3fbd7984a363a31d2f8e483a96df808915",
+      "artwork": [
+        {
+          "id": "canvas-0",
+          "area": [
+            20,
+            165,
+            262,
+            36
+          ],
+          "paintedSamples": 1148,
+          "viewportInk": 1148,
+          "matchingInk": 1148,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        }
+      ],
+      "product": {
+        "total": 420,
+        "metric": "loans",
+        "period": "2026.11.23 – 11.29",
+        "counts": [
+          27,
+          49,
+          41,
+          58,
+          67,
+          103,
+          75
+        ]
+      },
+      "errors": []
+    },
+    {
+      "filename": "390-product.png",
+      "dimensions": [
+        390,
+        1296
+      ],
+      "route": "experiments/LANG-01/product.html",
+      "title": "도서관 이용 기록",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "d2aa130f7f808f8de6de3a8f9dd6e72f3d1671d197936ebabb2f6893476c6619",
+      "sha256": "f0d36c689b2195fafe692cf5959f3a769c2b283be038f3e42519acc4d6749432",
+      "artwork": [
+        {
+          "id": "title",
+          "area": [
+            16,
+            97,
+            262,
+            36
+          ],
+          "paintedSamples": 1063,
+          "viewportInk": 928,
+          "matchingInk": 928,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "canvas-1",
+          "area": [
+            72,
+            350,
+            54,
+            24
+          ],
+          "paintedSamples": 456,
+          "viewportInk": 456,
+          "matchingInk": 456,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        },
+        {
+          "id": "canvas-2",
+          "area": [
+            233,
+            350,
+            54,
+            24
+          ],
+          "paintedSamples": 516,
+          "viewportInk": 516,
+          "matchingInk": 516,
+          "confirmedColors": 2,
+          "sampledBitmapColors": 2
+        },
+        {
+          "id": "canvas-3",
+          "area": [
+            9,
+            537,
+            372,
+            60
+          ],
+          "paintedSamples": 1308,
+          "viewportInk": 1308,
+          "matchingInk": 1308,
+          "confirmedColors": 6,
+          "sampledBitmapColors": 6
+        },
+        {
+          "id": "canvas-4",
+          "area": [
+            9,
+            616,
+            372,
+            60
+          ],
+          "paintedSamples": 1938,
+          "viewportInk": 1938,
+          "matchingInk": 1938,
+          "confirmedColors": 7,
+          "sampledBitmapColors": 7
+        },
+        {
+          "id": "canvas-5",
+          "area": [
+            9,
+            695,
+            372,
+            60
+          ],
+          "paintedSamples": 1716,
+          "viewportInk": 1716,
+          "matchingInk": 1716,
+          "confirmedColors": 7,
+          "sampledBitmapColors": 7
+        },
+        {
+          "id": "canvas-6",
+          "area": [
+            9,
+            774,
+            372,
+            60
+          ],
+          "paintedSamples": 2184,
+          "viewportInk": 2184,
+          "matchingInk": 2184,
+          "confirmedColors": 7,
+          "sampledBitmapColors": 7
+        },
+        {
+          "id": "canvas-7",
+          "area": [
+            9,
+            853,
+            372,
+            60
+          ],
+          "paintedSamples": 2394,
+          "viewportInk": 2394,
+          "matchingInk": 2394,
+          "confirmedColors": 7,
+          "sampledBitmapColors": 7
+        },
+        {
+          "id": "canvas-8",
+          "area": [
+            9,
+            932,
+            372,
+            60
+          ],
+          "paintedSamples": 3459,
+          "viewportInk": 3459,
+          "matchingInk": 3459,
+          "confirmedColors": 8,
+          "sampledBitmapColors": 8
+        },
+        {
+          "id": "canvas-9",
+          "area": [
+            9,
+            1011,
+            372,
+            60
+          ],
+          "paintedSamples": 2664,
+          "viewportInk": 2664,
+          "matchingInk": 2664,
+          "confirmedColors": 7,
+          "sampledBitmapColors": 7
+        }
+      ],
+      "scrollOnly": [],
+      "product": {
+        "total": 420,
+        "metric": "loans",
+        "period": "2026-11-23",
+        "counts": [
+          27,
+          49,
+          41,
+          58,
+          67,
+          103,
+          75
+        ]
+      },
+      "errors": []
+    },
+    {
+      "filename": "390-type.png",
+      "dimensions": [
+        390,
+        7707
+      ],
+      "route": "experiments/LANG-01/type.html",
+      "title": "손으로 찍은 글자를 같은 문구로 나란히 놓고 봅니다",
+      "fonts": [
+        "LAND Pretendard",
+        "LAND Galmuri"
+      ],
+      "runtimeSha256": "94335636258855c8948ada92f8cf55c7a2259aa6cfec6cdbc729dd47cbd2903d",
+      "sha256": "05905ac67b7357b30fd4cbcef161548c1724ce7f9fb60c977cd178b59b93a080",
+      "artwork": [
+        {
+          "id": "canvas-0",
+          "area": [
+            16,
+            806,
+            540,
+            48
+          ],
+          "paintedSamples": 996,
+          "viewportInk": 996,
+          "matchingInk": 996,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "canvas-1",
+          "area": [
+            16,
+            936,
+            556,
+            52
+          ],
+          "paintedSamples": 1116,
+          "viewportInk": 1116,
+          "matchingInk": 1116,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "canvas-2",
+          "area": [
+            16,
+            1070,
+            588,
+            54
+          ],
+          "paintedSamples": 1461,
+          "viewportInk": 1461,
+          "matchingInk": 1461,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "canvas-3",
+          "area": [
+            16,
+            1231,
+            591,
+            54
+          ],
+          "paintedSamples": 1455,
+          "viewportInk": 1455,
+          "matchingInk": 1455,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 씩-4",
+          "area": [
+            32,
+            1665,
+            88,
+            96
+          ],
+          "paintedSamples": 1029,
+          "viewportInk": 1029,
+          "matchingInk": 1029,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 씩-5",
+          "area": [
+            130,
+            1671,
+            75,
+            90
+          ],
+          "paintedSamples": 1040,
+          "viewportInk": 1040,
+          "matchingInk": 1040,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 씩-6",
+          "area": [
+            215,
+            1671,
+            80,
+            90
+          ],
+          "paintedSamples": 1444,
+          "viewportInk": 1444,
+          "matchingInk": 1444,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 록-7",
+          "area": [
+            32,
+            1932,
+            88,
+            96
+          ],
+          "paintedSamples": 1673,
+          "viewportInk": 1673,
+          "matchingInk": 1673,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 록-8",
+          "area": [
+            130,
+            1938,
+            75,
+            90
+          ],
+          "paintedSamples": 1456,
+          "viewportInk": 1456,
+          "matchingInk": 1456,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 록-9",
+          "area": [
+            215,
+            1938,
+            75,
+            90
+          ],
+          "paintedSamples": 1564,
+          "viewportInk": 1564,
+          "matchingInk": 1564,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 출-10",
+          "area": [
+            32,
+            2200,
+            88,
+            96
+          ],
+          "paintedSamples": 1778,
+          "viewportInk": 1778,
+          "matchingInk": 1778,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 출-11",
+          "area": [
+            130,
+            2206,
+            75,
+            90
+          ],
+          "paintedSamples": 1812,
+          "viewportInk": 1812,
+          "matchingInk": 1812,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 출-12",
+          "area": [
+            215,
+            2206,
+            75,
+            90
+          ],
+          "paintedSamples": 1616,
+          "viewportInk": 1616,
+          "matchingInk": 1616,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 관-13",
+          "area": [
+            32,
+            2467,
+            88,
+            96
+          ],
+          "paintedSamples": 1253,
+          "viewportInk": 1253,
+          "matchingInk": 1253,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 관-14",
+          "area": [
+            130,
+            2473,
+            75,
+            90
+          ],
+          "paintedSamples": 1168,
+          "viewportInk": 1168,
+          "matchingInk": 1168,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 관-15",
+          "area": [
+            215,
+            2473,
+            75,
+            90
+          ],
+          "paintedSamples": 1156,
+          "viewportInk": 1156,
+          "matchingInk": 1156,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 셀-16",
+          "area": [
+            32,
+            2734,
+            88,
+            96
+          ],
+          "paintedSamples": 1470,
+          "viewportInk": 1470,
+          "matchingInk": 1470,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 셀-17",
+          "area": [
+            130,
+            2740,
+            75,
+            90
+          ],
+          "paintedSamples": 1744,
+          "viewportInk": 1744,
+          "matchingInk": 1744,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 셀-18",
+          "area": [
+            215,
+            2740,
+            75,
+            90
+          ],
+          "paintedSamples": 1736,
+          "viewportInk": 1736,
+          "matchingInk": 1736,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 주-19",
+          "area": [
+            32,
+            3001,
+            88,
+            96
+          ],
+          "paintedSamples": 1057,
+          "viewportInk": 1057,
+          "matchingInk": 1057,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 주-20",
+          "area": [
+            130,
+            3007,
+            75,
+            90
+          ],
+          "paintedSamples": 988,
+          "viewportInk": 988,
+          "matchingInk": 988,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 주-21",
+          "area": [
+            215,
+            3007,
+            75,
+            90
+          ],
+          "paintedSamples": 1036,
+          "viewportInk": 1036,
+          "matchingInk": 1036,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 2-22",
+          "area": [
+            32,
+            3291,
+            56,
+            96
+          ],
+          "paintedSamples": 658,
+          "viewportInk": 658,
+          "matchingInk": 658,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 2-23",
+          "area": [
+            101,
+            3297,
+            45,
+            90
+          ],
+          "paintedSamples": 744,
+          "viewportInk": 744,
+          "matchingInk": 744,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 2-24",
+          "area": [
+            156,
+            3297,
+            50,
+            90
+          ],
+          "paintedSamples": 828,
+          "viewportInk": 828,
+          "matchingInk": 828,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "Galmuri11로 그린 4-25",
+          "area": [
+            32,
+            3581,
+            56,
+            96
+          ],
+          "paintedSamples": 784,
+          "viewportInk": 784,
+          "matchingInk": 784,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "굵은 칸 글자로 그린 4-26",
+          "area": [
+            101,
+            3587,
+            45,
+            90
+          ],
+          "paintedSamples": 580,
+          "viewportInk": 580,
+          "matchingInk": 580,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "수제 글리프로 그린 4-27",
+          "area": [
+            156,
+            3587,
+            50,
+            90
+          ],
+          "paintedSamples": 764,
+          "viewportInk": 764,
+          "matchingInk": 764,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "0-28",
+          "area": [
+            16,
+            3876,
+            30,
+            54
+          ],
+          "paintedSamples": 756,
+          "viewportInk": 756,
+          "matchingInk": 756,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "1-29",
+          "area": [
+            75,
+            3876,
+            30,
+            54
+          ],
+          "paintedSamples": 423,
+          "viewportInk": 423,
+          "matchingInk": 423,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "2-30",
+          "area": [
+            134,
+            3876,
+            30,
+            54
+          ],
+          "paintedSamples": 666,
+          "viewportInk": 666,
+          "matchingInk": 666,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "3-31",
+          "area": [
+            193,
+            3876,
+            30,
+            54
+          ],
+          "paintedSamples": 594,
+          "viewportInk": 594,
+          "matchingInk": 594,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "4-32",
+          "area": [
+            252,
+            3876,
+            30,
+            54
+          ],
+          "paintedSamples": 639,
+          "viewportInk": 639,
+          "matchingInk": 639,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "5-33",
+          "area": [
+            311,
+            3876,
+            30,
+            54
+          ],
+          "paintedSamples": 711,
+          "viewportInk": 711,
+          "matchingInk": 711,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "6-34",
+          "area": [
+            370,
+            3876,
+            30,
+            54
+          ],
+          "paintedSamples": 174,
+          "viewportInk": 174,
+          "matchingInk": 174,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "그-41",
+          "area": [
+            16,
+            3948,
+            45,
+            54
+          ],
+          "paintedSamples": 666,
+          "viewportInk": 666,
+          "matchingInk": 666,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "리-42",
+          "area": [
+            75,
+            3948,
+            45,
+            54
+          ],
+          "paintedSamples": 1044,
+          "viewportInk": 1044,
+          "matchingInk": 1044,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "는-43",
+          "area": [
+            134,
+            3948,
+            45,
+            54
+          ],
+          "paintedSamples": 900,
+          "viewportInk": 900,
+          "matchingInk": 900,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "픽-44",
+          "area": [
+            193,
+            3948,
+            45,
+            54
+          ],
+          "paintedSamples": 1116,
+          "viewportInk": 1116,
+          "matchingInk": 1116,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "셀-45",
+          "area": [
+            252,
+            3948,
+            45,
+            54
+          ],
+          "paintedSamples": 1422,
+          "viewportInk": 1422,
+          "matchingInk": 1422,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "아-46",
+          "area": [
+            311,
+            3948,
+            45,
+            54
+          ],
+          "paintedSamples": 936,
+          "viewportInk": 936,
+          "matchingInk": 936,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "트-47",
+          "area": [
+            370,
+            3948,
+            45,
+            54
+          ],
+          "paintedSamples": 60,
+          "viewportInk": 60,
+          "matchingInk": 60,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "록-54",
+          "area": [
+            16,
+            4020,
+            45,
+            54
+          ],
+          "paintedSamples": 1314,
+          "viewportInk": 1314,
+          "matchingInk": 1314,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "공-55",
+          "area": [
+            75,
+            4020,
+            45,
+            54
+          ],
+          "paintedSamples": 936,
+          "viewportInk": 936,
+          "matchingInk": 936,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "방-56",
+          "area": [
+            134,
+            4020,
+            45,
+            54
+          ],
+          "paintedSamples": 1170,
+          "viewportInk": 1170,
+          "matchingInk": 1170,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "대-57",
+          "area": [
+            193,
+            4020,
+            45,
+            54
+          ],
+          "paintedSamples": 1116,
+          "viewportInk": 1116,
+          "matchingInk": 1116,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "출-58",
+          "area": [
+            252,
+            4020,
+            45,
+            54
+          ],
+          "paintedSamples": 1350,
+          "viewportInk": 1350,
+          "matchingInk": 1350,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "권-59",
+          "area": [
+            311,
+            4020,
+            45,
+            54
+          ],
+          "paintedSamples": 972,
+          "viewportInk": 972,
+          "matchingInk": 972,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        },
+        {
+          "id": "주-60",
+          "area": [
+            370,
+            4020,
+            45,
+            54
+          ],
+          "paintedSamples": 36,
+          "viewportInk": 36,
+          "matchingInk": 36,
+          "confirmedColors": 1,
+          "sampledBitmapColors": 1
+        }
+      ],
+      "scrollOnly": [
+        {
+          "id": "7-35",
+          "viewportInk": 468
+        },
+        {
+          "id": "8-36",
+          "viewportInk": 828
+        },
+        {
+          "id": "9-37",
+          "viewportInk": 765
+        },
+        {
+          "id": "한-38",
+          "viewportInk": 1098
+        },
+        {
+          "id": "칸-39",
+          "viewportInk": 1008
+        },
+        {
+          "id": "씩-40",
+          "viewportInk": 1188
+        },
+        {
+          "id": "도-48",
+          "viewportInk": 882
+        },
+        {
+          "id": "서-49",
+          "viewportInk": 864
+        },
+        {
+          "id": "관-50",
+          "viewportInk": 972
+        },
+        {
+          "id": "이-51",
+          "viewportInk": 900
+        },
+        {
+          "id": "용-52",
+          "viewportInk": 1062
+        },
+        {
+          "id": "기-53",
+          "viewportInk": 756
+        },
+        {
+          "id": "P-61",
+          "viewportInk": 648
+        },
+        {
+          "id": "I-62",
+          "viewportInk": 468
+        },
+        {
+          "id": "X-63",
+          "viewportInk": 612
+        },
+        {
+          "id": "E-64",
+          "viewportInk": 738
+        },
+        {
+          "id": "L-65",
+          "viewportInk": 468
+        },
+        {
+          "id": "·-66",
+          "viewportInk": 36
+        }
+      ],
+      "gallery": [
+        "/reviews/evidence/LANG-01/1440-land01-hero.webp",
+        "/reviews/evidence/LANG-01/1440-land02-hero.webp",
+        "/reviews/evidence/LANG-01/1440-new-hero.webp",
+        "/reviews/evidence/LANG-01/1440-new-product.webp",
+        "/reviews/evidence/LANG-01/1440-old-product.webp",
+        "/reviews/evidence/LANG-01/390-land01-hero.webp",
+        "/reviews/evidence/LANG-01/390-land02-hero.webp",
+        "/reviews/evidence/LANG-01/390-new-hero.webp",
+        "/reviews/evidence/LANG-01/390-new-product.webp",
+        "/reviews/evidence/LANG-01/390-old-product.webp"
+      ],
+      "errors": []
+    }
+  ]
+}
