@@ -1,0 +1,312 @@
+{
+  "url": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons/downloads/pixel-commons-ui-0.1.0.tgz",
+  "http": 200,
+  "sha256": "8c773e09d0516d28e2ead7f46b28063a086c608963494adeb6133b290f20c755",
+  "bytes": 2930749,
+  "package": "@pixel-commons/ui",
+  "version": "0.1.0",
+  "fileCount": 99,
+  "installedDifferent": [],
+  "sourceDifferent": [],
+  "licenses": [
+    "lib/assets/fonts/licenses/galmuri.txt",
+    "lib/assets/fonts/licenses/pretendard.txt"
+  ],
+  "static": {
+    "req": [
+      "http://127.0.0.1:4263/",
+      "http://127.0.0.1:4263/node_modules/@pixel-commons/ui/lib/pixel-commons.css",
+      "http://127.0.0.1:4263/node_modules/@pixel-commons/ui/lib/tokens.css",
+      "http://127.0.0.1:4263/node_modules/@pixel-commons/ui/lib/components.css",
+      "http://127.0.0.1:4263/node_modules/@pixel-commons/ui/lib/charts.css",
+      "http://127.0.0.1:4263/node_modules/@pixel-commons/ui/lib/index.js",
+      "http://127.0.0.1:4263/node_modules/@pixel-commons/ui/lib/components.js",
+      "http://127.0.0.1:4263/node_modules/@pixel-commons/ui/lib/icons.js",
+      "http://127.0.0.1:4263/node_modules/@pixel-commons/ui/lib/charts.js",
+      "http://127.0.0.1:4263/node_modules/@pixel-commons/ui/lib/character.js",
+      "http://127.0.0.1:4263/node_modules/@pixel-commons/ui/lib/assets/fonts/pretendard-variable.woff2",
+      "http://127.0.0.1:4263/node_modules/@pixel-commons/ui/lib/assets/character/manifest.json",
+      "http://127.0.0.1:4263/node_modules/@pixel-commons/ui/lib/assets/character/atlas-32.png",
+      "http://127.0.0.1:4263/node_modules/@pixel-commons/ui/lib/assets/fonts/galmuri11.woff2"
+    ],
+    "errs": [],
+    "actor": [
+      32,
+      32,
+      false,
+      true
+    ],
+    "body": "항목\t값\n월\t2건\n화\t0건\n수\t11건"
+  },
+  "readmeBundler": {
+    "initial": "항목\t값\n월\t0건\n화\t미수집\n수\t12건",
+    "changed": "항목\t값\n월\t0건\n화\t3건\n수\t15건",
+    "icon": 1,
+    "errors": []
+  },
+  "viteProduction": {
+    "initial": "준비",
+    "states": [
+      [
+        32,
+        32,
+        true
+      ],
+      [
+        32,
+        32,
+        true
+      ],
+      [
+        64,
+        64,
+        true
+      ],
+      [
+        64,
+        64,
+        true
+      ]
+    ],
+    "assets": [
+      "/vite-dist/assets/manifest-Dxsm7yHv.json",
+      "/vite-dist/assets/atlas-32-8hVFTgzj.png",
+      "/vite-dist/assets/atlas-32-dark-CFqxfkvy.png",
+      "/vite-dist/assets/atlas-64-dark-B1GevGf7.png",
+      "/vite-dist/assets/atlas-64-WEEj6nEK.png"
+    ],
+    "errors": []
+  },
+  "heatExtremes": [
+    {
+      "w": 320,
+      "overflow": 0,
+      "fullText": true,
+      "accessibleValue": true,
+      "selection": "1 · [정확한 수치]\n\n관측 3칸"
+    },
+    {
+      "w": 390,
+      "overflow": 0,
+      "fullText": true,
+      "accessibleValue": true,
+      "selection": "1 · [정확한 수치]\n\n관측 3칸"
+    },
+    {
+      "w": 1440,
+      "overflow": 0,
+      "fullText": true,
+      "accessibleValue": true,
+      "selection": "1 · [정확한 수치]\n\n관측 3칸"
+    }
+  ],
+  "chartCases": {
+    "390": {
+      "counter": {
+        "caseCount": 5,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "digits": {
+        "caseCount": 5,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "bar": {
+        "caseCount": 6,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "line": {
+        "caseCount": 6,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "area": {
+        "caseCount": 6,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "sparkline": {
+        "caseCount": 6,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "donut": {
+        "caseCount": 3,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "heatmap": {
+        "caseCount": 6,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "progress": {
+        "caseCount": 3,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "timeline": {
+        "caseCount": 2,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      }
+    },
+    "1440": {
+      "counter": {
+        "caseCount": 5,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "digits": {
+        "caseCount": 5,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "bar": {
+        "caseCount": 6,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "line": {
+        "caseCount": 6,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "area": {
+        "caseCount": 6,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "sparkline": {
+        "caseCount": 6,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "donut": {
+        "caseCount": 3,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "heatmap": {
+        "caseCount": 6,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "progress": {
+        "caseCount": 3,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      },
+      "timeline": {
+        "caseCount": 2,
+        "nonfiniteSvg": false,
+        "widerThanViewport": false
+      }
+    }
+  },
+  "componentsModuleSha256": "262a699900f0c18a1515bdc21ee1a8c8fb79c6ad1211f7c508a9bc03d25f501a",
+  "fourCopiedFromDocsOnPublicPackage": {
+    "390": {
+      "r": {
+        "dropdown": {
+          "first": "최신 기록 먼저",
+          "skipDisabled": "오래된 기록 먼저",
+          "order": [
+            "11월 21일 · 검토 요청",
+            "11월 26일 · 자료 보완",
+            "11월 30일 · 기록 발행"
+          ],
+          "restored": true,
+          "home": "최신 기록 먼저",
+          "end": "오래된 기록 먼저",
+          "closed": true,
+          "tabClosed": true,
+          "overflow": 0
+        },
+        "sidebar": {
+          "current": "location",
+          "selected": "장애 대응",
+          "view": "연결 지연 1건을 검토 중입니다.",
+          "next": "09:20 · 정기 점검을 완료했습니다.",
+          "unique": 1,
+          "overflow": 0
+        },
+        "navigation": {
+          "current": "page",
+          "selected": "보관함",
+          "view": "보관한 작품 2점을 다시 볼 수 있습니다.",
+          "next": "소개와 공개 작품 4점을 관리합니다.",
+          "unique": 1,
+          "overflow": 0
+        },
+        "empty-state": {
+          "empty": true,
+          "all": [
+            "운하의 오후",
+            "열린 창가",
+            "부두 산책"
+          ],
+          "inputFocused": true,
+          "one": [
+            "운하의 오후"
+          ],
+          "zero": "작품 0점",
+          "overflow": 0
+        }
+      },
+      "err": []
+    },
+    "1440": {
+      "r": {
+        "dropdown": {
+          "first": "최신 기록 먼저",
+          "skipDisabled": "오래된 기록 먼저",
+          "order": [
+            "11월 21일 · 검토 요청",
+            "11월 26일 · 자료 보완",
+            "11월 30일 · 기록 발행"
+          ],
+          "restored": true,
+          "home": "최신 기록 먼저",
+          "end": "오래된 기록 먼저",
+          "closed": true,
+          "tabClosed": true,
+          "overflow": 0
+        },
+        "sidebar": {
+          "current": "location",
+          "selected": "장애 대응",
+          "view": "연결 지연 1건을 검토 중입니다.",
+          "next": "09:20 · 정기 점검을 완료했습니다.",
+          "unique": 1,
+          "overflow": 0
+        },
+        "navigation": {
+          "current": "page",
+          "selected": "보관함",
+          "view": "보관한 작품 2점을 다시 볼 수 있습니다.",
+          "next": "소개와 공개 작품 4점을 관리합니다.",
+          "unique": 1,
+          "overflow": 0
+        },
+        "empty-state": {
+          "empty": true,
+          "all": [
+            "운하의 오후",
+            "열린 창가",
+            "부두 산책"
+          ],
+          "inputFocused": true,
+          "one": [
+            "운하의 오후"
+          ],
+          "zero": "작품 0점",
+          "overflow": 0
+        }
+      },
+      "err": []
+    }
+  }
+}
