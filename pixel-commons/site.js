@@ -1,0 +1,380 @@
+// Pixel Commons 문서 셸.
+// 해시 하나가 구역 하나다. demos/<id>.js의 render(host)를 부르고,
+// 떠날 때 그 함수가 돌려준 정리 함수를 부른다.
+import { character } from './lib/character.js';
+import { icon } from './lib/icons.js';
+
+const SECTIONS = [
+  { id: 'foundation', label: '기초', icon: 'grid', lead: '테마, 강도, 액센트 세 속성과 4px 격자. 모든 화면이 여기서 시작합니다.' },
+  { id: 'typography', label: '타이포그래피', icon: 'paper', lead: '본문은 Pretendard, 제목과 숫자는 Galmuri11. 픽셀 서체는 11px의 배수로 씁니다.' },
+  { id: 'colors', label: '색', icon: 'sample', lead: '캐릭터 원화의 남색과 잉크, 운하의 청록에서 왔습니다. 두 테마에서 같은 이름으로 씁니다.' },
+  { id: 'components', label: '컴포넌트', icon: 'box', lead: '네이티브 마크업에 클래스를 얹는 버튼, 입력, 표, 배지, 패널.' },
+  { id: 'icons', label: '아이콘', icon: 'search', lead: '작은 격자에 직접 그린 픽셀 아이콘. 이름 하나로 SVG를 받습니다.' },
+  { id: 'characters', label: '캐릭터', icon: 'person', lead: '승인된 정면, 측면, 3/4 원화와 다섯 표정. 얼굴의 칸은 바꾸지 않습니다.' },
+  { id: 'motion', label: '모션', icon: 'clock', lead: '열한 가지 동작과 화면 전환의 시간. 움직임 줄이기 설정을 따릅니다.' },
+  { id: 'charts', label: '차트', icon: 'pulse', lead: '세는 숫자, 막대, 선, 면, 도넛. 캐릭터가 없어도 숫자가 먼저 읽힙니다.' },
+  { id: 'templates', label: '템플릿', icon: 'folder', lead: '자산 관리, 운영 모니터링, 커뮤니티. 같은 부품으로 서로 다른 과업을 만듭니다.' },
+];
+const CAST = [
+  ['idle', '대기'], ['walking', '걷기'], ['running', '달리기'], ['loading', '로딩'], ['working', '작업'], ['thinking', '생각'],
+  ['searching', '검색'], ['sleeping', '잠듦'], ['success', '성공'], ['error', '오류'], ['celebration', '축하'],
+];
+const HOME_TITLE = 'Pixel Commons · 픽셀 디자인 시스템';
+const WALK_MS = 720; // 걷기 한 주기. 배경이 옮겨 가는 시간과 같다.
+
+const root = document.documentElement;
+const $ = id => document.getElementById(id);
+const index = new Map(SECTIONS.map((section, i) => [section.id, i]));
+const pad = n => String(n).padStart(2, '0');
+const prefs = {
+  get(key) { try { return localStorage.getItem('pc.' + key); } catch { return null; } },
+  set(key, value) { try { localStorage.setItem('pc.' + key, value); } catch { /* 저장소를 못 써도 화면은 바뀐다 */ } },
+};
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+function glyph(name, size) {
+  try { return icon(name, { size }); } catch { return document.createTextNode(''); }
+}
+
+/* ---------- 보기 설정 ---------- */
+
+let motionOn = prefs.get('motion') !== 'off';
+let walker = null;
+const castPlayers = new Map();
+
+function paintTheme() {
+  const dark = root.dataset.theme === 'dark';
+  const button = $('dial-theme');
+  button.setAttribute('aria-pressed', String(dark));
+  $('dial-theme-icon').replaceChildren(glyph(dark ? 'moon' : 'sun', 16));
+  $('dial-theme-text').textContent = '어두운 테마';
+  walker?.setOutline(dark);
+  for (const player of castPlayers.values()) player.setOutline(dark);
+}
+
+function paintMotion() {
+  const still = !motionOn;
+  root.dataset.motion = still ? 'off' : 'on';
+  const button = $('motion-toggle');
+  button.setAttribute('aria-pressed', String(still));
+  button.hidden = reducedMotion.matches;
+}
+
+function bindDials() {
+  for (const name of ['pixel', 'accent']) {
+    for (const input of document.querySelectorAll(`input[name="${name}"]`)) {
+      input.checked = input.value === root.dataset[name];
+      input.addEventListener('change', () => {
+        root.dataset[name] = input.value;
+        prefs.set(name, input.value);
+      });
+    }
+  }
+  $('dial-theme').addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    prefs.set('theme', root.dataset.theme);
+    paintTheme();
+  });
+  $('motion-toggle').addEventListener('click', () => {
+    motionOn = !motionOn;
+    prefs.set('motion', motionOn ? 'on' : 'off');
+    paintMotion();
+    act('idle');
+  });
+  reducedMotion.addEventListener('change', paintMotion);
+  for (const node of document.querySelectorAll('[data-icon]')) node.replaceChildren(glyph(node.dataset.icon, 14));
+  paintTheme();
+  paintMotion();
+}
+
+/* ---------- 산책로의 캐릭터 ---------- */
+
+let walkTimer = 0;
+
+async function mountWalker() {
+  try {
+    walker = await character($('walker'), {
+      state: 'idle', size: 64, autoplay: motionOn, outline: root.dataset.theme === 'dark',
+    });
+  } catch {
+    $('walker').hidden = true; // 그림이 없어도 문서는 읽힌다.
+  }
+}
+
+function act(state, { play = motionOn } = {}) {
+  clearTimeout(walkTimer);
+  walker?.setClip(state, { autoplay: play });
+}
+
+function walkThenIdle() {
+  if (!motionOn || reducedMotion.matches) return act('idle');
+  act('walking');
+  walkTimer = setTimeout(() => act('idle'), WALK_MS);
+}
+
+/* ---------- 홈의 목록 ---------- */
+
+function buildRail() {
+  $('rail').replaceChildren(...SECTIONS.map((section, i) => {
+    const item = document.createElement('li');
+    const link = document.createElement('a');
+    link.href = '#' + section.id;
+    link.dataset.route = section.id;
+    const number = document.createElement('i');
+    number.textContent = pad(i + 1);
+    number.setAttribute('aria-hidden', 'true');
+    link.append(number, section.label);
+    item.append(link);
+    return item;
+  }));
+}
+
+function buildMap() {
+  $('map').replaceChildren(...SECTIONS.map((section, i) => {
+    const item = document.createElement('li');
+    const link = document.createElement('a');
+    link.href = '#' + section.id;
+    const picture = document.createElement('span');
+    picture.className = 'site-map-icon';
+    picture.append(glyph(section.icon, 28));
+    const name = document.createElement('b');
+    const number = document.createElement('i');
+    number.textContent = pad(i + 1);
+    number.setAttribute('aria-hidden', 'true');
+    name.append(number, section.label);
+    const text = document.createElement('span');
+    text.textContent = section.lead;
+    link.append(picture, name, text);
+    item.append(link);
+    return item;
+  }));
+}
+
+function mountCast() {
+  const list = $('cast');
+  if (list.childElementCount) return;
+  for (const [state, label] of CAST) {
+    const item = document.createElement('li');
+    const button = document.createElement('button');
+    button.type = 'button';
+    const canvas = document.createElement('canvas');
+    canvas.width = canvas.height = 64;
+    canvas.setAttribute('aria-hidden', 'true');
+    const blank = document.createElement('span');
+    blank.className = 'site-cast-blank';
+    button.append(blank, canvas, label);
+    item.append(button);
+    list.append(item);
+    character(canvas, { state, size: 64, autoplay: false, outline: root.dataset.theme === 'dark' }).then(player => {
+      blank.remove();
+      if (!list.isConnected || !button.isConnected) return player.destroy();
+      castPlayers.set(state, player);
+      const start = () => player.setClip(state, { autoplay: true });
+      const rest = () => { if (document.activeElement !== button) player.setClip(state, { autoplay: false }); };
+      button.addEventListener('pointerenter', start);
+      button.addEventListener('focus', start);
+      button.addEventListener('click', start);
+      button.addEventListener('pointerleave', rest);
+      button.addEventListener('blur', () => player.setClip(state, { autoplay: false }));
+    }).catch(() => { /* 그림이 없으면 이름만 남는다 */ });
+  }
+}
+
+function unmountCast() {
+  for (const player of castPlayers.values()) player.destroy();
+  castPlayers.clear();
+  $('cast').replaceChildren();
+}
+
+/* ---------- 라우터 ---------- */
+
+let current = null;   // 'home' 또는 구역 id
+let cleanup = null;
+let visit = 0;
+let retries = 0;
+let firstVisit = true;
+
+function leave() {
+  const done = cleanup;
+  cleanup = null;
+  if (typeof done === 'function') {
+    try { done(); } catch (error) { console.error(error); }
+  }
+  $('doc-body').replaceChildren();
+  $('doc-status').textContent = '';
+}
+
+function markRail(id) {
+  for (const link of document.querySelectorAll('#rail a')) {
+    if (link.dataset.route === id) {
+      link.setAttribute('aria-current', 'page');
+      link.scrollIntoView({ block: 'nearest', inline: 'center' });
+    } else {
+      link.removeAttribute('aria-current');
+    }
+  }
+}
+
+function showHome() {
+  $('scene').dataset.view = 'home';
+  $('scene').style.setProperty('--pan', '0.5');
+  $('doc').hidden = true;
+  $('home-view').hidden = false;
+  document.title = HOME_TITLE;
+  markRail(null);
+  mountCast();
+  act('idle');
+}
+
+function pagerLink(section, rel, caption) {
+  const link = document.createElement('a');
+  link.href = '#' + section.id;
+  link.rel = rel;
+  const small = document.createElement('small');
+  small.textContent = caption;
+  link.append(small, section.label);
+  return link;
+}
+
+async function showSection(id, from) {
+  const mine = visit;
+  const i = index.get(id);
+  const section = SECTIONS[i];
+  const host = $('doc-body');
+  $('scene').dataset.view = 'doc';
+  $('scene').style.setProperty('--pan', String(i / (SECTIONS.length - 1)));
+  $('home-view').hidden = true;
+  unmountCast();
+  $('doc').hidden = false;
+  $('doc-eyebrow').textContent = `${pad(i + 1)} / ${pad(SECTIONS.length)}`;
+  $('doc-title').textContent = section.label;
+  $('doc-lead').textContent = section.lead;
+  document.title = `${section.label} · Pixel Commons`;
+  markRail(id);
+  const pager = [];
+  if (i > 0) pager.push(pagerLink(SECTIONS[i - 1], 'prev', '이전'));
+  if (i < SECTIONS.length - 1) pager.push(pagerLink(SECTIONS[i + 1], 'next', '다음'));
+  $('pager').replaceChildren(...pager);
+
+  // 앞 구역으로 갈 때만 걷는다. 뒤로 갈 때는 그림만 옮긴다(캐릭터를 뒤집지 않는다).
+  const forward = from === 'home' || (index.has(from) && index.get(from) < i);
+  if (forward && !firstVisit) walkThenIdle(); else act('idle');
+
+  host.setAttribute('aria-busy', 'true');
+  const slow = setTimeout(() => {
+    if (mine !== visit) return;
+    $('doc-status').textContent = `${section.label} 구역을 불러오는 중입니다.`;
+    act('loading');
+  }, 400);
+  try {
+    const module = await import(`./demos/${id}.js${retries ? `?retry=${retries}` : ''}`);
+    if (typeof module.render !== 'function') throw new TypeError(`demos/${id}.js에 render(host)가 없습니다.`);
+    if (mine !== visit) return;
+    const result = await module.render(host);
+    if (mine !== visit) {
+      if (typeof result === 'function') result();
+      return;
+    }
+    cleanup = result;
+    if ($('doc-status').textContent) { $('doc-status').textContent = ''; act('idle'); }
+  } catch (error) {
+    if (mine !== visit) return;
+    console.error(error);
+    $('doc-status').textContent = '';
+    const panel = document.createElement('div');
+    panel.className = 'site-fail';
+    panel.setAttribute('role', 'alert');
+    const title = document.createElement('h2');
+    title.textContent = `${section.label} 구역을 불러오지 못했습니다`;
+    const text = document.createElement('p');
+    text.textContent = '연결을 확인하고 다시 시도해 주세요. 다른 구역은 그대로 볼 수 있습니다.';
+    const again = document.createElement('button');
+    again.type = 'button';
+    again.className = 'site-button';
+    again.textContent = '다시 시도';
+    again.addEventListener('click', () => { retries += 1; current = null; route(); });
+    panel.append(title, text, again);
+    host.replaceChildren(panel);
+    act('error', { play: motionOn });
+  } finally {
+    clearTimeout(slow);
+    if (mine === visit) host.removeAttribute('aria-busy');
+  }
+}
+
+function route() {
+  const raw = decodeURIComponent(location.hash.slice(1));
+  const anchor = raw && raw !== 'home' && !index.has(raw) ? document.getElementById(raw) : null;
+  const target = index.has(raw) ? raw : (anchor && !$('home-view').contains(anchor) && current ? current : 'home');
+  const from = current;
+  if (target !== current) {
+    visit += 1;
+    leave();
+    current = target;
+    if (target === 'home') showHome(); else showSection(target, from);
+    if (!firstVisit && !anchor) {
+      window.scrollTo(0, 0);
+      (target === 'home' ? $('hero-title') : $('doc-title')).focus({ preventScroll: true });
+    }
+  }
+  if (anchor && $('home-view').contains(anchor)) {
+    anchor.scrollIntoView();
+    if (!firstVisit) anchor.focus({ preventScroll: true });
+  }
+  firstVisit = false;
+}
+
+// 홈의 설치 코드에 복사 단추를 붙인다. 클립보드를 쓸 수 없으면 코드를 선택해 둔다.
+function bindCopy() {
+  for (const pre of document.querySelectorAll('pre.site-code')) {
+    const box = document.createElement('div');
+    box.className = 'site-codebox';
+    pre.replaceWith(box);
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'site-copy';
+    button.textContent = '복사';
+    button.setAttribute('aria-label', '코드 복사');
+    const notice = document.createElement('span');
+    notice.className = 'site-sr';
+    notice.setAttribute('role', 'status');
+    let timer = 0;
+    button.addEventListener('click', async () => {
+      const code = pre.querySelector('code') || pre;
+      let done = false;
+      try {
+        await navigator.clipboard.writeText(code.textContent);
+        done = true;
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(code);
+        const selection = getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+      }
+      button.textContent = done ? '복사됨' : '선택됨';
+      button.toggleAttribute('data-done', done);
+      notice.textContent = done ? '코드를 복사했습니다.' : '코드를 선택했습니다. 복사 단축키를 누르세요.';
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        button.textContent = '복사';
+        button.toggleAttribute('data-done', false);
+        notice.textContent = '';
+      }, 2000);
+    });
+    const head = document.createElement('div');
+    head.className = 'site-codehead';
+    const kind = document.createElement('span');
+    kind.textContent = pre.dataset.kind || '코드';
+    head.append(kind, button);
+    box.append(head, pre, notice);
+  }
+}
+
+buildRail();
+bindCopy();
+buildMap();
+bindDials();
+window.addEventListener('hashchange', route);
+route();
+mountWalker().then(paintTheme); // 그림을 기다리지 않고 문서를 먼저 연다.

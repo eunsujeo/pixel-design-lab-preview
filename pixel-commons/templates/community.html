@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko" data-theme="light" data-pixel="expressive" data-accent="amber">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark"><title>모눈 광장 · Pixel Commons</title>
+  <link rel="stylesheet" href="../lib/pixel-commons.css"><link rel="stylesheet" href="./layout.css">
+  <script type="module" src="./community.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 이동</a>
+  <header class="topbar"><div class="wrap top-inner"></div></header>
+
+  <main id="main">
+    <section id="feature" class="art-cover" aria-labelledby="feature-title">
+      <picture><img id="cover-image" src="../media/canal-day.webp" alt="운하의 하늘과 물빛, 석조 다리와 강변 산책로"></picture>
+      <div class="wrap"><div class="art-caption"><p class="eyeline"><span data-ico="shelf"></span> 이번 주의 작업</p><h1 id="feature-title">운하의 두 가지 빛</h1><button class="pc-button" type="button" data-variant="primary" id="feature-open" data-pc-open="post-dialog">작품 열기 <span data-ico="arrow"></span></button></div></div>
+    </section>
+    <div class="wrap page content-grid">
+      <section id="discover" aria-labelledby="board-name">
+        <div class="section-title"><h2 id="board-name">작업 발견</h2><div class="action-row"><button class="pc-button" type="button" data-variant="quiet" id="stored" aria-pressed="false"><span data-ico="bookmark"></span>보관함 <span id="stored-count">0</span></button></div></div>
+        <form class="searchline" id="find" role="search"><label class="sr" for="query">작품·작가 검색</label><input class="pc-input" id="query" type="search" maxlength="60" placeholder="작품 또는 작가 검색"><label class="sr" for="topic">주제</label><select id="topic" class="pc-select"><option value="all">모든 주제</option><option>풍경</option><option>일상</option><option>건축</option></select><button type="submit" class="pc-button" data-variant="secondary">검색</button></form>
+        <ul class="post-list" id="posts"></ul><section id="empty" class="pc-empty" aria-labelledby="empty-title" hidden><h3 id="empty-title">조건에 맞는 작품이 없습니다.</h3><p>검색어나 주제를 바꿔 보세요.</p><div class="pc-empty-actions"><button class="pc-button" type="button" data-variant="secondary" id="reset-find">전체 작품 보기</button></div></section>
+      </section>
+      <aside class="stack"><section class="pc-panel surface"><div class="section-title"><h2>참여 작가</h2></div><ul class="profile-list" id="authors"></ul></section>
+        <section class="pc-panel surface"><div class="section-title"><h2>내 활동</h2></div><div class="compact-stack"><button class="pc-button" id="my-profile" data-pc-open="profile-dialog" type="button"><span data-ico="person"></span>내 프로필</button><button class="pc-button" id="notifications" data-pc-open="inbox-dialog" type="button"><span data-ico="bell"></span>알림 <span id="unread-count"></span></button></div><div class="status-line strip"><p class="support" id="community-note" role="status">작품을 열면 작가의 노트와 댓글을 볼 수 있어요.</p><canvas data-character width="32" height="32" hidden aria-hidden="true"></canvas></div></section>
+      </aside>
+    </div>
+  </main>
+  <dialog id="post-dialog" class="pc-dialog wide" aria-labelledby="post-title"><div class="dialog-flow">
+    <div class="dialog-title"><div><small id="post-tag"></small><h2 id="post-title"></h2></div><form method="dialog"><button class="pc-icon-button" data-ico="close" aria-label="작품 닫기"></button></form></div>
+    <img id="post-img" class="post-detail-art" alt=""><p id="post-body"></p><div class="action-row"><button class="pc-button" type="button" id="like" aria-pressed="false"><span data-ico="heart"></span><span></span></button><button class="pc-button" type="button" id="bookmark" aria-pressed="false"><span data-ico="bookmark"></span><span></span></button></div>
+    <div class="compact-stack"><h3>댓글</h3><ul id="comments" class="log-list"></ul><form id="comment-form" class="compact-stack"><label class="pc-field">댓글 남기기<textarea id="comment" class="pc-textarea" rows="2" maxlength="160" required></textarea></label><div><button type="submit" class="pc-button" data-variant="primary">댓글 등록</button></div></form></div>
+  </div></dialog>
+  <dialog id="profile-dialog" class="pc-dialog" aria-labelledby="profile-name"><div class="dialog-flow"><div class="dialog-title"><h2 id="profile-name"></h2><form method="dialog"><button class="pc-icon-button" data-ico="close" aria-label="프로필 닫기"></button></form></div><p id="profile-description"></p><p class="support" id="profile-meta"></p><button type="button" id="follow" class="pc-button" data-variant="primary" aria-pressed="false"></button></div></dialog>
+  <dialog id="inbox-dialog" class="pc-dialog" aria-labelledby="inbox-title"><div class="dialog-flow"><div class="dialog-title"><h2 id="inbox-title">알림</h2><form method="dialog"><button class="pc-icon-button" data-ico="close" aria-label="알림 닫기"></button></form></div><ul id="inbox" class="notif-list"></ul><button type="button" id="read-inbox" class="pc-button">모두 읽음</button></div></dialog>
+  <footer class="wrap footer"><small>Pixel Commons · 샘플 데이터</small><a href="../index.html#templates">템플릿 목록으로 ↗</a></footer>
+</body>
+</html>

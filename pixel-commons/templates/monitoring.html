@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko" data-theme="dark" data-pixel="quiet" data-accent="blue">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark"><title>신호 관제실 · Pixel Commons</title>
+  <link rel="stylesheet" href="../lib/pixel-commons.css"><link rel="stylesheet" href="./layout.css">
+  <script type="module" src="./monitoring.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 이동</a>
+  <header class="topbar"><div class="wrap top-inner"></div></header>
+
+  <main id="main" class="wrap page workspace">
+    <aside aria-label="운영 메뉴"><nav class="pc-sidebar" aria-label="시스템 탐색"><a href="#overview" aria-current="location"><span data-ico="pulse"></span>시스템 개요</a><a href="#incidents"><span data-ico="bell"></span>장애 대응</a><a href="#events"><span data-ico="paper"></span>이벤트 로그</a></nav>
+      <div class="sidebar-foot"><span class="pc-badge" data-tone="neutral">샘플 스트림</span></div></aside>
+    <div class="stack">
+      <section id="overview" aria-labelledby="ops-title"><header class="head-row"><div class="title-stack"><p class="eyeline"><span data-ico="chip"></span> 동부 리전 · 3개 서비스</p><h1 id="ops-title">시스템 개요</h1></div><button class="pc-button" data-variant="secondary" type="button" id="live" aria-pressed="true">수집 일시정지</button></header>
+        <div class="status-line"><span id="health" class="pc-badge"></span><p id="health-note"></p><canvas data-character width="32" height="32" hidden aria-hidden="true"></canvas></div>
+        <div class="kpi-grid section-gap" id="kpis"></div><div class="mini-row strip"><small id="sample-time"></small><button id="sample" type="button" class="pc-button" data-variant="quiet"><span data-ico="reload"></span>지금 수집</button></div>
+      </section>
+      <div class="report-grid">
+        <section class="pc-panel surface" id="incidents" aria-labelledby="incident-title"><div class="section-title"><h2 id="incident-title">장애 대응</h2><label class="pc-field"><span class="sr">장애 필터</span><select class="pc-select" id="incident-filter"><option value="all">전체 상태</option><option value="open">진행 중</option><option value="done">해결</option></select></label></div>
+          <div id="inc-list" class="compact-stack"></div><p id="inc-empty" hidden>이 상태에 해당하는 장애가 없습니다.</p>
+        </section>
+        <section class="pc-panel surface" aria-labelledby="timeline-title"><div class="section-title"><h2 id="timeline-title">대응 단계</h2></div><p class="support" id="timeline-name"></p><div id="timeline" class="chart-host"></div><div class="action-row" id="incident-action"></div></section>
+      </div>
+      <section class="pc-panel surface" aria-labelledby="history-title"><div class="section-title"><h2 id="history-title">서비스 상태 이력</h2><label class="pc-field"><span class="sr">이력을 볼 서비스</span><select class="pc-select" id="history-service"><option>Search API</option><option>Gateway</option><option>Cache</option></select></label></div><div id="history-chart" class="chart-host"></div></section>
+      <section class="pc-panel surface" id="events" aria-labelledby="logs-title"><div class="section-title"><h2 id="logs-title">이벤트 로그</h2><label class="pc-field"><span class="sr">로그 수준</span><select class="pc-select" id="level"><option value="all">전체 수준</option><option value="INFO">INFO</option><option value="WARN">WARN</option></select></label></div><ul id="logs" class="log-list"></ul></section>
+    </div>
+  </main>
+  <footer class="wrap footer"><small>Pixel Commons · 샘플 데이터</small><a href="../index.html#templates">템플릿 목록으로 ↗</a></footer>
+</body>
+</html>

@@ -1,0 +1,209 @@
+/* Pixel Commons · 기초 토큰
+ *
+ * 테마   html[data-theme="light" | "dark"]   (속성이 없으면 시스템 설정을 따른다)
+ * 강도   [data-pixel="quiet" | "expressive"] (어느 요소에나 걸 수 있다)
+ * 액센트 [data-accent="teal" | "amber" | "blue"] (어느 요소에나 걸 수 있다)
+ *
+ * 색은 승인된 캐릭터 원화와 Pixel Commons 쇼케이스에서 가져왔다.
+ * --pc-accent는 채움 전용이다. 바탕 위의 글자와 선에는 --pc-accent-ink를 쓴다.
+ */
+
+@font-face {
+  font-family: "PC Sans";
+  src: url("./assets/fonts/pretendard-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PC Pixel";
+  src: url("./assets/fonts/galmuri11.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PC Pixel";
+  src: url("./assets/fonts/galmuri11-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* 면과 글자 */
+  --pc-bg: #f5f4eb;
+  --pc-surface: #fffdf5;
+  --pc-soft: #eaf0e5;
+  --pc-ink: #203536;
+  --pc-muted: #506261;
+  --pc-line: #c7cec1;
+  --pc-line-strong: #73847f;
+
+  /* 세 액센트의 원색. 채움 / 채움 위 글자 / 바탕 위 글자 */
+  --pc-teal: #075e57;
+  --pc-teal-on: #fffdf5;
+  --pc-teal-ink: #075e57;
+  --pc-amber: #ffd36c;
+  --pc-amber-on: #342916;
+  --pc-amber-ink: #7a5200;
+  --pc-blue: #2a73a4;
+  --pc-blue-on: #fffdf5;
+  --pc-blue-ink: #215f8a;
+
+  /* 상태 */
+  --pc-success: #277969;
+  --pc-danger: #ae4638;
+  --pc-warning: #7a5200;
+  --pc-focus: #2a73a4;
+
+  /* 서체 */
+  --pc-font: "PC Sans", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --pc-display: "PC Pixel", "Galmuri11", "DungGeunMo", ui-monospace, monospace;
+  --pc-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* 본문 크기 */
+  --pc-text-xs: 12px;
+  --pc-text-sm: 14px;
+  --pc-text-md: 16px;
+  --pc-text-lg: 20px;
+  --pc-text-xl: 28px;
+  /* 픽셀 서체는 11px 격자의 배수에서만 칸이 맞는다 */
+  --pc-display-sm: 22px;
+  --pc-display-md: 33px;
+  --pc-display-lg: 44px;
+  --pc-display-xl: 66px;
+
+  /* 여백. 4px 격자 */
+  --pc-space-1: 4px;
+  --pc-space-2: 8px;
+  --pc-space-3: 12px;
+  --pc-space-4: 16px;
+  --pc-space-5: 24px;
+  --pc-space-6: 36px;
+  --pc-space-7: 52px;
+  --pc-space-8: 72px;
+
+  /* 조작부 */
+  --pc-control: 44px;
+  --pc-measure: 68ch;
+
+  /* 움직임. 캐릭터 프레임의 시간은 manifest.json이 정하고, 여기는 UI 전환의 시간이다 */
+  --pc-time-press: 80ms;   /* 누름, 켜고 끔 */
+  --pc-time-fast: 120ms;   /* 색과 테의 변화 */
+  --pc-time-frame: 180ms;  /* 걷기 한 장. 캐릭터를 담은 상자를 옮길 때의 단위 */
+  --pc-time-base: 240ms;   /* 패널, 막대, 숫자 */
+  --pc-time-scene: 600ms;  /* 화면과 배경의 이동 */
+  --pc-ease-step: steps(4, end);              /* 네 칸에 끊어 움직인다 */
+  --pc-ease-step-fine: steps(8, end);         /* 긴 거리 */
+  --pc-ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --pc-ease: var(--pc-ease-out);              /* 강도에 따라 바뀐다 */
+
+  /* 기본 액센트와 강도 */
+  --pc-accent: var(--pc-teal);
+  --pc-on-accent: var(--pc-teal-on);
+  --pc-accent-ink: var(--pc-teal-ink);
+  --pc-edge: 1px;
+  --pc-drop: 0px;
+  --pc-radius: 2px;
+  --pc-heading: var(--pc-font);
+  --pc-heading-weight: 760;
+  --pc-heading-tracking: -0.02em;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --pc-bg: #122125;
+  --pc-surface: #192e32;
+  --pc-soft: #293f3d;
+  --pc-ink: #f6f4df;
+  --pc-muted: #bbcdc4;
+  --pc-line: #4b625f;
+  --pc-line-strong: #86a19a;
+  --pc-teal: #a3e0c8;
+  --pc-teal-on: #10282a;
+  --pc-teal-ink: #a3e0c8;
+  --pc-amber: #ffd36c;
+  --pc-amber-on: #342916;
+  --pc-amber-ink: #ffd36c;
+  --pc-blue: #8fc4ea;
+  --pc-blue-on: #0f2233;
+  --pc-blue-ink: #8fc4ea;
+  --pc-success: #9edbc0;
+  --pc-danger: #ffad96;
+  --pc-warning: #ffd36c;
+  --pc-focus: #ffe49c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --pc-bg: #122125;
+    --pc-surface: #192e32;
+    --pc-soft: #293f3d;
+    --pc-ink: #f6f4df;
+    --pc-muted: #bbcdc4;
+    --pc-line: #4b625f;
+    --pc-line-strong: #86a19a;
+    --pc-teal: #a3e0c8;
+    --pc-teal-on: #10282a;
+    --pc-teal-ink: #a3e0c8;
+    --pc-amber: #ffd36c;
+    --pc-amber-on: #342916;
+    --pc-amber-ink: #ffd36c;
+    --pc-blue: #8fc4ea;
+    --pc-blue-on: #0f2233;
+    --pc-blue-ink: #8fc4ea;
+    --pc-success: #9edbc0;
+    --pc-danger: #ffad96;
+    --pc-warning: #ffd36c;
+    --pc-focus: #ffe49c;
+  }
+}
+
+/* 액센트. 원색은 테마에서 상속받으므로 한 줄로 두 테마에 다 맞는다 */
+[data-accent="teal"] {
+  --pc-accent: var(--pc-teal);
+  --pc-on-accent: var(--pc-teal-on);
+  --pc-accent-ink: var(--pc-teal-ink);
+}
+[data-accent="amber"] {
+  --pc-accent: var(--pc-amber);
+  --pc-on-accent: var(--pc-amber-on);
+  --pc-accent-ink: var(--pc-amber-ink);
+}
+[data-accent="blue"] {
+  --pc-accent: var(--pc-blue);
+  --pc-on-accent: var(--pc-blue-on);
+  --pc-accent-ink: var(--pc-blue-ink);
+}
+
+/* 강도. quiet는 업무 화면, expressive는 소개와 빈 화면 */
+[data-pixel="quiet"] {
+  --pc-edge: 1px;
+  --pc-drop: 0px;
+  --pc-radius: 2px;
+  --pc-heading: var(--pc-font);
+  --pc-heading-weight: 760;
+  --pc-heading-tracking: -0.02em;
+  --pc-ease: var(--pc-ease-out);
+}
+[data-pixel="expressive"] {
+  --pc-ease: var(--pc-ease-step);
+  --pc-edge: 2px;
+  --pc-drop: 3px;
+  --pc-radius: 0px;
+  --pc-heading: var(--pc-display);
+  --pc-heading-weight: 700;
+  --pc-heading-tracking: -0.035em;
+}
+
+/* 움직임 줄이기. 토큰으로 시간을 쓰는 전환은 따로 손대지 않아도 멈춘다 */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --pc-time-press: 1ms;
+    --pc-time-fast: 1ms;
+    --pc-time-frame: 1ms;
+    --pc-time-base: 1ms;
+    --pc-time-scene: 1ms;
+  }
+}

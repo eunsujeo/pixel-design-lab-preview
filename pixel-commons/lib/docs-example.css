@@ -1,0 +1,4 @@
+.pc-code-example { border-block:1px solid var(--pc-line); margin-block:1.25rem; padding: .65rem 0; min-width:0; color:var(--pc-ink); }
+.pc-code-example summary { cursor:pointer; font:600 .88rem var(--pc-font); padding:.35rem 0; }
+.pc-code-example pre { overflow:auto; max-width:100%; tab-size:2; background:var(--pc-surface); padding:1rem; line-height:1.65; font-family:var(--pc-mono); font-size:.82rem; }
+.pc-code-example [role=status] { margin-inline-start:.75rem; font-size:.84rem; }
