@@ -405,5 +405,8 @@ bindCopy();
 buildMap();
 bindDials();
 window.addEventListener('hashchange', route);
+// 뒤로·앞으로 갈 때 query까지 달라지면(?component=가 지워진 항목과 남은 항목 사이) hashchange가 오지 않는다.
+// 구역이 그대로면 route()는 아무것도 다시 그리지 않으므로 부품 선택은 문서 쪽 popstate가 그대로 맡는다.
+window.addEventListener('popstate', route);
 route();
 mountWalker().then(paintTheme); // 그림을 기다리지 않고 문서를 먼저 연다.
