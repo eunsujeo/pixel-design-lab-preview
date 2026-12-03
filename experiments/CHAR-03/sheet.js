@@ -138,7 +138,7 @@
 
   function showView() {
     showCaption();
-    $('sd-plate-type').textContent = state.view === 'neutral' ? '새 SD 흉상' : '새 SD 전신';
+    $('sd-plate-type').textContent = state.view === 'neutral' ? 'SD 흉상' : 'SD 전신';
     $('size-view').textContent = views[state.view] + ' · ' + sizes.join(' / ') + 'px';
     render(main, state.view, state.size, viewLabel());
     for (const { size, range } of resolutionSlots) {

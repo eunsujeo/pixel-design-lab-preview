@@ -19,7 +19,7 @@ export function render(host){
   }
   section.append(grid);host.append(section);
   const consumer=document.createElement('section');
-  consumer.innerHTML='<h2>겹 인쇄공방</h2><p>별도 프로젝트에서 v0.2 패키지와 Skill로 만든 인쇄 교정실입니다. 교정지의 잉크를 확인하고 승인하거나 수정 의견을 남겨 보세요.</p><p><a class="pc-button" data-variant="primary" href="./consumer/">교정실 열기</a> <a class="pc-button" href="./downloads/gyeop-print-proof-desk-source.tar.gz" download>독립 소스 받기</a></p>';
+  consumer.innerHTML='<h2>겹 인쇄공방</h2><p>별도 프로젝트에서 v0.2 패키지와 Skill로 만든 인쇄 교정실입니다. 교정지의 잉크를 확인하고 승인하거나 수정 의견을 남겨 보세요.</p><p><a class="pc-button" data-variant="primary" href="./consumer/">교정실 열기</a></p>';
   host.append(consumer);
   example(section,'서비스에서 차트 연결',`<link rel="stylesheet" href="./lib/pixel-commons.css">
 <section class="pc-panel" data-pixel="quiet">

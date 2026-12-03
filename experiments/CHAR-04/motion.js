@@ -82,7 +82,6 @@ function addControls() {
     const item = document.createElement('li');
     const link = document.createElement('a');
     link.href = 'gifs/' + id + '.gif';
-    link.download = id + '.gif';
     link.dataset.clip = id;
     link.setAttribute('aria-disabled', 'true');
     const format = document.createElement('span');

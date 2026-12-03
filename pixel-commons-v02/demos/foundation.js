@@ -9,8 +9,7 @@ export function render(host) {
     <div class="spec-fields"><label>표현 강도<select class="pc-select" name="intensity"><option value="expressive">Expressive · 브랜드</option><option value="quiet">Quiet · 업무</option></select></label></div>
     <div class="spec-sample" data-pixel="expressive"><small>14:30 KST</small><h3>월간 리포트</h3><p>정산 기록 12개가 준비되었습니다.</p><button class="pc-button" data-variant="primary" type="button">리포트 열기</button><p class="spec-note" role="status"></p></div><p class="spec-note" data-material></p>
     </section><section><h2>픽셀 격자와 간격</h2><div class="spec-grid-stage"></div><div class="spec-list" data-scale></div></section>
-    <section><h2>패키지 사용</h2><p>별도의 빌드 단계 없이 정적 HTML에서 사용할 수 있습니다. 배포 묶음의 <code>package/lib/</code>를 서비스의 <code>vendor/pixel-commons/</code>로 복사하세요.</p>
-    <a class="pc-button" href="./downloads/pixel-commons-ui-0.2.0.tgz" download>v0.2.0 다운로드</a></section>`;
+    <section><h2>공개 Preview 이용</h2><p>화면에서 속성과 동작을 평가할 수 있습니다. 예제 코드를 외부 프로젝트에 적용하는 범위는 개별 평가 허가에 따릅니다.</p></section>`;
   const sample = page.querySelector('.spec-sample');
   sample.querySelector('h3').style.fontFamily = 'var(--pc-heading)';
   sample.style.borderWidth = 'var(--pc-edge)';

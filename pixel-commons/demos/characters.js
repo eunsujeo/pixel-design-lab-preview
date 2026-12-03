@@ -30,7 +30,7 @@ export function render(host) {
           <fieldset><legend>전신 시점</legend><div class="pc-char-types">${picks(views, false)}</div></fieldset>
           <fieldset><legend>얼굴 표정</legend><div class="pc-char-types">${picks(expressions, true)}</div></fieldset>
           <label class="pc-char-inlinecheck"><input data-rim type="checkbox"> 어두운 바탕용 테</label>
-          <a data-png download>64px 원화 PNG</a>
+          <span class="pc-char-note">캐릭터는 이 화면에서 비교할 수 있습니다.</span>
         </div>
       </div>
     </section>
@@ -74,7 +74,6 @@ export function render(host) {
     hero.src = url(64);
     hero.alt = `검은 단발과 남색 재킷을 입은 대표 캐릭터 · ${labels.get(pose)}`;
     one('[data-caption]').textContent = `${labels.get(pose)} · 64 × 64`;
-    one('[data-png]').href = url(64);
     doc.querySelectorAll('[data-native]').forEach(image => {
       image.src = url(image.dataset.native);
       image.alt = `${labels.get(pose)} ${image.dataset.native}px`;

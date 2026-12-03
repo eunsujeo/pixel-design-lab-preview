@@ -1,4 +1,4 @@
-import { chart, enhance, icon, showToast } from './vendor/pixel-commons/index.js';
+import { chart, enhance, icon, showToast } from '../lib/index.js';
 import { drawProof } from './artwork.js';
 import { getProofs, filterProofs, saveDecision, statuses } from './queue.js';
 

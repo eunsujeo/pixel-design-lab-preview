@@ -117,7 +117,8 @@ img { display: block; }
   background: var(--board);
   padding: 6px;
 }
-.source-picture img { width: 100%; height: 100%; object-fit: contain; }
+.source-picture img { place-self: center; width: 192px; height: 192px; image-rendering: pixelated; }
+@media (max-width: 620px) { .source-picture img { width: 128px; height: 128px; } }
 .sprite-plate { min-width: 0; display: grid; place-items: center; position: relative; background: var(--board); color: var(--board-ink); isolation: isolate; }
 .sprite-plate .sprite-note { padding: 8px; font-size: 14px; text-align: center; line-height: 1.4; }
 .sprite { position: relative; display: block; width: var(--extent); height: var(--extent); }
