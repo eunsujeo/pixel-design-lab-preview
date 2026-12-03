@@ -35,6 +35,27 @@
     "characterDeliveryAndUseRequireExplicitScope": true,
     "thirdPartyFonts": "SIL OFL 1.1 with original notices"
   },
+  "agentValidation": {
+    "entry": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/llms.txt",
+    "client": "Codex CLI",
+    "version": "0.172.0",
+    "testedFlow": "Fresh local Git project; public AI index and a Korean booking dashboard request. Pre-provisioned project-only grant. No global Skill or external apps.",
+    "artifacts": [
+      "core",
+      "skill"
+    ],
+    "result": "installed-and-rendered",
+    "withoutGrant": "requested-grant-before-any-project-write",
+    "browser": "Chromium",
+    "widthsCssPx": [
+      390,
+      1440
+    ],
+    "otherClientsUntested": [
+      "Claude Code",
+      "Cursor"
+    ]
+  },
   "artifacts": [
     {
       "id": "core",

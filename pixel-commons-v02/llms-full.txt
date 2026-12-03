@@ -57,6 +57,27 @@ Source: https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/ma
     "characterDeliveryAndUseRequireExplicitScope": true,
     "thirdPartyFonts": "SIL OFL 1.1 with original notices"
   },
+  "agentValidation": {
+    "entry": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/llms.txt",
+    "client": "Codex CLI",
+    "version": "0.172.0",
+    "testedFlow": "Fresh local Git project; public AI index and a Korean booking dashboard request. Pre-provisioned project-only grant. No global Skill or external apps.",
+    "artifacts": [
+      "core",
+      "skill"
+    ],
+    "result": "installed-and-rendered",
+    "withoutGrant": "requested-grant-before-any-project-write",
+    "browser": "Chromium",
+    "widthsCssPx": [
+      390,
+      1440
+    ],
+    "otherClientsUntested": [
+      "Claude Code",
+      "Cursor"
+    ]
+  },
   "artifacts": [
     {
       "id": "core",
@@ -137,7 +158,7 @@ Source: https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/in
 
 - UI·토큰·아이콘·차트·일반 UI 모션에는 **core**를 선택한다. 캐릭터 원도 및 재생기는 포함되지 않는다.
 - 캐릭터가 요청되고 해당 프로젝트에 캐릭터 **전달 및 사용**이 허가되면 **ui**를 선택한다. 두 패키지는 UI 기능이 겹치므로 한 앱에 하나를 사용한다. 기존 ui 프로젝트는 기존 import와 API를 보존한다.
-- 평가용 **skill**은 프로젝트에 두는 설명서다. 전역 설치 없이 Codex, Claude Code 또는 Cursor가 파일을 읽을 수 있는 구조다. 실제 검증한 환경은 홈페이지의 시험 기록을 따른다. Git 이력에서 발견한 옛 배포물을 설치 후보로 사용하지 않는다.
+- 평가용 **skill**은 프로젝트에 두는 설명서다. 전역 설치 없이 Codex, Claude Code 또는 Cursor가 파일을 읽을 수 있는 구조다. 실제 사용한 에이전트와 환경은 아래 검증 범위에서 확인한다. Git 이력에서 발견한 옛 배포물을 설치 후보로 사용하지 않는다.
 
 ## 접근 권한과 전달 위치
 
@@ -177,6 +198,10 @@ Source: https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/in
 ## Examples
 
 [정적 HTML과 프레임워크별 코드](examples/)에서 같은 데이터 차트를 비교할 수 있다. 별도 어댑터를 설치할 필요가 없다. 다른 앱에서는 설치된 로컬 패키지와 자산을 사용한다.
+
+## 에이전트 검증 범위
+
+Codex CLI 0.172.0에 [AI 색인](https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/llms.txt)과 예약 화면 요청 한 줄을 전달했다. 내부 평가 권한을 미리 제공한 빈 프로젝트에서 core와 Skill을 설치했고, Chromium 390·1440px에서 예약 상태별 목록과 차트 수치를 대조했다. 동일한 요청에서 평가 권한이 없는 세션은 프로젝트를 변경하기 전에 허가를 요청했다. 시험 환경은 외부 앱과 전역 Skill 자동 탐색을 끈 로컬 세션이었다. Claude Code·Cursor의 에이전트 설치는 실험하지 않았다.
 
 ## SKILL.md
 
