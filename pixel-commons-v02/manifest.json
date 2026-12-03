@@ -40,6 +40,32 @@
     "ownerOperatedPublicService": "Permit required runtime and third-party notices.",
     "publicRedistribution": false,
     "productionMastersIncluded": false,
+    "agentValidation": {
+      "client": "Codex CLI",
+      "version": "0.172.0",
+      "platform": "macOS",
+      "input": "Public llms.txt URL and a Korean weekly equipment rental dashboard request.",
+      "result": "Installed core and project Skill, implemented UI in an empty local repository.",
+      "projectGrant": false,
+      "globalSkill": false,
+      "independentRender": {
+        "browser": "Chromium",
+        "widthsCssPx": [
+          390,
+          1440
+        ],
+        "filterTotals": [
+          10,
+          3,
+          3,
+          4
+        ]
+      },
+      "otherClientsUntested": [
+        "Claude Code",
+        "Cursor"
+      ]
+    },
     "artifacts": [
       {
         "id": "core",
