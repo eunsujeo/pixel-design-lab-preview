@@ -32,7 +32,7 @@
     "requiresProjectGrant": false,
     "verifier": {
       "path": "~/.local/share/pixel-commons/owner/owner.py",
-      "sha256": "418ce522dc9092b67cf96990a21e595940b3b38dcda1f6f3d50d0e2ae81a2f47",
+      "sha256": "5c5766968c56242131e628bf4d7e7bac3a305c9f3575e1d36b3b4aa2d9bbb683",
       "platform": "macOS",
       "setup": "private operator enrollment only"
     },
@@ -109,13 +109,15 @@
   "access": {
     "preflight": "Inspect the registered owner verifier first. For external evaluation validate the grant, root, purpose, expiry and scope. Do not create directories, initialize an app, install or scaffold during discovery.",
     "discovery": "public",
-    "packages": [
+    "packages": "designated-project-evaluation",
+    "channels": [
       "verified-owner-local-cache",
       "designated-project-evaluation"
     ],
     "grantEnvironment": "PIXEL_COMMONS_GRANT",
     "automaticPublicGrant": false,
-    "externalCharacterDeliveryAndUseRequireExplicitScope": true,
+    "characterDeliveryAndUseRequireExplicitScope": true,
+    "scopeFieldsApplyTo": "external-evaluation",
     "thirdPartyFonts": "SIL OFL 1.1 with original notices"
   },
   "agentValidation": {
