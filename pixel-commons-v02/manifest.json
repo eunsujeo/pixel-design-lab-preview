@@ -26,13 +26,96 @@
       "skill"
     ]
   },
+  "ownerRelease": {
+    "version": "0.2.2",
+    "channel": "registered-owner",
+    "requiresProjectGrant": false,
+    "verifier": {
+      "path": "~/.local/share/pixel-commons/owner/owner.py",
+      "sha256": "418ce522dc9092b67cf96990a21e595940b3b38dcda1f6f3d50d0e2ae81a2f47",
+      "platform": "macOS",
+      "setup": "private operator enrollment only"
+    },
+    "libraryCommit": "Reverify owner-controlled private GitHub destination with --for-commit.",
+    "ownerOperatedPublicService": "Permit required runtime and third-party notices.",
+    "publicRedistribution": false,
+    "productionMastersIncluded": false,
+    "artifacts": [
+      {
+        "id": "core",
+        "purpose": "UI, 아이콘, CSS 토큰, 차트",
+        "sha256": "5de3992a72e378e8a1639b819c0a6f4accbcf513d45fe31676e35fe225d5236e",
+        "bytes": 2724397,
+        "downloadUrl": null,
+        "delivery": "verified-owner-local-cache",
+        "license": "owner-managed-projects",
+        "includesCharacterAssets": false,
+        "name": "@pixel-commons/core",
+        "version": "0.2.2",
+        "exports": {
+          ".": "./lib/index.js",
+          "./style.css": "./lib/pixel-commons.css",
+          "./tokens.css": "./lib/tokens.css",
+          "./components": "./lib/components.js",
+          "./icons": "./lib/icons.js",
+          "./charts": "./lib/charts.js",
+          "./assets/*": "./lib/assets/*"
+        },
+        "format": "module",
+        "npmLicense": "UNLICENSED",
+        "private": true
+      },
+      {
+        "id": "ui",
+        "purpose": "UI 및 선택형 캐릭터 재생기·원도",
+        "sha256": "9bb249a0531a9e616ed61804538266cc09ca31e3733c923442720d30ffac69a8",
+        "bytes": 2973522,
+        "downloadUrl": null,
+        "delivery": "verified-owner-local-cache",
+        "license": "owner-managed-projects",
+        "includesCharacterAssets": true,
+        "name": "@pixel-commons/ui",
+        "version": "0.2.2",
+        "exports": {
+          ".": "./lib/index.js",
+          "./style.css": "./lib/pixel-commons.css",
+          "./tokens.css": "./lib/tokens.css",
+          "./components": "./lib/components.js",
+          "./icons": "./lib/icons.js",
+          "./charts": "./lib/charts.js",
+          "./character": "./lib/character.js",
+          "./assets/*": "./lib/assets/*"
+        },
+        "format": "module",
+        "npmLicense": "UNLICENSED",
+        "private": true
+      },
+      {
+        "id": "skill",
+        "purpose": "소유자 프로젝트용 Skill과 참고 문서",
+        "sha256": "a3bbb0ee8382388f3a3a14308422a176b1146f84a321f3bde8d4c140df1cf914",
+        "bytes": 10725,
+        "downloadUrl": null,
+        "delivery": "verified-owner-local-cache",
+        "license": "owner-managed-projects",
+        "includesCharacterAssets": false,
+        "revision": "owner.1",
+        "compatiblePackageVersion": "0.2.2",
+        "entrypoint": "pixel-commons/SKILL.md"
+      }
+    ]
+  },
+  "releaseChannel": "external-evaluation",
   "access": {
-    "preflight": "Inspect with read-only commands until grant, root, purpose, expiry and scope match. Do not create directories, initialize an app, install or scaffold during discovery.",
+    "preflight": "Inspect the registered owner verifier first. For external evaluation validate the grant, root, purpose, expiry and scope. Do not create directories, initialize an app, install or scaffold during discovery.",
     "discovery": "public",
-    "packages": "designated-project-evaluation",
+    "packages": [
+      "verified-owner-local-cache",
+      "designated-project-evaluation"
+    ],
     "grantEnvironment": "PIXEL_COMMONS_GRANT",
     "automaticPublicGrant": false,
-    "characterDeliveryAndUseRequireExplicitScope": true,
+    "externalCharacterDeliveryAndUseRequireExplicitScope": true,
     "thirdPartyFonts": "SIL OFL 1.1 with original notices"
   },
   "agentValidation": {

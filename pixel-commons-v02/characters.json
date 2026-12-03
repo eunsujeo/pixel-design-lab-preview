@@ -2,6 +2,10 @@
   "schemaVersion": 1,
   "packageVersion": "0.2.1",
   "runtimeVersion": "0.2.0",
+  "compatiblePackageVersions": [
+    "0.2.1",
+    "0.2.2"
+  ],
   "id": "pixel-commons-characters",
   "gameAssets": [],
   "assetRecordPolicy": {
@@ -32,7 +36,14 @@
         "grant": "designated-project-evaluation",
         "termsFile": "ASSET_LICENSE.md",
         "publicRedistribution": false,
-        "publicProductionUse": false
+        "publicProductionUse": false,
+        "appliesTo": "external-evaluation"
+      },
+      "ownerLicense": {
+        "termsFile": "ASSET_LICENSE.md",
+        "requiresProjectGrant": false,
+        "ownerOperatedPublicServiceRuntime": true,
+        "publicRedistribution": false
       },
       "requiredScopes": {
         "delivery": [
@@ -44,7 +55,7 @@
       },
       "package": "@pixel-commons/ui",
       "module": "@pixel-commons/ui/character",
-      "scope": "The designated project must be specifically authorized for character delivery and evaluation. Public metadata and preview access confer no asset or production license. @pixel-commons/core contains no mascot.",
+      "scope": "An external evaluation project must be specifically authorized for character delivery and evaluation. Public metadata and preview access confer no asset or production license. @pixel-commons/core contains no mascot.",
       "sizesPx": [
         32,
         64
