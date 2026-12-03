@@ -1,0 +1,50 @@
+@font-face {
+  font-family: "PC Hand Study";
+  src: url("../lib/assets/fonts/pc-hand-study.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+.pc-proof-controls {
+  display: flex; gap: .65rem 1rem; flex-wrap: wrap;
+  align-items: end; margin: 1rem 0 1.35rem;
+}
+.pc-proof-controls label { min-width: 0; }
+.pc-proof-controls input { max-width: 100%; }
+.pc-proof-lines {
+  display: grid; max-width: 60rem; border-block: 1px solid var(--pc-line-strong);
+  background: var(--pc-surface);
+}
+.pc-proof-line {
+  --proof-family: var(--pc-font);
+  display:grid; gap: 1.2rem; grid-template-columns: minmax(9rem,.34fr) minmax(0,1fr);
+  align-items: center; margin: 0; min-width: 0; padding: 1.35rem clamp(.85rem,3vw,2rem);
+}
+.pc-proof-line + .pc-proof-line { border-top: 1px solid var(--pc-line); }
+.pc-proof-line[data-face="pixel"] { --proof-family: var(--pc-display); }
+.pc-proof-line[data-face="hand"] {
+  --proof-family: "PC Hand Study", var(--pc-font);
+  background: var(--pc-soft);
+}
+.pc-proof-line figcaption { display: grid; align-content: center; gap: .05rem; }
+.pc-proof-line figcaption strong { font: 700 1rem/1.4 var(--pc-font); }
+.pc-proof-line figcaption span { color:var(--pc-muted); font: 400 .83rem/1.5 var(--pc-font); }
+.pc-proof-line figcaption small { font: .75rem/1.5 var(--pc-mono);color: var(--pc-accent-ink); }
+.pc-proof-ink { font: var(--proof-weight) var(--proof-size)/1.5 var(--proof-family); letter-spacing: 0; overflow-wrap: anywhere; white-space:pre-wrap; }
+.pc-type-ticket {
+  max-width: 31rem; background: var(--pc-surface); border: 1px solid var(--pc-line);
+  border-top:3px solid var(--pc-accent-ink); padding:1.1rem clamp(1rem,3vw,2rem);
+}
+.pc-type-ticket header,.pc-type-ticket dl div { display: flex; justify-content: space-between; align-items: baseline; gap:.5rem; }
+.pc-type-ticket header { font: 650 .8rem/1.5 var(--pc-font); color:var(--pc-muted); }
+.pc-type-ticket h3 { font: 400 22px/1.4 var(--pc-display); margin:1rem 0 .6rem; letter-spacing:0; }
+.pc-type-ticket p { font: 400 16px/1.65 var(--pc-font); }
+.pc-type-ticket dl { margin: 1rem 0 0; }
+.pc-type-ticket dl div { border-top:1px solid var(--pc-line); padding:.45rem 0; }
+.pc-type-ticket dd { margin:0; font:650 1.2rem/1.4 var(--pc-font); font-variant-numeric:tabular-nums; }
+.pc-type-ticket dd small { font-weight: 450; font-size:.85rem; }
+@media (max-width: 620px) {
+  .pc-proof-line { grid-template-columns: 1fr; gap:.5rem; padding-block: .9rem; }
+  .pc-proof-line figcaption { display: flex; align-items: baseline; gap: .35rem .65rem; flex-wrap:wrap; }
+  .pc-proof-line figcaption span { display: none; }
+  .pc-proof-line figcaption small { margin-left:auto; }
+}

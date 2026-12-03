@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko" data-theme="light" data-palette="bloom" data-pixel="quiet">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,"><title>판본 비교 · Pixel Commons</title>
+  <link rel="stylesheet" href="./lib/pixel-commons.css"><link rel="stylesheet" href="./compare.css">
+  <script type="module" src="./compare.js"></script>
+</head>
+<body>
+<header class="strip"><nav aria-label="문서"><a href="./">Pixel Commons</a><a href="./#components">컴포넌트 문서 ↗</a></nav></header>
+<main class="page">
+  <h1>판본 비교</h1>
+  <p class="intro">같은 주간 보고서를 두 판에서 편집해 보세요. 입력값과 선택은 양쪽에 함께 반영됩니다.</p>
+  <form class="settings" aria-label="공통 비교 조건">
+    <label class="pc-field">바탕<select class="pc-select" name="theme"><option value="light">밝게</option><option value="dark">어둡게</option></select></label>
+    <label class="pc-field">픽셀 표현<select class="pc-select" name="pixel"><option value="expressive">선명하게</option><option value="quiet">절제해서</option></select></label>
+    <label class="pc-field">v0.2 팔레트<select class="pc-select" name="palette"><option value="">기준색 그대로</option><option value="bloom">블룸</option><option value="slate">슬레이트</option><option value="apricot">애프리콧</option></select></label>
+  </form>
+  <div class="proofs">
+    <section><header><h2>v0.1</h2><a href="../pixel-commons/#components">기준판 문서 ↗</a></header><iframe title="v0.1 주간 보고서" src="./compare-specimen.html?v=1"></iframe></section>
+    <section><header><h2>v0.2</h2><a href="./?component=button#components">새 판 문서 ↗</a></header><iframe title="v0.2 주간 보고서" src="./compare-specimen.html?v=2"></iframe></section>
+  </div>
+</main>
+</body></html>

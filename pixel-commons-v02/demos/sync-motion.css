@@ -1,0 +1,36 @@
+.pc-sync-panel {
+  overflow: hidden; max-width: 57rem; padding: 0; border-color: var(--pc-line-strong);
+  --sync-pad: clamp(1rem, 3vw, 2rem);
+}
+.pc-sync-readings { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); }
+.pc-sync-number,.pc-sync-history,.pc-sync-progress,.pc-sync-footer { padding: 1.2rem var(--sync-pad); }
+.pc-sync-number {
+  display:grid; align-items: center;
+  background: var(--pc-soft); border-inline-end:1px solid var(--pc-line);
+}
+.pc-sync-number .pc-chart-number {font-size: clamp(2rem,4vw,3.5rem);}
+.pc-sync-history {min-width:0;}
+.pc-sync-history .pc-chart {position:relative;}
+/* Keep the trigger at the same height while the first batch is in transit. */
+.pc-sync-history .pc-chart-visual[hidden] {display:block !important; visibility:hidden;}
+.pc-sync-history .pc-chart-empty {position:absolute; inset:45% 0 auto; margin:0; text-align:center;}
+.pc-sync-progress {border-block:1px solid var(--pc-line);}
+.pc-sync-progress .pc-chart-caption {margin-bottom:.2rem;}
+.pc-sync-footer,.pc-sync-actions { display: flex; align-items: center; flex-wrap: wrap; gap:.65rem 1.2rem; }
+.pc-sync-footer {justify-content:space-between;}
+.pc-sync-actions {align-items:end;gap:.6rem;}
+.pc-sync-actions label {display:grid;gap:.2rem;font:600 .8rem/1.45 var(--pc-font);}
+.pc-sync-actions button {display:inline-flex;align-items:center;gap:.5rem;}
+.pc-sync-footer [role="status"] {display:flex;align-items:center;gap:.5rem;min-height:2rem;font-weight:620;}
+.pc-sync-footer [data-stage="success"] {color:var(--pc-success);}
+.pc-sync-footer [data-stage="error"] {color:var(--pc-danger);}
+.pc-sync-footer [data-stage="loading"] svg {animation: pc-sync-turn .8s steps(8,end) infinite;}
+.pc-sync-footer :is([data-stage="success"],[data-stage="error"]) svg {animation: pc-sync-stamp var(--pc-time-base) var(--pc-ease);}
+@keyframes pc-sync-turn {to {transform:rotate(1turn);}}
+@keyframes pc-sync-stamp {from {transform:translateY(2px);}to {transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce) {.pc-sync-footer [data-stage] svg {animation:none;}}
+:root[data-motion="off"] .pc-sync-footer [data-stage] svg {animation:none;}
+@container (max-width:38rem) {
+  .pc-sync-readings {grid-template-columns:1fr;}
+  .pc-sync-number {border-inline-end:0;border-block-end:1px solid var(--pc-line);}
+}

@@ -1,0 +1,791 @@
+{
+  "sha256": {
+    "directions-32-dark.png": "ded82295cd2f7ab96e055c124dd8de10d3541bfc75a489d673fadc04c3aac558",
+    "directions-32.png": "1ac1536c5801fa4b0ea91524401bdf9c709263e316902f638ac9c53c44d94403",
+    "directions-64-dark.png": "70c77f2fce35de5337bbca0ec8c22b3148f0e71e90132335deb987d786a28568",
+    "directions-64.png": "5ac35fcac074db061c418b7f0c905f54f84fa0c375c29fd17c02f2977c650ee3"
+  },
+  "nativeFrameCount": 204,
+  "nativeMismatchKeys": [],
+  "nativePlaybackUnique": {
+    "played/walking": [
+      4,
+      4
+    ],
+    "played/running": [
+      6,
+      6
+    ]
+  },
+  "frameComparison": {
+    "32/false": {
+      "idle": [
+        {
+          "i": 0,
+          "diffRight": 216,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 267,
+          "edges": 0
+        },
+        {
+          "i": 1,
+          "diffRight": 217,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 267,
+          "edges": 0
+        },
+        {
+          "i": 2,
+          "diffRight": 229,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 263,
+          "edges": 0
+        },
+        {
+          "i": 3,
+          "diffRight": 229,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 263,
+          "edges": 0
+        },
+        {
+          "i": 4,
+          "diffRight": 217,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 267,
+          "edges": 0
+        },
+        {
+          "i": 5,
+          "diffRight": 217,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 267,
+          "edges": 0
+        },
+        {
+          "i": 6,
+          "diffRight": 216,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 267,
+          "edges": 0
+        }
+      ],
+      "walking": [
+        {
+          "i": 0,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 287,
+          "edges": 0
+        },
+        {
+          "i": 1,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 268,
+          "edges": 0
+        },
+        {
+          "i": 2,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 287,
+          "edges": 0
+        },
+        {
+          "i": 3,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 265,
+          "edges": 0
+        }
+      ],
+      "running": [
+        {
+          "i": 0,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 285,
+          "edges": 0
+        },
+        {
+          "i": 1,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 290,
+          "edges": 0
+        },
+        {
+          "i": 2,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 281,
+          "edges": 0
+        },
+        {
+          "i": 3,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 301,
+          "edges": 0
+        },
+        {
+          "i": 4,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 291,
+          "edges": 0
+        },
+        {
+          "i": 5,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 275,
+          "edges": 0
+        }
+      ]
+    },
+    "32/true": {
+      "idle": [
+        {
+          "i": 0,
+          "diffRight": 275,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 348,
+          "edges": 12
+        },
+        {
+          "i": 1,
+          "diffRight": 276,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 348,
+          "edges": 12
+        },
+        {
+          "i": 2,
+          "diffRight": 289,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 341,
+          "edges": 6
+        },
+        {
+          "i": 3,
+          "diffRight": 289,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 341,
+          "edges": 6
+        },
+        {
+          "i": 4,
+          "diffRight": 276,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 348,
+          "edges": 12
+        },
+        {
+          "i": 5,
+          "diffRight": 276,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 348,
+          "edges": 12
+        },
+        {
+          "i": 6,
+          "diffRight": 275,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 348,
+          "edges": 12
+        }
+      ],
+      "walking": [
+        {
+          "i": 0,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 376,
+          "edges": 10
+        },
+        {
+          "i": 1,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 348,
+          "edges": 11
+        },
+        {
+          "i": 2,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 375,
+          "edges": 10
+        },
+        {
+          "i": 3,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 346,
+          "edges": 11
+        }
+      ],
+      "running": [
+        {
+          "i": 0,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 385,
+          "edges": 4
+        },
+        {
+          "i": 1,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 383,
+          "edges": 12
+        },
+        {
+          "i": 2,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 370,
+          "edges": 6
+        },
+        {
+          "i": 3,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 404,
+          "edges": 11
+        },
+        {
+          "i": 4,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 386,
+          "edges": 11
+        },
+        {
+          "i": 5,
+          "diffRight": 0,
+          "diffMirror": 2,
+          "head": 2,
+          "nonempty": 360,
+          "edges": 6
+        }
+      ]
+    },
+    "64/false": {
+      "idle": [
+        {
+          "i": 0,
+          "diffRight": 770,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 975,
+          "edges": 0
+        },
+        {
+          "i": 1,
+          "diffRight": 816,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 975,
+          "edges": 0
+        },
+        {
+          "i": 2,
+          "diffRight": 772,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 966,
+          "edges": 0
+        },
+        {
+          "i": 3,
+          "diffRight": 772,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 966,
+          "edges": 0
+        },
+        {
+          "i": 4,
+          "diffRight": 771,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 975,
+          "edges": 0
+        },
+        {
+          "i": 5,
+          "diffRight": 768,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 975,
+          "edges": 0
+        },
+        {
+          "i": 6,
+          "diffRight": 770,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 975,
+          "edges": 0
+        }
+      ],
+      "walking": [
+        {
+          "i": 0,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1077,
+          "edges": 0
+        },
+        {
+          "i": 1,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 992,
+          "edges": 0
+        },
+        {
+          "i": 2,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1072,
+          "edges": 0
+        },
+        {
+          "i": 3,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 993,
+          "edges": 0
+        }
+      ],
+      "running": [
+        {
+          "i": 0,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1081,
+          "edges": 0
+        },
+        {
+          "i": 1,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1077,
+          "edges": 0
+        },
+        {
+          "i": 2,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1051,
+          "edges": 0
+        },
+        {
+          "i": 3,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1101,
+          "edges": 0
+        },
+        {
+          "i": 4,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1093,
+          "edges": 0
+        },
+        {
+          "i": 5,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1030,
+          "edges": 0
+        }
+      ]
+    },
+    "64/true": {
+      "idle": [
+        {
+          "i": 0,
+          "diffRight": 896,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1135,
+          "edges": 0
+        },
+        {
+          "i": 1,
+          "diffRight": 960,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1135,
+          "edges": 0
+        },
+        {
+          "i": 2,
+          "diffRight": 897,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1124,
+          "edges": 0
+        },
+        {
+          "i": 3,
+          "diffRight": 897,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1124,
+          "edges": 0
+        },
+        {
+          "i": 4,
+          "diffRight": 897,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1135,
+          "edges": 0
+        },
+        {
+          "i": 5,
+          "diffRight": 897,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1135,
+          "edges": 0
+        },
+        {
+          "i": 6,
+          "diffRight": 896,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1135,
+          "edges": 0
+        }
+      ],
+      "walking": [
+        {
+          "i": 0,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1263,
+          "edges": 0
+        },
+        {
+          "i": 1,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1147,
+          "edges": 0
+        },
+        {
+          "i": 2,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1255,
+          "edges": 0
+        },
+        {
+          "i": 3,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1152,
+          "edges": 0
+        }
+      ],
+      "running": [
+        {
+          "i": 0,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1281,
+          "edges": 0
+        },
+        {
+          "i": 1,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1266,
+          "edges": 0
+        },
+        {
+          "i": 2,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1234,
+          "edges": 0
+        },
+        {
+          "i": 3,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1305,
+          "edges": 0
+        },
+        {
+          "i": 4,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1287,
+          "edges": 0
+        },
+        {
+          "i": 5,
+          "diffRight": 0,
+          "diffMirror": 15,
+          "head": 15,
+          "nonempty": 1207,
+          "edges": 0
+        }
+      ]
+    }
+  },
+  "workbench": {
+    "390": {
+      "walking": {
+        "size": "32",
+        "span": 72,
+        "lo": 77,
+        "hi": 149,
+        "turns": 2,
+        "clipOut": false,
+        "pos": [
+          77,
+          83,
+          89,
+          95,
+          101,
+          107,
+          113,
+          119,
+          125,
+          131,
+          137,
+          143,
+          149,
+          143,
+          137,
+          131,
+          125,
+          119,
+          113,
+          107,
+          101,
+          95,
+          89,
+          83,
+          77,
+          83
+        ],
+        "stages": [
+          "걷기 · 오른쪽 · 32px",
+          "걷기 · 정면 · 32px",
+          "걷기 · 왼쪽 · 32px"
+        ],
+        "ms": 4565,
+        "proof": "2 / 4 프레임 · 32px · 외곽선 켬"
+      },
+      "running": {
+        "size": "64",
+        "span": 96,
+        "lo": 49,
+        "hi": 145,
+        "turns": 2,
+        "clipOut": false,
+        "pos": [
+          49,
+          63,
+          77,
+          91,
+          105,
+          119,
+          133,
+          145,
+          131,
+          117,
+          103,
+          89,
+          75,
+          61,
+          49,
+          63
+        ],
+        "stages": [
+          "달리기 · 오른쪽 · 64px",
+          "달리기 · 정면 · 64px",
+          "달리기 · 왼쪽 · 64px"
+        ],
+        "ms": 1619,
+        "proof": "1 / 6 프레임 · 64px · 외곽선 끔"
+      },
+      "reduced": [
+        [
+          "49px",
+          "3 / 6 프레임 · 전체 0.54초"
+        ],
+        [
+          "49px",
+          "3 / 6 프레임 · 전체 0.54초"
+        ],
+        [
+          "49px",
+          "4 / 6 프레임 · 전체 0.54초"
+        ],
+        [
+          "145px",
+          "4 / 6 프레임 · 전체 0.54초"
+        ]
+      ],
+      "overflow": 0
+    },
+    "1440": {
+      "walking": {
+        "size": "64",
+        "span": 144,
+        "lo": 129,
+        "hi": 273,
+        "turns": 2,
+        "clipOut": false,
+        "pos": [
+          129,
+          141,
+          153,
+          165,
+          177,
+          189,
+          201,
+          213,
+          225,
+          237,
+          249,
+          261,
+          273,
+          261,
+          249,
+          237,
+          225,
+          213,
+          201,
+          189,
+          177,
+          165,
+          153,
+          141,
+          129,
+          141
+        ],
+        "stages": [
+          "걷기 · 오른쪽 · 64px",
+          "걷기 · 정면 · 64px",
+          "걷기 · 왼쪽 · 64px"
+        ],
+        "ms": 4499,
+        "proof": "2 / 4 프레임 · 64px · 외곽선 켬"
+      },
+      "running": {
+        "size": "32",
+        "span": 96,
+        "lo": 185,
+        "hi": 281,
+        "turns": 2,
+        "clipOut": false,
+        "pos": [
+          185,
+          201,
+          217,
+          233,
+          249,
+          281,
+          265,
+          249,
+          233,
+          217,
+          201,
+          185,
+          217
+        ],
+        "stages": [
+          "달리기 · 오른쪽 · 32px",
+          "달리기 · 정면 · 32px",
+          "달리기 · 왼쪽 · 32px"
+        ],
+        "ms": 1433,
+        "proof": "5 / 6 프레임 · 32px · 외곽선 끔"
+      },
+      "reduced": [
+        [
+          "185px",
+          "3 / 6 프레임 · 전체 0.54초"
+        ],
+        [
+          "185px",
+          "3 / 6 프레임 · 전체 0.54초"
+        ],
+        [
+          "185px",
+          "4 / 6 프레임 · 전체 0.54초"
+        ],
+        [
+          "281px",
+          "4 / 6 프레임 · 전체 0.54초"
+        ]
+      ],
+      "overflow": 0
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pixel Commons"
+  short_description: "Build accessible product UIs with Pixel Commons v0.2"
+  default_prompt: "Use $pixel-commons to build this screen with the existing Pixel Commons components."

@@ -1,0 +1,5236 @@
+{
+  "390": {
+    "catalog": {
+      "issues": [],
+      "tasks": {
+        "button": {
+          "saved": "초안을 저장했습니다.",
+          "dark": "저장되지 않은 변경이 있습니다."
+        },
+        "icon-button": {
+          "value": "true"
+        },
+        "dropdown": {
+          "order": [
+            "11월 21일 · 검토 요청",
+            "11월 26일 · 자료 보완",
+            "11월 30일 · 기록 발행"
+          ]
+        },
+        "input": {
+          "result": "A-101 · 운하 작업실 정산 42,000원"
+        },
+        "textarea": {
+          "count": "5"
+        },
+        "select": {
+          "result": "지난주 처리 109건"
+        },
+        "checkbox": {
+          "inputs": [
+            true,
+            true,
+            true
+          ],
+          "other": [
+            false,
+            true,
+            false
+          ]
+        },
+        "radio": {
+          "inputs": [
+            false,
+            true
+          ],
+          "other": [
+            true,
+            false
+          ]
+        },
+        "switch": {
+          "inputs": [
+            false
+          ],
+          "other": [
+            true
+          ]
+        },
+        "sidebar": {
+          "current": "장애 대응",
+          "view": "연결 지연 1건을 검토 중입니다."
+        },
+        "navigation": {
+          "current": "보관함",
+          "view": "보관한 작품 2점을 다시 볼 수 있습니다."
+        },
+        "panel": {
+          "notes": [
+            "자산을 불러오고 있습니다.",
+            "검색 조건에 맞는 거래가 없습니다.",
+            "자산 목록과 연결할 수 없습니다.",
+            "보기 권한으로 열었습니다.",
+            "자산 명세를 내보냈습니다.",
+            "11월 30일 거래 1건"
+          ]
+        },
+        "table": {
+          "asc": [
+            "28,000원",
+            "35,000원",
+            "42,000원"
+          ],
+          "desc": [
+            "42,000원",
+            "35,000원",
+            "28,000원"
+          ]
+        },
+        "tabs": {
+          "active": "오류율",
+          "content": "최근 한 시간 오류율 0.8%"
+        },
+        "accordion": {
+          "before": true,
+          "after": false
+        },
+        "dialog": {
+          "open": true,
+          "focus": "명세 내보내기"
+        },
+        "pagination": {
+          "current": "2"
+        },
+        "empty-state": {
+          "count": 3,
+          "focus": true
+        },
+        "badge": {
+          "text": [
+            "대기",
+            "완료",
+            "검토 필요",
+            "실패",
+            "현재 보기"
+          ]
+        },
+        "tooltip": {
+          "focus": true,
+          "esc": false
+        },
+        "toast": {
+          "text": "11월 명세를 동기화했습니다.\n×"
+        },
+        "alert": {
+          "status": "연결을 복구했습니다. 표본 수집을 재개합니다."
+        },
+        "progress": {
+          "end": "CSV 10건 처리 완료",
+          "meter": "10"
+        },
+        "skeleton": {
+          "loading": true,
+          "end": "조회 완료"
+        }
+      },
+      "copies": [
+        "button",
+        "icon-button",
+        "dropdown",
+        "input",
+        "textarea",
+        "select",
+        "checkbox",
+        "radio",
+        "switch",
+        "sidebar",
+        "navigation",
+        "panel",
+        "table",
+        "tabs",
+        "accordion",
+        "dialog",
+        "pagination",
+        "empty-state",
+        "badge",
+        "tooltip",
+        "toast",
+        "alert",
+        "progress",
+        "skeleton"
+      ],
+      "states": [
+        "button",
+        "icon-button",
+        "dropdown",
+        "input",
+        "textarea",
+        "select",
+        "checkbox",
+        "radio",
+        "switch",
+        "sidebar",
+        "navigation",
+        "panel",
+        "table",
+        "tabs",
+        "accordion",
+        "dialog",
+        "pagination",
+        "empty-state",
+        "badge",
+        "tooltip",
+        "toast",
+        "alert",
+        "progress",
+        "skeleton"
+      ],
+      "groups": [
+        "입력과 선택",
+        "구조와 탐색",
+        "상태와 피드백"
+      ],
+      "none": true,
+      "resetFocus": true,
+      "firstFocus": "Dropdown",
+      "enter": [
+        "dropdown",
+        "Dropdown",
+        "http://127.0.0.1:4180/pixel-commons-v02/index.html?component=dropdown#components"
+      ],
+      "back": "button",
+      "play": [
+        [
+          "hover",
+          "일시 정지",
+          "true"
+        ],
+        [
+          "active",
+          "일시 정지",
+          "true"
+        ],
+        [
+          "loading",
+          "일시 정지",
+          "true"
+        ],
+        [
+          "default",
+          "모션 재생",
+          "false"
+        ]
+      ],
+      "reduce": [
+        "다음 상태",
+        "다음 상태",
+        "disabled",
+        "다음 상태",
+        "disabled"
+      ],
+      "overflow": 0
+    },
+    "compareTask": {
+      "invalid": "true",
+      "progressEmpty": "50%",
+      "locked": true,
+      "summary": [
+        "빛값 Café 041\n\n매주 월요일 · 첨부 없음 · 알림 켬",
+        "빛값 Café 041\n\n매주 월요일 · 첨부 없음 · 알림 켬"
+      ],
+      "modal": true,
+      "restored": "publish",
+      "end": [
+        [
+          "빛값 Café 041",
+          "발행 완료",
+          "100%",
+          true,
+          0
+        ],
+        [
+          "빛값 Café 041",
+          "발행 완료",
+          "100%",
+          true,
+          0
+        ]
+      ]
+    },
+    "palette": [
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 6.15,
+            "color": "rgb(7, 94, 87)",
+            "bg": [
+              216,
+              235,
+              227
+            ]
+          },
+          "name": {
+            "contrast": 12.15,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              250,
+              248,
+              238
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "bloom",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 4.88,
+            "color": "rgb(255, 255, 255)",
+            "bg": [
+              10,
+              128,
+              104
+            ]
+          },
+          "edit": {
+            "contrast": 5.23,
+            "color": "rgb(8, 112, 91)",
+            "bg": [
+              217,
+              245,
+              234
+            ]
+          },
+          "name": {
+            "contrast": 14.87,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              247,
+              249,
+              255
+            ]
+          },
+          "status": {
+            "contrast": 13.22,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              228,
+              236,
+              255
+            ]
+          },
+          "help": {
+            "contrast": 15.65,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              255,
+              255,
+              255
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "slate",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 5.98,
+            "color": "rgb(247, 251, 251)",
+            "bg": [
+              29,
+              107,
+              107
+            ]
+          },
+          "edit": {
+            "contrast": 5.9,
+            "color": "rgb(26, 97, 97)",
+            "bg": [
+              220,
+              236,
+              236
+            ]
+          },
+          "name": {
+            "contrast": 14.43,
+            "color": "rgb(27, 37, 48)",
+            "bg": [
+              245,
+              247,
+              248
+            ]
+          },
+          "status": {
+            "contrast": 12.46,
+            "color": "rgb(27, 37, 48)",
+            "bg": [
+              226,
+              231,
+              235
+            ]
+          },
+          "help": {
+            "contrast": 15.1,
+            "color": "rgb(27, 37, 48)",
+            "bg": [
+              251,
+              252,
+              253
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "apricot",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 5.09,
+            "color": "rgb(255, 253, 249)",
+            "bg": [
+              31,
+              122,
+              108
+            ]
+          },
+          "edit": {
+            "contrast": 5.23,
+            "color": "rgb(27, 108, 95)",
+            "bg": [
+              217,
+              240,
+              230
+            ]
+          },
+          "name": {
+            "contrast": 13.87,
+            "color": "rgb(59, 34, 48)",
+            "bg": [
+              255,
+              250,
+              243
+            ]
+          },
+          "status": {
+            "contrast": 12.18,
+            "color": "rgb(59, 34, 48)",
+            "bg": [
+              255,
+              232,
+              212
+            ]
+          },
+          "help": {
+            "contrast": 14.18,
+            "color": "rgb(59, 34, 48)",
+            "bg": [
+              255,
+              253,
+              249
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 6.15,
+            "color": "rgb(7, 94, 87)",
+            "bg": [
+              216,
+              235,
+              227
+            ]
+          },
+          "name": {
+            "contrast": 12.15,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              250,
+              248,
+              238
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "bloom",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 4.88,
+            "color": "rgb(255, 255, 255)",
+            "bg": [
+              10,
+              128,
+              104
+            ]
+          },
+          "edit": {
+            "contrast": 5.23,
+            "color": "rgb(8, 112, 91)",
+            "bg": [
+              217,
+              245,
+              234
+            ]
+          },
+          "name": {
+            "contrast": 14.87,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              247,
+              249,
+              255
+            ]
+          },
+          "status": {
+            "contrast": 13.22,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              228,
+              236,
+              255
+            ]
+          },
+          "help": {
+            "contrast": 15.65,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              255,
+              255,
+              255
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "slate",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 5.98,
+            "color": "rgb(247, 251, 251)",
+            "bg": [
+              29,
+              107,
+              107
+            ]
+          },
+          "edit": {
+            "contrast": 5.9,
+            "color": "rgb(26, 97, 97)",
+            "bg": [
+              220,
+              236,
+              236
+            ]
+          },
+          "name": {
+            "contrast": 14.43,
+            "color": "rgb(27, 37, 48)",
+            "bg": [
+              245,
+              247,
+              248
+            ]
+          },
+          "status": {
+            "contrast": 12.46,
+            "color": "rgb(27, 37, 48)",
+            "bg": [
+              226,
+              231,
+              235
+            ]
+          },
+          "help": {
+            "contrast": 15.1,
+            "color": "rgb(27, 37, 48)",
+            "bg": [
+              251,
+              252,
+              253
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "apricot",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 5.09,
+            "color": "rgb(255, 253, 249)",
+            "bg": [
+              31,
+              122,
+              108
+            ]
+          },
+          "edit": {
+            "contrast": 5.23,
+            "color": "rgb(27, 108, 95)",
+            "bg": [
+              217,
+              240,
+              230
+            ]
+          },
+          "name": {
+            "contrast": 13.87,
+            "color": "rgb(59, 34, 48)",
+            "bg": [
+              255,
+              250,
+              243
+            ]
+          },
+          "status": {
+            "contrast": 12.18,
+            "color": "rgb(59, 34, 48)",
+            "bg": [
+              255,
+              232,
+              212
+            ]
+          },
+          "help": {
+            "contrast": 14.18,
+            "color": "rgb(59, 34, 48)",
+            "bg": [
+              255,
+              253,
+              249
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 7.57,
+            "color": "rgb(163, 224, 200)",
+            "bg": [
+              31,
+              64,
+              60
+            ]
+          },
+          "name": {
+            "contrast": 15.85,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              14,
+              27,
+              30
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "bloom",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 9.89,
+            "color": "rgb(6, 40, 31)",
+            "bg": [
+              95,
+              227,
+              184
+            ]
+          },
+          "edit": {
+            "contrast": 7.23,
+            "color": "rgb(95, 227, 184)",
+            "bg": [
+              18,
+              64,
+              58
+            ]
+          },
+          "name": {
+            "contrast": 16.63,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              14,
+              19,
+              51
+            ]
+          },
+          "status": {
+            "contrast": 12.95,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              31,
+              39,
+              88
+            ]
+          },
+          "help": {
+            "contrast": 15.41,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              20,
+              26,
+              64
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "slate",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 8.93,
+            "color": "rgb(11, 38, 36)",
+            "bg": [
+              134,
+              207,
+              198
+            ]
+          },
+          "edit": {
+            "contrast": 6.91,
+            "color": "rgb(134, 207, 198)",
+            "bg": [
+              24,
+              58,
+              56
+            ]
+          },
+          "name": {
+            "contrast": 16.31,
+            "color": "rgb(237, 241, 244)",
+            "bg": [
+              15,
+              20,
+              24
+            ]
+          },
+          "status": {
+            "contrast": 11.65,
+            "color": "rgb(237, 241, 244)",
+            "bg": [
+              39,
+              49,
+              58
+            ]
+          },
+          "help": {
+            "contrast": 14.31,
+            "color": "rgb(237, 241, 244)",
+            "bg": [
+              26,
+              33,
+              40
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "apricot",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 9.5,
+            "color": "rgb(12, 42, 34)",
+            "bg": [
+              134,
+              220,
+              192
+            ]
+          },
+          "edit": {
+            "contrast": 7.31,
+            "color": "rgb(134, 220, 192)",
+            "bg": [
+              31,
+              61,
+              54
+            ]
+          },
+          "name": {
+            "contrast": 16.66,
+            "color": "rgb(255, 241, 228)",
+            "bg": [
+              27,
+              17,
+              21
+            ]
+          },
+          "status": {
+            "contrast": 12.03,
+            "color": "rgb(255, 241, 228)",
+            "bg": [
+              64,
+              41,
+              47
+            ]
+          },
+          "help": {
+            "contrast": 14.22,
+            "color": "rgb(255, 241, 228)",
+            "bg": [
+              45,
+              31,
+              36
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 7.57,
+            "color": "rgb(163, 224, 200)",
+            "bg": [
+              31,
+              64,
+              60
+            ]
+          },
+          "name": {
+            "contrast": 15.85,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              14,
+              27,
+              30
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "bloom",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 9.89,
+            "color": "rgb(6, 40, 31)",
+            "bg": [
+              95,
+              227,
+              184
+            ]
+          },
+          "edit": {
+            "contrast": 7.23,
+            "color": "rgb(95, 227, 184)",
+            "bg": [
+              18,
+              64,
+              58
+            ]
+          },
+          "name": {
+            "contrast": 16.63,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              14,
+              19,
+              51
+            ]
+          },
+          "status": {
+            "contrast": 12.95,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              31,
+              39,
+              88
+            ]
+          },
+          "help": {
+            "contrast": 15.41,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              20,
+              26,
+              64
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "slate",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 8.93,
+            "color": "rgb(11, 38, 36)",
+            "bg": [
+              134,
+              207,
+              198
+            ]
+          },
+          "edit": {
+            "contrast": 6.91,
+            "color": "rgb(134, 207, 198)",
+            "bg": [
+              24,
+              58,
+              56
+            ]
+          },
+          "name": {
+            "contrast": 16.31,
+            "color": "rgb(237, 241, 244)",
+            "bg": [
+              15,
+              20,
+              24
+            ]
+          },
+          "status": {
+            "contrast": 11.65,
+            "color": "rgb(237, 241, 244)",
+            "bg": [
+              39,
+              49,
+              58
+            ]
+          },
+          "help": {
+            "contrast": 14.31,
+            "color": "rgb(237, 241, 244)",
+            "bg": [
+              26,
+              33,
+              40
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "apricot",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 9.5,
+            "color": "rgb(12, 42, 34)",
+            "bg": [
+              134,
+              220,
+              192
+            ]
+          },
+          "edit": {
+            "contrast": 7.31,
+            "color": "rgb(134, 220, 192)",
+            "bg": [
+              31,
+              61,
+              54
+            ]
+          },
+          "name": {
+            "contrast": 16.66,
+            "color": "rgb(255, 241, 228)",
+            "bg": [
+              27,
+              17,
+              21
+            ]
+          },
+          "status": {
+            "contrast": 12.03,
+            "color": "rgb(255, 241, 228)",
+            "bg": [
+              64,
+              41,
+              47
+            ]
+          },
+          "help": {
+            "contrast": 14.22,
+            "color": "rgb(255, 241, 228)",
+            "bg": [
+              45,
+              31,
+              36
+            ]
+          }
+        }
+      }
+    ],
+    "buttonStates": [
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "bloom",
+        "focusContrast": 4.88,
+        "hoverContrast": 4.88,
+        "pressContrast": 7.95,
+        "focusRing": [
+          "rgb(200, 30, 120)",
+          "3px",
+          "2px",
+          "rgb(255, 255, 255)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.327451 0.651373 0.58549) 1px 1px 0px 0px inset, rgb(6, 92, 75) 0px 2px 0px 0px",
+        "pressedShadow": "rgb(6, 92, 75) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "slate",
+        "focusContrast": 5.98,
+        "hoverContrast": 5.98,
+        "pressContrast": 9.57,
+        "focusRing": [
+          "rgb(184, 67, 31)",
+          "3px",
+          "2px",
+          "rgb(251, 252, 253)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.374902 0.590196 0.591373) 1px 1px 0px 0px inset, rgb(18, 74, 74) 0px 2px 0px 0px",
+        "pressedShadow": "rgb(18, 74, 74) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "apricot",
+        "focusContrast": 5.09,
+        "hoverContrast": 5.09,
+        "pressContrast": 8.88,
+        "focusRing": [
+          "rgb(53, 88, 214)",
+          "3px",
+          "2px",
+          "rgb(255, 253, 249)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.385098 0.632549 0.589412) 1px 1px 0px 0px inset, rgb(20, 82, 71) 0px 2px 0px 0px",
+        "pressedShadow": "rgb(20, 82, 71) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "bloom",
+        "focusContrast": 4.88,
+        "hoverContrast": 4.88,
+        "pressContrast": 7.95,
+        "focusRing": [
+          "rgb(200, 30, 120)",
+          "3px",
+          "2px",
+          "rgb(255, 255, 255)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.327451 0.651373 0.58549) 1px 1px 0px 0px inset, rgb(6, 92, 75) 0px 4px 0px 0px",
+        "pressedShadow": "rgb(6, 92, 75) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "slate",
+        "focusContrast": 5.98,
+        "hoverContrast": 5.98,
+        "pressContrast": 9.57,
+        "focusRing": [
+          "rgb(184, 67, 31)",
+          "3px",
+          "2px",
+          "rgb(251, 252, 253)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.374902 0.590196 0.591373) 1px 1px 0px 0px inset, rgb(18, 74, 74) 0px 4px 0px 0px",
+        "pressedShadow": "rgb(18, 74, 74) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "apricot",
+        "focusContrast": 5.09,
+        "hoverContrast": 5.09,
+        "pressContrast": 8.88,
+        "focusRing": [
+          "rgb(53, 88, 214)",
+          "3px",
+          "2px",
+          "rgb(255, 253, 249)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.385098 0.632549 0.589412) 1px 1px 0px 0px inset, rgb(20, 82, 71) 0px 4px 0px 0px",
+        "pressedShadow": "rgb(20, 82, 71) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "bloom",
+        "focusContrast": 9.89,
+        "hoverContrast": 9.89,
+        "pressContrast": 5.65,
+        "focusRing": [
+          "rgb(255, 159, 202)",
+          "3px",
+          "2px",
+          "rgb(20, 26, 64)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.54549 0.911373 0.805098) 1px 1px 0px 0px inset, rgb(47, 174, 134) 0px 2px 0px 0px",
+        "pressedShadow": "rgb(47, 174, 134) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "slate",
+        "focusContrast": 8.93,
+        "hoverContrast": 8.93,
+        "pressContrast": 5.09,
+        "focusRing": [
+          "rgb(255, 177, 153)",
+          "3px",
+          "2px",
+          "rgb(26, 33, 40)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.646667 0.851765 0.830588) 1px 1px 0px 0px inset, rgb(84, 158, 149) 0px 2px 0px 0px",
+        "pressedShadow": "rgb(84, 158, 149) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "apricot",
+        "focusContrast": 9.5,
+        "hoverContrast": 9.5,
+        "pressContrast": 5.39,
+        "focusRing": [
+          "rgb(169, 187, 255)",
+          "3px",
+          "2px",
+          "rgb(45, 31, 36)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.667843 0.887451 0.795294) 1px 1px 0px 0px inset, rgb(85, 168, 142) 0px 2px 0px 0px",
+        "pressedShadow": "rgb(85, 168, 142) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "bloom",
+        "focusContrast": 9.89,
+        "hoverContrast": 9.89,
+        "pressContrast": 5.65,
+        "focusRing": [
+          "rgb(255, 159, 202)",
+          "3px",
+          "2px",
+          "rgb(20, 26, 64)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.54549 0.911373 0.805098) 1px 1px 0px 0px inset, rgb(47, 174, 134) 0px 4px 0px 0px",
+        "pressedShadow": "rgb(47, 174, 134) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "slate",
+        "focusContrast": 8.93,
+        "hoverContrast": 8.93,
+        "pressContrast": 5.09,
+        "focusRing": [
+          "rgb(255, 177, 153)",
+          "3px",
+          "2px",
+          "rgb(26, 33, 40)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.646667 0.851765 0.830588) 1px 1px 0px 0px inset, rgb(84, 158, 149) 0px 4px 0px 0px",
+        "pressedShadow": "rgb(84, 158, 149) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "apricot",
+        "focusContrast": 9.5,
+        "hoverContrast": 9.5,
+        "pressContrast": 5.39,
+        "focusRing": [
+          "rgb(169, 187, 255)",
+          "3px",
+          "2px",
+          "rgb(45, 31, 36)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.667843 0.887451 0.795294) 1px 1px 0px 0px inset, rgb(85, 168, 142) 0px 4px 0px 0px",
+        "pressedShadow": "rgb(85, 168, 142) 0px 0px 0px 0px",
+        "translate": "none"
+      }
+    ],
+    "type": [
+      {
+        "phrase": "기록 PIXEL 02",
+        "mode": "display",
+        "samples": {
+          "pixel": {
+            "fonts": [
+              [
+                "Galmuri11 Regular",
+                11
+              ]
+            ],
+            "size": "33px",
+            "value": "기록 PIXEL 02"
+          },
+          "hand": {
+            "fonts": [
+              [
+                "PC Hand Study",
+                11
+              ]
+            ],
+            "size": "36px",
+            "value": "기록 PIXEL 02"
+          },
+          "sans": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                11
+              ]
+            ],
+            "size": "34px",
+            "value": "기록 PIXEL 02"
+          }
+        },
+        "scope": "이 문구는 손글자 원도에 있는 글자로 조판됩니다.",
+        "overflow": 0
+      },
+      {
+        "phrase": "기록 PIXEL 02",
+        "mode": "small",
+        "samples": {
+          "pixel": {
+            "fonts": [
+              [
+                "Galmuri11 Regular",
+                11
+              ]
+            ],
+            "size": "22px",
+            "value": "기록 PIXEL 02"
+          },
+          "hand": {
+            "fonts": [
+              [
+                "PC Hand Study",
+                11
+              ]
+            ],
+            "size": "18px",
+            "value": "기록 PIXEL 02"
+          },
+          "sans": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                11
+              ]
+            ],
+            "size": "20px",
+            "value": "기록 PIXEL 02"
+          }
+        },
+        "scope": "이 문구는 손글자 원도에 있는 글자로 조판됩니다.",
+        "overflow": 0
+      },
+      {
+        "phrase": "기록 PIXEL 02",
+        "mode": "equal",
+        "samples": {
+          "pixel": {
+            "fonts": [
+              [
+                "Galmuri11 Regular",
+                11
+              ]
+            ],
+            "size": "36px",
+            "value": "기록 PIXEL 02"
+          },
+          "hand": {
+            "fonts": [
+              [
+                "PC Hand Study",
+                11
+              ]
+            ],
+            "size": "36px",
+            "value": "기록 PIXEL 02"
+          },
+          "sans": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                11
+              ]
+            ],
+            "size": "36px",
+            "value": "기록 PIXEL 02"
+          }
+        },
+        "scope": "이 문구는 손글자 원도에 있는 글자로 조판됩니다.",
+        "overflow": 0
+      },
+      {
+        "phrase": "빛값 Café 041",
+        "mode": "display",
+        "samples": {
+          "pixel": {
+            "fonts": [
+              [
+                "Galmuri11 Regular",
+                11
+              ]
+            ],
+            "size": "33px",
+            "value": "빛값 Café 041"
+          },
+          "hand": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                6
+              ],
+              [
+                "PC Hand Study",
+                5
+              ]
+            ],
+            "size": "36px",
+            "value": "빛값 Café 041"
+          },
+          "sans": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                11
+              ]
+            ],
+            "size": "34px",
+            "value": "빛값 Café 041"
+          }
+        },
+        "scope": "손글자 견본에서 Pretendard로 보이는 글자 · 빛 값 C a f é",
+        "overflow": 0
+      },
+      {
+        "phrase": "빛값 Café 041",
+        "mode": "small",
+        "samples": {
+          "pixel": {
+            "fonts": [
+              [
+                "Galmuri11 Regular",
+                11
+              ]
+            ],
+            "size": "22px",
+            "value": "빛값 Café 041"
+          },
+          "hand": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                6
+              ],
+              [
+                "PC Hand Study",
+                5
+              ]
+            ],
+            "size": "18px",
+            "value": "빛값 Café 041"
+          },
+          "sans": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                11
+              ]
+            ],
+            "size": "20px",
+            "value": "빛값 Café 041"
+          }
+        },
+        "scope": "손글자 견본에서 Pretendard로 보이는 글자 · 빛 값 C a f é",
+        "overflow": 0
+      },
+      {
+        "phrase": "빛값 Café 041",
+        "mode": "equal",
+        "samples": {
+          "pixel": {
+            "fonts": [
+              [
+                "Galmuri11 Regular",
+                11
+              ]
+            ],
+            "size": "36px",
+            "value": "빛값 Café 041"
+          },
+          "hand": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                6
+              ],
+              [
+                "PC Hand Study",
+                5
+              ]
+            ],
+            "size": "36px",
+            "value": "빛값 Café 041"
+          },
+          "sans": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                11
+              ]
+            ],
+            "size": "36px",
+            "value": "빛값 Café 041"
+          }
+        },
+        "scope": "손글자 견본에서 Pretendard로 보이는 글자 · 빛 값 C a f é",
+        "overflow": 0
+      }
+    ],
+    "syncMotion": {
+      "atStart": {
+        "state": "파일을 받고 있습니다",
+        "number": "보관한 파일 · 984개",
+        "progress": "이번 동기화\n\n0개 / 48개 · 0%\n\n이번 동기화 · 0개",
+        "rows": "항목값1회미수집2회미수집3회미수집4회미수집5회미수집"
+      },
+      "part": {
+        "state": "파일을 받고 있습니다",
+        "number": "보관한 파일 · 1,003개",
+        "progress": "이번 동기화\n\n19개 / 48개 · 39.58%\n\n이번 동기화 · 19개",
+        "rows": "항목값1회8개2회11개3회미수집4회미수집5회미수집"
+      },
+      "error": {
+        "state": "연결이 끊겼습니다 · 24개 파일 저장",
+        "number": "보관한 파일 · 1,008개",
+        "progress": "이번 동기화\n\n24개 / 48개 · 50%\n\n이번 동기화 · 24개",
+        "rows": "항목값1회8개2회11개3회5개4회미수집5회미수집"
+      },
+      "reduceMid": {
+        "state": "48개 파일을 저장했습니다",
+        "number": "보관한 파일 · 1,032개",
+        "progress": "이번 동기화\n\n48개 / 48개 · 100%\n\n이번 동기화 · 48개",
+        "rows": "항목값1회8개2회11개3회5개4회14개5회10개"
+      },
+      "reduceReplay": {
+        "state": "연결이 끊겼습니다 · 24개 파일 저장",
+        "number": "보관한 파일 · 1,008개",
+        "progress": "이번 동기화\n\n24개 / 48개 · 50%\n\n이번 동기화 · 24개",
+        "rows": "항목값1회8개2회11개3회5개4회미수집5회미수집"
+      },
+      "reduceSuccess": {
+        "state": "48개 파일을 저장했습니다",
+        "number": "보관한 파일 · 1,032개",
+        "progress": "이번 동기화\n\n48개 / 48개 · 100%\n\n이번 동기화 · 48개",
+        "rows": "항목값1회8개2회11개3회5개4회14개5회10개"
+      }
+    }
+  },
+  "1440": {
+    "catalog": {
+      "issues": [],
+      "tasks": {
+        "button": {
+          "saved": "초안을 저장했습니다.",
+          "dark": "저장되지 않은 변경이 있습니다."
+        },
+        "icon-button": {
+          "value": "true"
+        },
+        "dropdown": {
+          "order": [
+            "11월 21일 · 검토 요청",
+            "11월 26일 · 자료 보완",
+            "11월 30일 · 기록 발행"
+          ]
+        },
+        "input": {
+          "result": "A-101 · 운하 작업실 정산 42,000원"
+        },
+        "textarea": {
+          "count": "5"
+        },
+        "select": {
+          "result": "지난주 처리 109건"
+        },
+        "checkbox": {
+          "inputs": [
+            true,
+            true,
+            true
+          ],
+          "other": [
+            false,
+            true,
+            false
+          ]
+        },
+        "radio": {
+          "inputs": [
+            false,
+            true
+          ],
+          "other": [
+            true,
+            false
+          ]
+        },
+        "switch": {
+          "inputs": [
+            false
+          ],
+          "other": [
+            true
+          ]
+        },
+        "sidebar": {
+          "current": "장애 대응",
+          "view": "연결 지연 1건을 검토 중입니다."
+        },
+        "navigation": {
+          "current": "보관함",
+          "view": "보관한 작품 2점을 다시 볼 수 있습니다."
+        },
+        "panel": {
+          "notes": [
+            "자산을 불러오고 있습니다.",
+            "검색 조건에 맞는 거래가 없습니다.",
+            "자산 목록과 연결할 수 없습니다.",
+            "보기 권한으로 열었습니다.",
+            "자산 명세를 내보냈습니다.",
+            "11월 30일 거래 1건"
+          ]
+        },
+        "table": {
+          "asc": [
+            "28,000원",
+            "35,000원",
+            "42,000원"
+          ],
+          "desc": [
+            "42,000원",
+            "35,000원",
+            "28,000원"
+          ]
+        },
+        "tabs": {
+          "active": "오류율",
+          "content": "최근 한 시간 오류율 0.8%"
+        },
+        "accordion": {
+          "before": true,
+          "after": false
+        },
+        "dialog": {
+          "open": true,
+          "focus": "명세 내보내기"
+        },
+        "pagination": {
+          "current": "2"
+        },
+        "empty-state": {
+          "count": 3,
+          "focus": true
+        },
+        "badge": {
+          "text": [
+            "대기",
+            "완료",
+            "검토 필요",
+            "실패",
+            "현재 보기"
+          ]
+        },
+        "tooltip": {
+          "focus": true,
+          "esc": false
+        },
+        "toast": {
+          "text": "11월 명세를 동기화했습니다.\n×"
+        },
+        "alert": {
+          "status": "연결을 복구했습니다. 표본 수집을 재개합니다."
+        },
+        "progress": {
+          "end": "CSV 10건 처리 완료",
+          "meter": "10"
+        },
+        "skeleton": {
+          "loading": true,
+          "end": "조회 완료"
+        }
+      },
+      "copies": [
+        "button",
+        "icon-button",
+        "dropdown",
+        "input",
+        "textarea",
+        "select",
+        "checkbox",
+        "radio",
+        "switch",
+        "sidebar",
+        "navigation",
+        "panel",
+        "table",
+        "tabs",
+        "accordion",
+        "dialog",
+        "pagination",
+        "empty-state",
+        "badge",
+        "tooltip",
+        "toast",
+        "alert",
+        "progress",
+        "skeleton"
+      ],
+      "states": [
+        "button",
+        "icon-button",
+        "dropdown",
+        "input",
+        "textarea",
+        "select",
+        "checkbox",
+        "radio",
+        "switch",
+        "sidebar",
+        "navigation",
+        "panel",
+        "table",
+        "tabs",
+        "accordion",
+        "dialog",
+        "pagination",
+        "empty-state",
+        "badge",
+        "tooltip",
+        "toast",
+        "alert",
+        "progress",
+        "skeleton"
+      ],
+      "groups": [
+        "입력과 선택",
+        "구조와 탐색",
+        "상태와 피드백"
+      ],
+      "none": true,
+      "resetFocus": true,
+      "firstFocus": "Dropdown",
+      "enter": [
+        "dropdown",
+        "Dropdown",
+        "http://127.0.0.1:4180/pixel-commons-v02/index.html?component=dropdown#components"
+      ],
+      "back": "button",
+      "play": [
+        [
+          "hover",
+          "일시 정지",
+          "true"
+        ],
+        [
+          "active",
+          "일시 정지",
+          "true"
+        ],
+        [
+          "loading",
+          "일시 정지",
+          "true"
+        ],
+        [
+          "default",
+          "모션 재생",
+          "false"
+        ]
+      ],
+      "reduce": [
+        "다음 상태",
+        "다음 상태",
+        "disabled",
+        "다음 상태",
+        "disabled"
+      ],
+      "overflow": 0
+    },
+    "compareTask": {
+      "invalid": "true",
+      "progressEmpty": "50%",
+      "locked": true,
+      "summary": [
+        "빛값 Café 041\n\n매주 월요일 · 첨부 없음 · 알림 켬",
+        "빛값 Café 041\n\n매주 월요일 · 첨부 없음 · 알림 켬"
+      ],
+      "modal": true,
+      "restored": "publish",
+      "end": [
+        [
+          "빛값 Café 041",
+          "발행 완료",
+          "100%",
+          true,
+          0
+        ],
+        [
+          "빛값 Café 041",
+          "발행 완료",
+          "100%",
+          true,
+          0
+        ]
+      ]
+    },
+    "palette": [
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 4.88,
+            "color": "rgb(255, 255, 255)",
+            "bg": [
+              10,
+              128,
+              104
+            ]
+          },
+          "edit": {
+            "contrast": 5.23,
+            "color": "rgb(8, 112, 91)",
+            "bg": [
+              217,
+              245,
+              234
+            ]
+          },
+          "name": {
+            "contrast": 14.87,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              247,
+              249,
+              255
+            ]
+          },
+          "status": {
+            "contrast": 13.22,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              228,
+              236,
+              255
+            ]
+          },
+          "help": {
+            "contrast": 15.65,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              255,
+              255,
+              255
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "bloom",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 4.88,
+            "color": "rgb(255, 255, 255)",
+            "bg": [
+              10,
+              128,
+              104
+            ]
+          },
+          "edit": {
+            "contrast": 5.23,
+            "color": "rgb(8, 112, 91)",
+            "bg": [
+              217,
+              245,
+              234
+            ]
+          },
+          "name": {
+            "contrast": 14.87,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              247,
+              249,
+              255
+            ]
+          },
+          "status": {
+            "contrast": 13.22,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              228,
+              236,
+              255
+            ]
+          },
+          "help": {
+            "contrast": 15.65,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              255,
+              255,
+              255
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "slate",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 5.98,
+            "color": "rgb(247, 251, 251)",
+            "bg": [
+              29,
+              107,
+              107
+            ]
+          },
+          "edit": {
+            "contrast": 5.9,
+            "color": "rgb(26, 97, 97)",
+            "bg": [
+              220,
+              236,
+              236
+            ]
+          },
+          "name": {
+            "contrast": 14.43,
+            "color": "rgb(27, 37, 48)",
+            "bg": [
+              245,
+              247,
+              248
+            ]
+          },
+          "status": {
+            "contrast": 12.46,
+            "color": "rgb(27, 37, 48)",
+            "bg": [
+              226,
+              231,
+              235
+            ]
+          },
+          "help": {
+            "contrast": 15.1,
+            "color": "rgb(27, 37, 48)",
+            "bg": [
+              251,
+              252,
+              253
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "apricot",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 5.09,
+            "color": "rgb(255, 253, 249)",
+            "bg": [
+              31,
+              122,
+              108
+            ]
+          },
+          "edit": {
+            "contrast": 5.23,
+            "color": "rgb(27, 108, 95)",
+            "bg": [
+              217,
+              240,
+              230
+            ]
+          },
+          "name": {
+            "contrast": 13.87,
+            "color": "rgb(59, 34, 48)",
+            "bg": [
+              255,
+              250,
+              243
+            ]
+          },
+          "status": {
+            "contrast": 12.18,
+            "color": "rgb(59, 34, 48)",
+            "bg": [
+              255,
+              232,
+              212
+            ]
+          },
+          "help": {
+            "contrast": 14.18,
+            "color": "rgb(59, 34, 48)",
+            "bg": [
+              255,
+              253,
+              249
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 4.88,
+            "color": "rgb(255, 255, 255)",
+            "bg": [
+              10,
+              128,
+              104
+            ]
+          },
+          "edit": {
+            "contrast": 5.23,
+            "color": "rgb(8, 112, 91)",
+            "bg": [
+              217,
+              245,
+              234
+            ]
+          },
+          "name": {
+            "contrast": 14.87,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              247,
+              249,
+              255
+            ]
+          },
+          "status": {
+            "contrast": 13.22,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              228,
+              236,
+              255
+            ]
+          },
+          "help": {
+            "contrast": 15.65,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              255,
+              255,
+              255
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "bloom",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 4.88,
+            "color": "rgb(255, 255, 255)",
+            "bg": [
+              10,
+              128,
+              104
+            ]
+          },
+          "edit": {
+            "contrast": 5.23,
+            "color": "rgb(8, 112, 91)",
+            "bg": [
+              217,
+              245,
+              234
+            ]
+          },
+          "name": {
+            "contrast": 14.87,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              247,
+              249,
+              255
+            ]
+          },
+          "status": {
+            "contrast": 13.22,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              228,
+              236,
+              255
+            ]
+          },
+          "help": {
+            "contrast": 15.65,
+            "color": "rgb(23, 32, 74)",
+            "bg": [
+              255,
+              255,
+              255
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "slate",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 5.98,
+            "color": "rgb(247, 251, 251)",
+            "bg": [
+              29,
+              107,
+              107
+            ]
+          },
+          "edit": {
+            "contrast": 5.9,
+            "color": "rgb(26, 97, 97)",
+            "bg": [
+              220,
+              236,
+              236
+            ]
+          },
+          "name": {
+            "contrast": 14.43,
+            "color": "rgb(27, 37, 48)",
+            "bg": [
+              245,
+              247,
+              248
+            ]
+          },
+          "status": {
+            "contrast": 12.46,
+            "color": "rgb(27, 37, 48)",
+            "bg": [
+              226,
+              231,
+              235
+            ]
+          },
+          "help": {
+            "contrast": 15.1,
+            "color": "rgb(27, 37, 48)",
+            "bg": [
+              251,
+              252,
+              253
+            ]
+          }
+        }
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "apricot",
+        "v1": {
+          "publish": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "edit": {
+            "contrast": 7.5,
+            "color": "rgb(255, 253, 245)",
+            "bg": [
+              7,
+              94,
+              87
+            ]
+          },
+          "name": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          },
+          "status": {
+            "contrast": 11.14,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              234,
+              240,
+              229
+            ]
+          },
+          "help": {
+            "contrast": 12.7,
+            "color": "rgb(32, 53, 54)",
+            "bg": [
+              255,
+              253,
+              245
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 5.09,
+            "color": "rgb(255, 253, 249)",
+            "bg": [
+              31,
+              122,
+              108
+            ]
+          },
+          "edit": {
+            "contrast": 5.23,
+            "color": "rgb(27, 108, 95)",
+            "bg": [
+              217,
+              240,
+              230
+            ]
+          },
+          "name": {
+            "contrast": 13.87,
+            "color": "rgb(59, 34, 48)",
+            "bg": [
+              255,
+              250,
+              243
+            ]
+          },
+          "status": {
+            "contrast": 12.18,
+            "color": "rgb(59, 34, 48)",
+            "bg": [
+              255,
+              232,
+              212
+            ]
+          },
+          "help": {
+            "contrast": 14.18,
+            "color": "rgb(59, 34, 48)",
+            "bg": [
+              255,
+              253,
+              249
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 9.89,
+            "color": "rgb(6, 40, 31)",
+            "bg": [
+              95,
+              227,
+              184
+            ]
+          },
+          "edit": {
+            "contrast": 7.23,
+            "color": "rgb(95, 227, 184)",
+            "bg": [
+              18,
+              64,
+              58
+            ]
+          },
+          "name": {
+            "contrast": 16.63,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              14,
+              19,
+              51
+            ]
+          },
+          "status": {
+            "contrast": 12.95,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              31,
+              39,
+              88
+            ]
+          },
+          "help": {
+            "contrast": 15.41,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              20,
+              26,
+              64
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "bloom",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 9.89,
+            "color": "rgb(6, 40, 31)",
+            "bg": [
+              95,
+              227,
+              184
+            ]
+          },
+          "edit": {
+            "contrast": 7.23,
+            "color": "rgb(95, 227, 184)",
+            "bg": [
+              18,
+              64,
+              58
+            ]
+          },
+          "name": {
+            "contrast": 16.63,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              14,
+              19,
+              51
+            ]
+          },
+          "status": {
+            "contrast": 12.95,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              31,
+              39,
+              88
+            ]
+          },
+          "help": {
+            "contrast": 15.41,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              20,
+              26,
+              64
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "slate",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 8.93,
+            "color": "rgb(11, 38, 36)",
+            "bg": [
+              134,
+              207,
+              198
+            ]
+          },
+          "edit": {
+            "contrast": 6.91,
+            "color": "rgb(134, 207, 198)",
+            "bg": [
+              24,
+              58,
+              56
+            ]
+          },
+          "name": {
+            "contrast": 16.31,
+            "color": "rgb(237, 241, 244)",
+            "bg": [
+              15,
+              20,
+              24
+            ]
+          },
+          "status": {
+            "contrast": 11.65,
+            "color": "rgb(237, 241, 244)",
+            "bg": [
+              39,
+              49,
+              58
+            ]
+          },
+          "help": {
+            "contrast": 14.31,
+            "color": "rgb(237, 241, 244)",
+            "bg": [
+              26,
+              33,
+              40
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "apricot",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 9.5,
+            "color": "rgb(12, 42, 34)",
+            "bg": [
+              134,
+              220,
+              192
+            ]
+          },
+          "edit": {
+            "contrast": 7.31,
+            "color": "rgb(134, 220, 192)",
+            "bg": [
+              31,
+              61,
+              54
+            ]
+          },
+          "name": {
+            "contrast": 16.66,
+            "color": "rgb(255, 241, 228)",
+            "bg": [
+              27,
+              17,
+              21
+            ]
+          },
+          "status": {
+            "contrast": 12.03,
+            "color": "rgb(255, 241, 228)",
+            "bg": [
+              64,
+              41,
+              47
+            ]
+          },
+          "help": {
+            "contrast": 14.22,
+            "color": "rgb(255, 241, 228)",
+            "bg": [
+              45,
+              31,
+              36
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 9.89,
+            "color": "rgb(6, 40, 31)",
+            "bg": [
+              95,
+              227,
+              184
+            ]
+          },
+          "edit": {
+            "contrast": 7.23,
+            "color": "rgb(95, 227, 184)",
+            "bg": [
+              18,
+              64,
+              58
+            ]
+          },
+          "name": {
+            "contrast": 16.63,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              14,
+              19,
+              51
+            ]
+          },
+          "status": {
+            "contrast": 12.95,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              31,
+              39,
+              88
+            ]
+          },
+          "help": {
+            "contrast": 15.41,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              20,
+              26,
+              64
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "bloom",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 9.89,
+            "color": "rgb(6, 40, 31)",
+            "bg": [
+              95,
+              227,
+              184
+            ]
+          },
+          "edit": {
+            "contrast": 7.23,
+            "color": "rgb(95, 227, 184)",
+            "bg": [
+              18,
+              64,
+              58
+            ]
+          },
+          "name": {
+            "contrast": 16.63,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              14,
+              19,
+              51
+            ]
+          },
+          "status": {
+            "contrast": 12.95,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              31,
+              39,
+              88
+            ]
+          },
+          "help": {
+            "contrast": 15.41,
+            "color": "rgb(242, 245, 255)",
+            "bg": [
+              20,
+              26,
+              64
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "slate",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 8.93,
+            "color": "rgb(11, 38, 36)",
+            "bg": [
+              134,
+              207,
+              198
+            ]
+          },
+          "edit": {
+            "contrast": 6.91,
+            "color": "rgb(134, 207, 198)",
+            "bg": [
+              24,
+              58,
+              56
+            ]
+          },
+          "name": {
+            "contrast": 16.31,
+            "color": "rgb(237, 241, 244)",
+            "bg": [
+              15,
+              20,
+              24
+            ]
+          },
+          "status": {
+            "contrast": 11.65,
+            "color": "rgb(237, 241, 244)",
+            "bg": [
+              39,
+              49,
+              58
+            ]
+          },
+          "help": {
+            "contrast": 14.31,
+            "color": "rgb(237, 241, 244)",
+            "bg": [
+              26,
+              33,
+              40
+            ]
+          }
+        }
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "apricot",
+        "v1": {
+          "publish": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "edit": {
+            "contrast": 10.34,
+            "color": "rgb(16, 40, 42)",
+            "bg": [
+              163,
+              224,
+              200
+            ]
+          },
+          "name": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          },
+          "status": {
+            "contrast": 10.11,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              41,
+              63,
+              61
+            ]
+          },
+          "help": {
+            "contrast": 12.8,
+            "color": "rgb(246, 244, 223)",
+            "bg": [
+              25,
+              46,
+              50
+            ]
+          }
+        },
+        "v2": {
+          "publish": {
+            "contrast": 9.5,
+            "color": "rgb(12, 42, 34)",
+            "bg": [
+              134,
+              220,
+              192
+            ]
+          },
+          "edit": {
+            "contrast": 7.31,
+            "color": "rgb(134, 220, 192)",
+            "bg": [
+              31,
+              61,
+              54
+            ]
+          },
+          "name": {
+            "contrast": 16.66,
+            "color": "rgb(255, 241, 228)",
+            "bg": [
+              27,
+              17,
+              21
+            ]
+          },
+          "status": {
+            "contrast": 12.03,
+            "color": "rgb(255, 241, 228)",
+            "bg": [
+              64,
+              41,
+              47
+            ]
+          },
+          "help": {
+            "contrast": 14.22,
+            "color": "rgb(255, 241, 228)",
+            "bg": [
+              45,
+              31,
+              36
+            ]
+          }
+        }
+      }
+    ],
+    "buttonStates": [
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "bloom",
+        "focusContrast": 4.88,
+        "hoverContrast": 4.88,
+        "pressContrast": 7.95,
+        "focusRing": [
+          "rgb(200, 30, 120)",
+          "3px",
+          "2px",
+          "rgb(255, 255, 255)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.327451 0.651373 0.58549) 1px 1px 0px 0px inset, rgb(6, 92, 75) 0px 2px 0px 0px",
+        "pressedShadow": "rgb(6, 92, 75) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "slate",
+        "focusContrast": 5.98,
+        "hoverContrast": 5.98,
+        "pressContrast": 9.57,
+        "focusRing": [
+          "rgb(184, 67, 31)",
+          "3px",
+          "2px",
+          "rgb(251, 252, 253)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.374902 0.590196 0.591373) 1px 1px 0px 0px inset, rgb(18, 74, 74) 0px 2px 0px 0px",
+        "pressedShadow": "rgb(18, 74, 74) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "light",
+        "pixel": "quiet",
+        "pal": "apricot",
+        "focusContrast": 5.09,
+        "hoverContrast": 5.09,
+        "pressContrast": 8.88,
+        "focusRing": [
+          "rgb(53, 88, 214)",
+          "3px",
+          "2px",
+          "rgb(255, 253, 249)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.385098 0.632549 0.589412) 1px 1px 0px 0px inset, rgb(20, 82, 71) 0px 2px 0px 0px",
+        "pressedShadow": "rgb(20, 82, 71) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "bloom",
+        "focusContrast": 4.88,
+        "hoverContrast": 4.88,
+        "pressContrast": 7.95,
+        "focusRing": [
+          "rgb(200, 30, 120)",
+          "3px",
+          "2px",
+          "rgb(255, 255, 255)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.327451 0.651373 0.58549) 1px 1px 0px 0px inset, rgb(6, 92, 75) 0px 4px 0px 0px",
+        "pressedShadow": "rgb(6, 92, 75) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "slate",
+        "focusContrast": 5.98,
+        "hoverContrast": 5.98,
+        "pressContrast": 9.57,
+        "focusRing": [
+          "rgb(184, 67, 31)",
+          "3px",
+          "2px",
+          "rgb(251, 252, 253)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.374902 0.590196 0.591373) 1px 1px 0px 0px inset, rgb(18, 74, 74) 0px 4px 0px 0px",
+        "pressedShadow": "rgb(18, 74, 74) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "light",
+        "pixel": "expressive",
+        "pal": "apricot",
+        "focusContrast": 5.09,
+        "hoverContrast": 5.09,
+        "pressContrast": 8.88,
+        "focusRing": [
+          "rgb(53, 88, 214)",
+          "3px",
+          "2px",
+          "rgb(255, 253, 249)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.385098 0.632549 0.589412) 1px 1px 0px 0px inset, rgb(20, 82, 71) 0px 4px 0px 0px",
+        "pressedShadow": "rgb(20, 82, 71) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "bloom",
+        "focusContrast": 9.89,
+        "hoverContrast": 9.89,
+        "pressContrast": 5.65,
+        "focusRing": [
+          "rgb(255, 159, 202)",
+          "3px",
+          "2px",
+          "rgb(20, 26, 64)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.54549 0.911373 0.805098) 1px 1px 0px 0px inset, rgb(47, 174, 134) 0px 2px 0px 0px",
+        "pressedShadow": "rgb(47, 174, 134) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "slate",
+        "focusContrast": 8.93,
+        "hoverContrast": 8.93,
+        "pressContrast": 5.09,
+        "focusRing": [
+          "rgb(255, 177, 153)",
+          "3px",
+          "2px",
+          "rgb(26, 33, 40)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.646667 0.851765 0.830588) 1px 1px 0px 0px inset, rgb(84, 158, 149) 0px 2px 0px 0px",
+        "pressedShadow": "rgb(84, 158, 149) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "dark",
+        "pixel": "quiet",
+        "pal": "apricot",
+        "focusContrast": 9.5,
+        "hoverContrast": 9.5,
+        "pressContrast": 5.39,
+        "focusRing": [
+          "rgb(169, 187, 255)",
+          "3px",
+          "2px",
+          "rgb(45, 31, 36)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.667843 0.887451 0.795294) 1px 1px 0px 0px inset, rgb(85, 168, 142) 0px 2px 0px 0px",
+        "pressedShadow": "rgb(85, 168, 142) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "bloom",
+        "focusContrast": 9.89,
+        "hoverContrast": 9.89,
+        "pressContrast": 5.65,
+        "focusRing": [
+          "rgb(255, 159, 202)",
+          "3px",
+          "2px",
+          "rgb(20, 26, 64)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.54549 0.911373 0.805098) 1px 1px 0px 0px inset, rgb(47, 174, 134) 0px 4px 0px 0px",
+        "pressedShadow": "rgb(47, 174, 134) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "slate",
+        "focusContrast": 8.93,
+        "hoverContrast": 8.93,
+        "pressContrast": 5.09,
+        "focusRing": [
+          "rgb(255, 177, 153)",
+          "3px",
+          "2px",
+          "rgb(26, 33, 40)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.646667 0.851765 0.830588) 1px 1px 0px 0px inset, rgb(84, 158, 149) 0px 4px 0px 0px",
+        "pressedShadow": "rgb(84, 158, 149) 0px 0px 0px 0px",
+        "translate": "none"
+      },
+      {
+        "theme": "dark",
+        "pixel": "expressive",
+        "pal": "apricot",
+        "focusContrast": 9.5,
+        "hoverContrast": 9.5,
+        "pressContrast": 5.39,
+        "focusRing": [
+          "rgb(169, 187, 255)",
+          "3px",
+          "2px",
+          "rgb(45, 31, 36)"
+        ],
+        "minHeight": 44,
+        "shadow": "color(srgb 0.667843 0.887451 0.795294) 1px 1px 0px 0px inset, rgb(85, 168, 142) 0px 4px 0px 0px",
+        "pressedShadow": "rgb(85, 168, 142) 0px 0px 0px 0px",
+        "translate": "none"
+      }
+    ],
+    "type": [
+      {
+        "phrase": "기록 PIXEL 02",
+        "mode": "display",
+        "samples": {
+          "pixel": {
+            "fonts": [
+              [
+                "Galmuri11 Regular",
+                11
+              ]
+            ],
+            "size": "33px",
+            "value": "기록 PIXEL 02"
+          },
+          "hand": {
+            "fonts": [
+              [
+                "PC Hand Study",
+                11
+              ]
+            ],
+            "size": "36px",
+            "value": "기록 PIXEL 02"
+          },
+          "sans": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                11
+              ]
+            ],
+            "size": "34px",
+            "value": "기록 PIXEL 02"
+          }
+        },
+        "scope": "이 문구는 손글자 원도에 있는 글자로 조판됩니다.",
+        "overflow": 0
+      },
+      {
+        "phrase": "기록 PIXEL 02",
+        "mode": "small",
+        "samples": {
+          "pixel": {
+            "fonts": [
+              [
+                "Galmuri11 Regular",
+                11
+              ]
+            ],
+            "size": "22px",
+            "value": "기록 PIXEL 02"
+          },
+          "hand": {
+            "fonts": [
+              [
+                "PC Hand Study",
+                11
+              ]
+            ],
+            "size": "18px",
+            "value": "기록 PIXEL 02"
+          },
+          "sans": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                11
+              ]
+            ],
+            "size": "20px",
+            "value": "기록 PIXEL 02"
+          }
+        },
+        "scope": "이 문구는 손글자 원도에 있는 글자로 조판됩니다.",
+        "overflow": 0
+      },
+      {
+        "phrase": "기록 PIXEL 02",
+        "mode": "equal",
+        "samples": {
+          "pixel": {
+            "fonts": [
+              [
+                "Galmuri11 Regular",
+                11
+              ]
+            ],
+            "size": "36px",
+            "value": "기록 PIXEL 02"
+          },
+          "hand": {
+            "fonts": [
+              [
+                "PC Hand Study",
+                11
+              ]
+            ],
+            "size": "36px",
+            "value": "기록 PIXEL 02"
+          },
+          "sans": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                11
+              ]
+            ],
+            "size": "36px",
+            "value": "기록 PIXEL 02"
+          }
+        },
+        "scope": "이 문구는 손글자 원도에 있는 글자로 조판됩니다.",
+        "overflow": 0
+      },
+      {
+        "phrase": "빛값 Café 041",
+        "mode": "display",
+        "samples": {
+          "pixel": {
+            "fonts": [
+              [
+                "Galmuri11 Regular",
+                11
+              ]
+            ],
+            "size": "33px",
+            "value": "빛값 Café 041"
+          },
+          "hand": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                6
+              ],
+              [
+                "PC Hand Study",
+                5
+              ]
+            ],
+            "size": "36px",
+            "value": "빛값 Café 041"
+          },
+          "sans": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                11
+              ]
+            ],
+            "size": "34px",
+            "value": "빛값 Café 041"
+          }
+        },
+        "scope": "손글자 견본에서 Pretendard로 보이는 글자 · 빛 값 C a f é",
+        "overflow": 0
+      },
+      {
+        "phrase": "빛값 Café 041",
+        "mode": "small",
+        "samples": {
+          "pixel": {
+            "fonts": [
+              [
+                "Galmuri11 Regular",
+                11
+              ]
+            ],
+            "size": "22px",
+            "value": "빛값 Café 041"
+          },
+          "hand": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                6
+              ],
+              [
+                "PC Hand Study",
+                5
+              ]
+            ],
+            "size": "18px",
+            "value": "빛값 Café 041"
+          },
+          "sans": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                11
+              ]
+            ],
+            "size": "20px",
+            "value": "빛값 Café 041"
+          }
+        },
+        "scope": "손글자 견본에서 Pretendard로 보이는 글자 · 빛 값 C a f é",
+        "overflow": 0
+      },
+      {
+        "phrase": "빛값 Café 041",
+        "mode": "equal",
+        "samples": {
+          "pixel": {
+            "fonts": [
+              [
+                "Galmuri11 Regular",
+                11
+              ]
+            ],
+            "size": "36px",
+            "value": "빛값 Café 041"
+          },
+          "hand": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                6
+              ],
+              [
+                "PC Hand Study",
+                5
+              ]
+            ],
+            "size": "36px",
+            "value": "빛값 Café 041"
+          },
+          "sans": {
+            "fonts": [
+              [
+                "Pretendard Variable",
+                11
+              ]
+            ],
+            "size": "36px",
+            "value": "빛값 Café 041"
+          }
+        },
+        "scope": "손글자 견본에서 Pretendard로 보이는 글자 · 빛 값 C a f é",
+        "overflow": 0
+      }
+    ],
+    "syncMotion": {
+      "atStart": {
+        "state": "파일을 받고 있습니다",
+        "number": "보관한 파일 · 984개",
+        "progress": "이번 동기화\n\n0개 / 48개 · 0%\n\n이번 동기화 · 0개",
+        "rows": "항목값1회미수집2회미수집3회미수집4회미수집5회미수집"
+      },
+      "part": {
+        "state": "파일을 받고 있습니다",
+        "number": "보관한 파일 · 1,003개",
+        "progress": "이번 동기화\n\n19개 / 48개 · 39.58%\n\n이번 동기화 · 19개",
+        "rows": "항목값1회8개2회11개3회미수집4회미수집5회미수집"
+      },
+      "error": {
+        "state": "연결이 끊겼습니다 · 24개 파일 저장",
+        "number": "보관한 파일 · 1,008개",
+        "progress": "이번 동기화\n\n24개 / 48개 · 50%\n\n이번 동기화 · 24개",
+        "rows": "항목값1회8개2회11개3회5개4회미수집5회미수집"
+      },
+      "reduceMid": {
+        "state": "48개 파일을 저장했습니다",
+        "number": "보관한 파일 · 1,032개",
+        "progress": "이번 동기화\n\n48개 / 48개 · 100%\n\n이번 동기화 · 48개",
+        "rows": "항목값1회8개2회11개3회5개4회14개5회10개"
+      },
+      "reduceReplay": {
+        "state": "연결이 끊겼습니다 · 24개 파일 저장",
+        "number": "보관한 파일 · 1,008개",
+        "progress": "이번 동기화\n\n24개 / 48개 · 50%\n\n이번 동기화 · 24개",
+        "rows": "항목값1회8개2회11개3회5개4회미수집5회미수집"
+      },
+      "reduceSuccess": {
+        "state": "48개 파일을 저장했습니다",
+        "number": "보관한 파일 · 1,032개",
+        "progress": "이번 동기화\n\n48개 / 48개 · 100%\n\n이번 동기화 · 48개",
+        "rows": "항목값1회8개2회11개3회5개4회14개5회10개"
+      }
+    }
+  },
+  "pixel-commons": [
+    {
+      "w": 390,
+      "pref": "no-preference",
+      "real": [
+        "400,500원",
+        "400,500원"
+      ],
+      "final": {
+        "counter": {
+          "output": "counter · 90",
+          "nonfinite": false
+        },
+        "digits": {
+          "output": "digits · 90",
+          "nonfinite": false
+        },
+        "bar": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "line": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "area": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "sparkline": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "donut": {
+          "output": "최근 수 · 1",
+          "nonfinite": false
+        },
+        "heatmap": {
+          "output": "관측 3칸",
+          "nonfinite": false
+        },
+        "progress": {
+          "output": "progress · 90",
+          "nonfinite": false
+        },
+        "timeline": {
+          "output": "접수 완료 · 완료 진행 중",
+          "nonfinite": false
+        }
+      },
+      "counterSamples": [
+        "10",
+        "10",
+        "47",
+        "78",
+        "90"
+      ],
+      "reelAnimations": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "w": 390,
+      "pref": "reduce",
+      "real": [
+        "400,500원",
+        "400,500원"
+      ],
+      "final": {
+        "counter": {
+          "output": "counter · 90",
+          "nonfinite": false
+        },
+        "digits": {
+          "output": "digits · 90",
+          "nonfinite": false
+        },
+        "bar": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "line": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "area": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "sparkline": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "donut": {
+          "output": "최근 수 · 1",
+          "nonfinite": false
+        },
+        "heatmap": {
+          "output": "관측 3칸",
+          "nonfinite": false
+        },
+        "progress": {
+          "output": "progress · 90",
+          "nonfinite": false
+        },
+        "timeline": {
+          "output": "접수 완료 · 완료 진행 중",
+          "nonfinite": false
+        }
+      },
+      "counterSamples": [
+        "10",
+        "90",
+        "90",
+        "90",
+        "90"
+      ],
+      "reelAnimations": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "w": 1440,
+      "pref": "no-preference",
+      "real": [
+        "400,500원",
+        "400,500원"
+      ],
+      "final": {
+        "counter": {
+          "output": "counter · 90",
+          "nonfinite": false
+        },
+        "digits": {
+          "output": "digits · 90",
+          "nonfinite": false
+        },
+        "bar": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "line": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "area": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "sparkline": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "donut": {
+          "output": "최근 수 · 1",
+          "nonfinite": false
+        },
+        "heatmap": {
+          "output": "관측 3칸",
+          "nonfinite": false
+        },
+        "progress": {
+          "output": "progress · 90",
+          "nonfinite": false
+        },
+        "timeline": {
+          "output": "접수 완료 · 완료 진행 중",
+          "nonfinite": false
+        }
+      },
+      "counterSamples": [
+        "10",
+        "10",
+        "46",
+        "78",
+        "90"
+      ],
+      "reelAnimations": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "w": 1440,
+      "pref": "reduce",
+      "real": [
+        "400,500원",
+        "400,500원"
+      ],
+      "final": {
+        "counter": {
+          "output": "counter · 90",
+          "nonfinite": false
+        },
+        "digits": {
+          "output": "digits · 90",
+          "nonfinite": false
+        },
+        "bar": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "line": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "area": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "sparkline": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "donut": {
+          "output": "최근 수 · 1",
+          "nonfinite": false
+        },
+        "heatmap": {
+          "output": "관측 3칸",
+          "nonfinite": false
+        },
+        "progress": {
+          "output": "progress · 90",
+          "nonfinite": false
+        },
+        "timeline": {
+          "output": "접수 완료 · 완료 진행 중",
+          "nonfinite": false
+        }
+      },
+      "counterSamples": [
+        "10",
+        "90",
+        "90",
+        "90",
+        "90"
+      ],
+      "reelAnimations": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "pixel-commons-v02": [
+    {
+      "w": 390,
+      "pref": "no-preference",
+      "real": [
+        "400,500원",
+        "400,500원"
+      ],
+      "final": {
+        "counter": {
+          "output": "counter · 90",
+          "nonfinite": false
+        },
+        "digits": {
+          "output": "digits · 90",
+          "nonfinite": false
+        },
+        "bar": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "line": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "area": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "sparkline": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "donut": {
+          "output": "최근 수 · 1",
+          "nonfinite": false
+        },
+        "heatmap": {
+          "output": "관측 3칸",
+          "nonfinite": false
+        },
+        "progress": {
+          "output": "progress · 90",
+          "nonfinite": false
+        },
+        "timeline": {
+          "output": "접수 완료 · 완료 진행 중",
+          "nonfinite": false
+        }
+      },
+      "counterSamples": [
+        "10",
+        "10",
+        "70",
+        "80",
+        "90"
+      ],
+      "reelAnimations": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "w": 390,
+      "pref": "reduce",
+      "real": [
+        "400,500원",
+        "400,500원"
+      ],
+      "final": {
+        "counter": {
+          "output": "counter · 90",
+          "nonfinite": false
+        },
+        "digits": {
+          "output": "digits · 90",
+          "nonfinite": false
+        },
+        "bar": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "line": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "area": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "sparkline": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "donut": {
+          "output": "최근 수 · 1",
+          "nonfinite": false
+        },
+        "heatmap": {
+          "output": "관측 3칸",
+          "nonfinite": false
+        },
+        "progress": {
+          "output": "progress · 90",
+          "nonfinite": false
+        },
+        "timeline": {
+          "output": "접수 완료 · 완료 진행 중",
+          "nonfinite": false
+        }
+      },
+      "counterSamples": [
+        "10",
+        "90",
+        "90",
+        "90",
+        "90"
+      ],
+      "reelAnimations": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "w": 1440,
+      "pref": "no-preference",
+      "real": [
+        "400,500원",
+        "400,500원"
+      ],
+      "final": {
+        "counter": {
+          "output": "counter · 90",
+          "nonfinite": false
+        },
+        "digits": {
+          "output": "digits · 90",
+          "nonfinite": false
+        },
+        "bar": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "line": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "area": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "sparkline": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "donut": {
+          "output": "최근 수 · 1",
+          "nonfinite": false
+        },
+        "heatmap": {
+          "output": "관측 3칸",
+          "nonfinite": false
+        },
+        "progress": {
+          "output": "progress · 90",
+          "nonfinite": false
+        },
+        "timeline": {
+          "output": "접수 완료 · 완료 진행 중",
+          "nonfinite": false
+        }
+      },
+      "counterSamples": [
+        "10",
+        "10",
+        "60",
+        "80",
+        "90"
+      ],
+      "reelAnimations": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "w": 1440,
+      "pref": "reduce",
+      "real": [
+        "400,500원",
+        "400,500원"
+      ],
+      "final": {
+        "counter": {
+          "output": "counter · 90",
+          "nonfinite": false
+        },
+        "digits": {
+          "output": "digits · 90",
+          "nonfinite": false
+        },
+        "bar": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "line": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "area": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "sparkline": {
+          "table": "항목값월0화미수집수-3목5",
+          "output": "최근 목 · 5",
+          "nonfinite": false
+        },
+        "donut": {
+          "output": "최근 수 · 1",
+          "nonfinite": false
+        },
+        "heatmap": {
+          "output": "관측 3칸",
+          "nonfinite": false
+        },
+        "progress": {
+          "output": "progress · 90",
+          "nonfinite": false
+        },
+        "timeline": {
+          "output": "접수 완료 · 완료 진행 중",
+          "nonfinite": false
+        }
+      },
+      "counterSamples": [
+        "10",
+        "90",
+        "90",
+        "90",
+        "90"
+      ],
+      "reelAnimations": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+PC Hand Study · Pixel Commons 0.2
+The 39 bitmap glyphs were drawn in the Personal Pixel Design Lab's LANG-01
+experiment. The master is experiments/LANG-01/hand.js in pixel-design-lab.
+The 18-row designs, glyph widths and two-cell spacing are preserved in this
+limited WOFF2 specimen. Space has a seven-cell advance. It contains no glyphs
+from Galmuri, Pretendard or the generated KAN fallback.
+See tools/build-hand-study.py in the v0.2 source for the conversion.

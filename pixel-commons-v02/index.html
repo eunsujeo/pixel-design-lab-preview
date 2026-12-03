@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ko" data-theme="light" data-palette="bloom" data-pixel="expressive" data-accent="blue">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="픽셀 서체, 색, 부품, 아이콘, 캐릭터, 차트를 한 묶음으로 쓰는 디자인 시스템 Pixel Commons 0.2의 문서.">
+  <title>Pixel Commons 0.2 · 픽셀 디자인 시스템</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Cpath fill='%232f6fed' d='M6 0h4v2H6zM4 2h8v2H4zM2 4h4v2H2zM10 4h4v2h-4zM0 6h4v4H0zM6 6h4v4H6zM12 6h4v4h-4zM2 10h4v2H2zM10 10h4v2h-4zM4 12h8v2H4zM6 14h4v2H6z'/%3E%3C/svg%3E">
+  <script>
+    // 첫 그림 전에 저장된 보기 설정을 적용한다. 0.1과 같은 주소에서 열려도 섞이지 않게 키를 따로 쓴다.
+    try {
+      const d = document.documentElement.dataset;
+      const read = key => localStorage.getItem('pc.v02.' + key);
+      const pick = (key, values) => { const v = read(key); if (values.includes(v)) d[key] = v; };
+      const theme = read('theme');
+      d.theme = theme === 'dark' || theme === 'light' ? theme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      pick('palette', ['bloom', 'slate', 'apricot']);
+      pick('pixel', ['quiet', 'expressive']);
+      pick('accent', ['teal', 'amber', 'blue']);
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="lib/pixel-commons.css">
+  <link rel="stylesheet" href="lib/docs-example.css">
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="site-skip" href="#main">본문으로 이동</a>
+
+  <header class="site-mast">
+    <div class="site-wrap site-mast-in">
+      <a class="site-brand" href="#home"><span class="site-mark" aria-hidden="true"></span><span lang="en">Pixel Commons</span><small>v0.2</small></a>
+      <div class="site-dials" role="group" aria-label="보기 설정">
+        <fieldset class="site-seg site-moods" id="dial-palette">
+          <legend class="site-sr">분위기</legend>
+          <label><input type="radio" name="palette" value="bloom"><span><i data-palette="bloom" aria-hidden="true"></i><b>블룸</b></span></label>
+          <label><input type="radio" name="palette" value="slate"><span><i data-palette="slate" aria-hidden="true"></i><b>슬레이트</b></span></label>
+          <label><input type="radio" name="palette" value="apricot"><span><i data-palette="apricot" aria-hidden="true"></i><b>애프리콧</b></span></label>
+        </fieldset>
+        <fieldset class="site-seg" id="dial-pixel">
+          <legend class="site-sr">픽셀 강도</legend>
+          <label><input type="radio" name="pixel" value="quiet"><span>차분</span></label>
+          <label><input type="radio" name="pixel" value="expressive"><span>표현</span></label>
+        </fieldset>
+        <fieldset class="site-swatches" id="dial-accent">
+          <legend class="site-sr">액센트 색</legend>
+          <label><input type="radio" name="accent" value="teal"><span data-accent="teal"><b class="site-sr">청록</b></span></label>
+          <label><input type="radio" name="accent" value="amber"><span data-accent="amber"><b class="site-sr">호박</b></span></label>
+          <label><input type="radio" name="accent" value="blue"><span data-accent="blue"><b class="site-sr">파랑</b></span></label>
+        </fieldset>
+        <button class="site-tool" id="dial-theme" type="button" aria-pressed="false"><span id="dial-theme-icon" aria-hidden="true"></span><span id="dial-theme-text">어두운 테마</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="site-scene" id="scene" data-view="home">
+    <div class="site-panorama" aria-hidden="true"></div>
+    <div class="site-petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="site-fringe" aria-hidden="true"></div>
+    <div class="site-wrap site-scene-in">
+      <div class="site-hero" id="hero" data-accent="amber" data-pixel="expressive">
+        <h1 id="hero-title" lang="en" tabindex="-1">Pixel<br>Commons</h1>
+        <p class="site-hero-lead">픽셀 서체, 색, 부품, 캐릭터, 차트를<br>한 묶음으로 쓰는 디자인 시스템.</p>
+        <div class="site-actions">
+          <a class="site-button" data-variant="primary" href="#components">부품 써 보기 <span data-icon="arrow" aria-hidden="true"></span></a>
+          <a class="site-button" href="#start">설치 안내</a>
+        </div>
+      </div>
+      <div class="site-ground">
+        <canvas id="walker" width="64" height="64" role="img" aria-label="검은 단발에 남색 재킷을 입은 대표 캐릭터" hidden></canvas>
+      </div>
+      <button class="site-tool site-still" id="motion-toggle" type="button" aria-pressed="false">움직임 멈춤</button>
+    </div>
+  </div>
+
+  <nav class="site-rail" aria-label="문서 구역">
+    <ol class="site-wrap" id="rail"></ol>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <div id="home-view" class="site-home">
+      <section class="site-wrap site-band site-band-first" aria-labelledby="home-new">
+        <ul class="site-jump" aria-label="바로 가기">
+          <li><a href="compare.html"><span class="site-jump-icon" data-icon="grid" data-icon-size="24" aria-hidden="true"></span><b>0.1과 나란히 보기</b><span>같은 주간 보고서를 두 판에서 함께 조작합니다.</span><i data-icon="arrow" aria-hidden="true"></i></a></li>
+          <li><a href="consumer/"><span class="site-jump-icon" data-icon="box" data-icon-size="24" aria-hidden="true"></span><b>패키지만으로 만든 화면</b><span>배포 묶음과 Skill만 써서 만든 독립 서비스입니다.</span><i data-icon="arrow" aria-hidden="true"></i></a></li>
+        </ul>
+        <header class="site-band-head">
+          <h2 id="home-new">세 가지 분위기</h2>
+          <p>같은 화면이 속성 하나로 맑게, 차분하게, 따뜻하게 바뀝니다. 눌러서 문서 전체에 입혀 보세요.</p>
+        </header>
+        <ul class="site-moodcards" id="moods">
+          <li><button type="button" class="site-moodcard" data-set-palette="bloom" aria-pressed="false">
+            <span class="site-moodcard-name">블룸 <small lang="en">bloom</small></span>
+            <span class="site-moodcard-note">맑은 하늘과 풀밭. 소개와 첫 화면.</span>
+            <span class="site-moodcard-panes" data-palette="bloom" aria-hidden="true">
+              <span data-theme="light"><b>가나 Aa</b><em>보조 글자 123</em><u>확인</u><s><i></i><i></i><i></i><i></i></s></span>
+              <span data-theme="dark"><b>가나 Aa</b><em>보조 글자 123</em><u>확인</u><s><i></i><i></i><i></i><i></i></s></span>
+            </span>
+          </button></li>
+          <li><button type="button" class="site-moodcard" data-set-palette="slate" aria-pressed="false">
+            <span class="site-moodcard-name">슬레이트 <small lang="en">slate</small></span>
+            <span class="site-moodcard-note">채도를 낮춘 청회색. 오래 보는 업무 화면.</span>
+            <span class="site-moodcard-panes" data-palette="slate" aria-hidden="true">
+              <span data-theme="light"><b>가나 Aa</b><em>보조 글자 123</em><u>확인</u><s><i></i><i></i><i></i><i></i></s></span>
+              <span data-theme="dark"><b>가나 Aa</b><em>보조 글자 123</em><u>확인</u><s><i></i><i></i><i></i><i></i></s></span>
+            </span>
+          </button></li>
+          <li><button type="button" class="site-moodcard" data-set-palette="apricot" aria-pressed="false">
+            <span class="site-moodcard-name">애프리콧 <small lang="en">apricot</small></span>
+            <span class="site-moodcard-note">살구색 종이. 커뮤니티와 읽을거리.</span>
+            <span class="site-moodcard-panes" data-palette="apricot" aria-hidden="true">
+              <span data-theme="light"><b>가나 Aa</b><em>보조 글자 123</em><u>확인</u><s><i></i><i></i><i></i><i></i></s></span>
+              <span data-theme="dark"><b>가나 Aa</b><em>보조 글자 123</em><u>확인</u><s><i></i><i></i><i></i><i></i></s></span>
+            </span>
+          </button></li>
+        </ul>
+        <p class="site-note">각 카드의 왼쪽은 밝은 테마, 오른쪽은 어두운 테마입니다. 속성이 없으면 0.1의 색 그대로입니다. 값과 대비는 <a class="site-more" href="#colors">색</a>에 있습니다.</p>
+      </section>
+
+      <section class="site-wrap site-band" aria-labelledby="home-map">
+        <header class="site-band-head">
+          <h2 id="home-map">아홉 구역</h2>
+          <p>기초에서 템플릿까지 순서대로 걸어도 되고, 필요한 곳으로 바로 가도 됩니다.</p>
+        </header>
+        <ol class="site-map" id="map"></ol>
+      </section>
+
+      <section class="site-wrap site-band" id="start" aria-labelledby="home-start" tabindex="-1">
+        <header class="site-band-head">
+          <h2 id="home-start">시작하기</h2>
+          <p>번들러에서도, 빌드 도구 없는 정적 HTML에서도 같은 파일을 씁니다.</p>
+        </header>
+        <ol class="site-steps">
+          <li>
+            <h3>받기</h3>
+            <p>패키지 묶음을 받아 프로젝트에 설치합니다.</p>
+            <pre class="site-code" data-kind="터미널"><code>npm install ./pixel-commons-ui-0.2.0.tgz</code></pre>
+            <p class="site-links">
+              <a class="site-button" data-variant="primary" href="./downloads/pixel-commons-ui-0.2.0.tgz" download>패키지 받기 <small>.tgz</small></a>
+              <a class="site-button" href="./downloads/pixel-commons-skill.tar.gz" download>AI Skill 받기 <small>.tar.gz</small></a>
+            </p>
+            <p class="site-note">Skill은 AI 도구가 이 시스템의 규칙대로 화면을 만들게 하는 안내 묶음입니다.</p>
+          </li>
+          <li>
+            <h3>스타일과 모듈</h3>
+            <p>번들러에서는 패키지 이름으로 스타일과 모듈을 함께 가져옵니다.</p>
+            <pre class="site-code" data-kind="JS"><code>import '@pixel-commons/ui/style.css';
+import {
+  enhance, icon, chart, character,
+} from '@pixel-commons/ui';</code></pre>
+            <p>빌드 도구가 없으면 묶음의 <code>lib/</code> 폴더를 복사해 상대 경로로 연결합니다.</p>
+            <p><a class="site-more" href="#foundation">정적 HTML 예제 보기</a></p>
+          </li>
+          <li>
+            <h3>속성 네 개</h3>
+            <p>팔레트를 빼면 0.1의 색입니다. 네 속성 모두 어느 요소에나 걸 수 있습니다.</p>
+            <pre class="site-code" data-kind="HTML"><code>&lt;html data-palette="bloom"
+      data-theme="light"
+      data-pixel="quiet"
+      data-accent="blue"&gt;</code></pre>
+            <p><a class="site-more" href="#colors">색에서 세 분위기 보기</a></p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="site-wrap site-band" aria-labelledby="home-modes">
+        <header class="site-band-head">
+          <h2 id="home-modes">같은 부품, 두 가지 강도</h2>
+          <p>업무 화면은 차분하게, 소개와 빈 화면은 또렷하게. 아래 두 상자는 같은 마크업에 속성만 다릅니다.</p>
+        </header>
+        <div class="site-pair">
+          <figure class="site-specimen" data-pixel="quiet" data-accent="teal">
+            <figcaption><code>data-pixel="quiet"</code> <code>data-accent="teal"</code></figcaption>
+            <div class="site-card">
+              <p class="site-card-kicker">주간 입금액 <span class="site-badge">목표 달성</span></p>
+              <p class="site-card-number">830,000<small>원</small></p>
+              <div class="site-bars" role="img" aria-label="요일별 입금액 막대 일곱 개. 금요일이 가장 높다."><i style="--v:59%"></i><i style="--v:46%"></i><i style="--v:88%"></i><i style="--v:4%"></i><i style="--v:100%"></i><i style="--v:79%"></i><i style="--v:97%"></i></div>
+              <p class="site-card-actions"><span class="site-button" data-variant="primary">입금 합산</span><span class="site-button">새로고침</span></p>
+            </div>
+          </figure>
+          <figure class="site-specimen" data-pixel="expressive" data-accent="amber">
+            <figcaption><code>data-pixel="expressive"</code> <code>data-accent="amber"</code></figcaption>
+            <div class="site-card">
+              <p class="site-card-kicker">주간 입금액 <span class="site-badge">목표 달성</span></p>
+              <p class="site-card-number">830,000<small>원</small></p>
+              <div class="site-bars" aria-hidden="true"><i style="--v:59%"></i><i style="--v:46%"></i><i style="--v:88%"></i><i style="--v:4%"></i><i style="--v:100%"></i><i style="--v:79%"></i><i style="--v:97%"></i></div>
+              <p class="site-card-actions"><span class="site-button" data-variant="primary">입금 합산</span><span class="site-button">새로고침</span></p>
+            </div>
+          </figure>
+        </div>
+        <p class="site-note">숫자는 예시 데이터입니다. 실제 부품은 <a class="site-more" href="#components">컴포넌트</a>와 <a class="site-more" href="#charts">차트</a>에 있습니다.</p>
+      </section>
+
+      <section class="site-wrap site-band" aria-labelledby="home-cast">
+        <header class="site-band-head">
+          <h2 id="home-cast">한 사람, 열한 가지 동작</h2>
+          <p>상태 문구 옆에서 같은 뜻을 한 번 더 말합니다. 얼굴은 승인된 원화의 칸을 그대로 씁니다. 올리거나 누르면 움직입니다.</p>
+        </header>
+        <ul class="site-cast" id="cast"></ul>
+        <p class="site-links"><a class="site-more" href="#characters">캐릭터 원화 보기</a><a class="site-more" href="#motion">동작과 시간표 보기</a></p>
+      </section>
+    </div>
+
+    <article id="doc" class="site-doc" hidden aria-labelledby="doc-title">
+      <header class="site-wrap site-doc-head">
+        <p class="site-eyebrow" id="doc-eyebrow"></p>
+        <h1 id="doc-title" tabindex="-1"></h1>
+        <p class="site-lead" id="doc-lead"></p>
+      </header>
+      <p class="site-wrap site-status" id="doc-status" role="status"></p>
+      <div class="site-wrap site-doc-body" id="doc-body"></div>
+      <nav class="site-wrap site-pager" id="pager" aria-label="이전과 다음 구역"></nav>
+    </article>
+  </main>
+
+  <footer class="site-foot">
+    <div class="site-wrap site-foot-in">
+      <p><span class="site-mark" aria-hidden="true"></span><b lang="en">Pixel Commons</b> v0.2 · 화면의 숫자와 이름은 모두 예시 데이터입니다.</p>
+      <p>캐릭터는 승인 원화 CHAR-03R과 동작 CHAR-04.3을 그대로 씁니다. 서체는 Pretendard와 Galmuri11입니다. <a class="site-more" href="../pixel-commons/">0.1 문서</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko" data-palette="slate" data-theme="light" data-pixel="quiet" data-accent="teal">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark"><title>모아 장부 · Pixel Commons</title>
+  <link rel="stylesheet" href="../lib/pixel-commons.css"><link rel="stylesheet" href="./layout.css">
+  <script type="module" src="./finance.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 이동</a>
+  <header class="topbar"><div class="wrap top-inner"></div></header>
+
+  <main id="main" class="wrap page">
+    <header class="head-row"><div class="title-stack"><p class="eyeline"><span data-ico="wallet"></span> 개인 포트폴리오</p><h1>자산 개요</h1></div>
+      <div class="pc-dropdown" id="exports">
+        <button id="export-menu-button" type="button" class="pc-button" data-variant="secondary" data-pc-menu-button aria-haspopup="menu" aria-expanded="false" aria-controls="export-menu"><span data-ico="deposit"></span>명세 내려받기</button>
+        <div id="export-menu" class="pc-dropdown-menu" role="menu" aria-labelledby="export-menu-button" hidden>
+          <button type="button" id="export" role="menuitem" tabindex="-1" data-pc-action="holdings">보유 자산 CSV</button>
+          <button type="button" id="export-trades" role="menuitem" tabindex="-1" data-pc-action="trades">최근 거래 CSV</button>
+        </div>
+      </div></header>
+    <div class="two-col">
+      <section class="pc-panel surface hero-metric" aria-labelledby="worth">
+        <div class="section-title"><h2 id="worth">총자산</h2><label class="pc-field"><span class="sr">평가 기간</span><select class="pc-select" id="period"><option value="1">최근 1개월</option><option value="3">최근 3개월</option><option value="6">최근 6개월</option></select></label></div>
+        <div><div class="measurement"><strong id="total"></strong><span>원</span></div><p id="change" class="support"></p></div>
+        <div><p class="metric-name">첫날 대비 평가액 변화</p><small id="period-limits"></small><div id="trend" class="chart-host"></div></div>
+        <details><summary>날짜별 총 평가액</summary><div class="pc-table-wrap"><table class="pc-table"><thead><tr><th scope="col">평가일</th><th scope="col" class="amount">총 평가액</th></tr></thead><tbody id="balance-rows"></tbody></table></div></details>
+      </section>
+      <section class="pc-panel surface" aria-labelledby="allocation-title"><div class="section-title"><h2 id="allocation-title">자산 구성</h2><small>11.30 기준</small></div><div id="allocation" class="chart-host"></div></section>
+    </div>
+    <div class="report-grid section-gap">
+      <section class="pc-panel surface" id="holdings" aria-labelledby="holding-title"><div class="section-title"><h2 id="holding-title">보유 자산</h2><label class="pc-field"><span class="sr">자산 종류</span><select id="asset-filter" class="pc-select"><option value="all">전체 종류</option><option>현금</option><option>주식</option><option>채권</option></select></label></div>
+        <div class="pc-table-wrap" tabindex="0" aria-label="보유 자산 표"><table class="pc-table"><caption class="sr">11월 30일 보유 자산</caption><thead><tr><th scope="col">자산</th><th scope="col" class="amount">평가액</th><th scope="col" class="amount">비중</th></tr></thead><tbody id="positions"></tbody></table></div>
+      </section>
+      <section class="pc-panel surface" id="activity" aria-labelledby="activity-title"><div class="section-title"><h2 id="activity-title">최근 거래</h2></div><div class="pc-table-wrap" tabindex="0" aria-label="최근 거래 내역 표"><table class="pc-table"><caption class="sr">최근 거래 세 건</caption><thead><tr><th scope="col">날짜</th><th scope="col">거래</th><th scope="col" class="amount">금액</th></tr></thead><tbody id="ledger"></tbody></table></div>
+        <div class="status-line strip"><p id="finance-note" role="status">11월 30일 평가를 반영했습니다.</p><canvas data-character width="32" height="32" hidden aria-hidden="true"></canvas></div>
+      </section>
+    </div>
+  </main>
+  <dialog id="asset-detail" class="pc-dialog" aria-labelledby="asset-title"><div class="dialog-flow"><div class="dialog-title"><div class="title-stack"><p id="asset-kind" class="eyeline"></p><h2 id="asset-title"></h2></div><form method="dialog"><button class="pc-icon-button" aria-label="상세 닫기" data-ico="close"></button></form></div><p id="asset-desc"></p><dl class="data-pair" id="asset-data"></dl></div></dialog>
+  <footer class="wrap footer"><small>Pixel Commons · 샘플 데이터</small><a href="../index.html#templates">템플릿 목록으로 ↗</a></footer>
+</body>
+</html>

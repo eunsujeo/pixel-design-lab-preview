@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--pc-bg); color: var(--pc-ink); font-family: var(--pc-font); line-height: 1.55; word-break: keep-all; }
+a { color: var(--pc-accent-ink); text-underline-offset: 4px; }
+.strip { border-bottom: 1px solid var(--pc-line); background: var(--pc-surface); }
+.strip nav, .page { max-width: 1180px; margin-inline: auto; padding-inline: clamp(16px,4vw,48px); }
+.strip nav { min-height: 62px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.strip nav a:first-child { font: 400 22px/1 var(--pc-display); text-decoration: none; }
+.strip nav a:last-child, .proofs header a { font-size: 14px; }
+.page { padding-block: clamp(28px,5vw,60px); }
+.page > h1 { font: 400 clamp(33px,4vw,55px)/1.2 var(--pc-display); margin: 0; }
+.intro { margin: 12px 0 24px; color: var(--pc-muted); }
+.settings { display: flex; gap: 14px; flex-wrap: wrap; padding-block: 16px 24px; border-block-start: 1px solid var(--pc-line); }
+.settings select { min-width: 126px; }
+.proofs { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(16px,3vw,32px); }
+.proofs > section { min-width: 0; }
+.proofs header, .title-row, .progress-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.proofs header { padding-block: 12px; border-block-start: 2px solid var(--pc-line-strong); }
+.proofs h2 { margin: 0; font: 400 22px var(--pc-display); }
+iframe { display:block; width: 100%; height: 640px; border: 0; }
+.specimen { background: var(--pc-soft); padding: clamp(12px,4vw,24px); }
+.specimen .pc-panel { margin: 0; padding: clamp(16px,4vw,24px); }
+.specimen h1 { font: var(--pc-heading-weight) 22px/1.45 var(--pc-heading); margin: 0; }
+.title-row { margin-bottom: 16px; }
+.specimen .pc-tabpanel { min-height: 237px; }
+#fields:not([hidden]) { display: grid; align-content: start; gap: 10px; }
+.specimen .pc-field, .settings .pc-field { font-size: 14px; font-weight: 650; }
+.progress-row { margin-top: 16px; font-size: 14px; }
+.actions { margin-block: 14px 4px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.specimen dialog { max-width: min(90%,400px); }
+.specimen dialog h2 { font-size: 20px; }
+@media(max-width:760px) {
+  .proofs { grid-template-columns: minmax(0,1fr); }
+  .settings { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .settings select { min-width: 0; }
+  .settings label:last-child { grid-column: 1 / -1; }
+}

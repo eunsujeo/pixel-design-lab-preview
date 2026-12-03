@@ -1,0 +1,447 @@
+/* Pixel Commons 0.2 · 기초 토큰
+ *
+ * 팔레트 [data-palette="bloom" | "slate" | "apricot"]   (없으면 0.1의 색)
+ * 테마   [data-theme="light" | "dark"]                  (없으면 시스템 설정을 따른다)
+ * 강도   [data-pixel="quiet" | "expressive"]
+ * 액센트 [data-accent="teal" | "amber" | "blue"]
+ *
+ * 네 속성은 html뿐 아니라 어느 요소에나 걸 수 있다.
+ * - 색 토큰의 값은 light-dark(밝은 값, 어두운 값)이다. 테마는 color-scheme만 바꾸므로
+ *   [data-theme]를 건 요소 안에서는 모든 색 토큰이 그 테마의 값으로 풀린다.
+ * - [data-palette]를 건 요소는 색 토큰 전체를 다시 정한다. 액센트는 청록으로 돌아가므로
+ *   다른 액센트가 필요하면 같은 요소에 data-accent도 건다.
+ * - 한 화면에서 비교할 때는 <div data-palette="slate" data-theme="dark"> 처럼 둘을 함께 건다.
+ *
+ * --pc-accent는 채움 전용이다. 바탕 위의 글자와 선에는 --pc-accent-ink를 쓴다.
+ * 값을 스크립트로 읽으면 light-dark(...) 문자열이 나온다. 실제 색은 그 토큰을 쓴 요소의
+ * color나 background-color 계산값으로 읽는다.
+ */
+
+@font-face {
+  font-family: "PC Sans";
+  src: url("./assets/fonts/pretendard-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PC Pixel";
+  src: url("./assets/fonts/galmuri11.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PC Pixel";
+  src: url("./assets/fonts/galmuri11-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* 색 토큰. light-dark()를 아는 브라우저(Chrome 123, Safari 17.5, Firefox 120부터)의 값이다 */
+@supports (color: light-dark(#000, #fff)) {
+  /* 테마. 색 토큰이 어느 쪽 값으로 풀릴지를 정한다 */
+  :root { color-scheme: light dark; }
+  [data-theme="light"] { color-scheme: light; }
+  [data-theme="dark"] { color-scheme: dark; }
+
+  /* base — 0.1의 색. data-palette가 없을 때의 값이다 */
+  :root {
+    /* 면 */
+    --pc-bg: light-dark(#f5f4eb, #122125);
+    --pc-surface: light-dark(#fffdf5, #192e32);
+    --pc-soft: light-dark(#eaf0e5, #293f3d);
+    --pc-well: light-dark(#faf8ee, #0e1b1e);
+    /* 글자와 선 */
+    --pc-ink: light-dark(#203536, #f6f4df);
+    --pc-muted: light-dark(#506261, #bbcdc4);
+    --pc-line: light-dark(#c7cec1, #4b625f);
+    --pc-line-strong: light-dark(#73847f, #86a19a);
+    --pc-key: light-dark(#5d6e69, #6f8a84);
+    /* 청록: 채움 / 채움 위 글자 / 바탕 위 글자 / 아랫면 / 옅은 면 */
+    --pc-teal: light-dark(#075e57, #a3e0c8);
+    --pc-teal-on: light-dark(#fffdf5, #10282a);
+    --pc-teal-ink: light-dark(#075e57, #a3e0c8);
+    --pc-teal-deep: light-dark(#04433e, #6fb39a);
+    --pc-teal-tint: light-dark(#d8ebe3, #1f403c);
+    /* 호박 */
+    --pc-amber: light-dark(#ffd36c, #ffd36c);
+    --pc-amber-on: light-dark(#342916, #342916);
+    --pc-amber-ink: light-dark(#7a5200, #ffd36c);
+    --pc-amber-deep: light-dark(#b0801a, #c79a2e);
+    --pc-amber-tint: light-dark(#fbeec4, #3d361c);
+    /* 파랑 */
+    --pc-blue: light-dark(#2a73a4, #8fc4ea);
+    --pc-blue-on: light-dark(#fffdf5, #0f2233);
+    --pc-blue-ink: light-dark(#215f8a, #8fc4ea);
+    --pc-blue-deep: light-dark(#1c5279, #5f96bf);
+    --pc-blue-tint: light-dark(#dce9f1, #1e3a4a);
+    /* 상태와 그 옅은 면 */
+    --pc-success: light-dark(#277969, #9edbc0);
+    --pc-success-tint: light-dark(#e9f5ee, #1c3f38);
+    --pc-danger: light-dark(#ae4638, #ffad96);
+    --pc-danger-tint: light-dark(#fcece8, #4a2a25);
+    --pc-warning: light-dark(#7a5200, #ffd36c);
+    --pc-warning-tint: light-dark(#fbeec4, #3d361c);
+    /* 초점과 장식 */
+    --pc-focus: light-dark(#2a73a4, #ffe49c);
+    --pc-pop: light-dark(#e48971, #f0a08a);
+  }
+
+  /* bloom — 맑은 하늘과 풀밭. 푸른 종이에 남색 글자, 분홍이 둘째 목소리다 */
+  [data-palette="bloom"] {
+    /* 면 */
+    --pc-bg: light-dark(#f3f7ff, #0b0f2a);
+    --pc-surface: light-dark(#ffffff, #141a40);
+    --pc-soft: light-dark(#e4ecff, #1f2758);
+    --pc-well: light-dark(#f7f9ff, #0e1333);
+    /* 글자와 선 */
+    --pc-ink: light-dark(#17204a, #f2f5ff);
+    --pc-muted: light-dark(#4d5884, #b4bee6);
+    --pc-line: light-dark(#c5d0ee, #36407a);
+    --pc-line-strong: light-dark(#6976a8, #8590cc);
+    --pc-key: light-dark(#55629a, #6d79b8);
+    /* 청록: 채움 / 채움 위 글자 / 바탕 위 글자 / 아랫면 / 옅은 면 */
+    --pc-teal: light-dark(#0a8068, #5fe3b8);
+    --pc-teal-on: light-dark(#ffffff, #06281f);
+    --pc-teal-ink: light-dark(#08705b, #5fe3b8);
+    --pc-teal-deep: light-dark(#065c4b, #2fae86);
+    --pc-teal-tint: light-dark(#d9f5ea, #12403a);
+    /* 호박 */
+    --pc-amber: light-dark(#ffd23f, #ffd23f);
+    --pc-amber-on: light-dark(#3a2a00, #3a2a00);
+    --pc-amber-ink: light-dark(#7d5600, #ffd23f);
+    --pc-amber-deep: light-dark(#b57e00, #c79a14);
+    --pc-amber-tint: light-dark(#fff3c9, #40350f);
+    /* 파랑 */
+    --pc-blue: light-dark(#2f6fed, #7fb0ff);
+    --pc-blue-on: light-dark(#ffffff, #081a40);
+    --pc-blue-ink: light-dark(#2458c9, #8fbaff);
+    --pc-blue-deep: light-dark(#1b46a8, #4f84de);
+    --pc-blue-tint: light-dark(#dfe9ff, #1c2f66);
+    /* 상태와 그 옅은 면 */
+    --pc-success: light-dark(#0f7a55, #6fe0ad);
+    --pc-success-tint: light-dark(#dcf5e8, #123d33);
+    --pc-danger: light-dark(#b52d40, #ff9aa5);
+    --pc-danger-tint: light-dark(#ffe3e6, #4a1c2a);
+    --pc-warning: light-dark(#7d5600, #ffd23f);
+    --pc-warning-tint: light-dark(#fff3c9, #40350f);
+    /* 초점과 장식 */
+    --pc-focus: light-dark(#c81e78, #ff9fca);
+    --pc-pop: light-dark(#ff6fae, #ff8fc0);
+  }
+
+  /* slate — 일하는 화면. 채도를 낮춘 청회색에 산호색이 둘째 목소리다 */
+  [data-palette="slate"] {
+    /* 면 */
+    --pc-bg: light-dark(#f1f3f5, #12171c);
+    --pc-surface: light-dark(#fbfcfd, #1a2128);
+    --pc-soft: light-dark(#e2e7eb, #27313a);
+    --pc-well: light-dark(#f5f7f8, #0f1418);
+    /* 글자와 선 */
+    --pc-ink: light-dark(#1b2530, #edf1f4);
+    --pc-muted: light-dark(#4c5a67, #b1bdc7);
+    --pc-line: light-dark(#c6ced6, #3a4651);
+    --pc-line-strong: light-dark(#6b7884, #8794a0);
+    --pc-key: light-dark(#55626e, #788693);
+    /* 청록: 채움 / 채움 위 글자 / 바탕 위 글자 / 아랫면 / 옅은 면 */
+    --pc-teal: light-dark(#1d6b6b, #86cfc6);
+    --pc-teal-on: light-dark(#f7fbfb, #0b2624);
+    --pc-teal-ink: light-dark(#1a6161, #86cfc6);
+    --pc-teal-deep: light-dark(#124a4a, #549e95);
+    --pc-teal-tint: light-dark(#dcecec, #183a38);
+    /* 호박 */
+    --pc-amber: light-dark(#edc56a, #edc56a);
+    --pc-amber-on: light-dark(#33270c, #33270c);
+    --pc-amber-ink: light-dark(#6f5210, #edc56a);
+    --pc-amber-deep: light-dark(#a8842c, #b28f3c);
+    --pc-amber-tint: light-dark(#f6ecd0, #3a321a);
+    /* 파랑 */
+    --pc-blue: light-dark(#35658f, #94bde0);
+    --pc-blue-on: light-dark(#f8fbfd, #0c2236);
+    --pc-blue-ink: light-dark(#2e5980, #94bde0);
+    --pc-blue-deep: light-dark(#234768, #5f8cb3);
+    --pc-blue-tint: light-dark(#dde8f1, #1b3247);
+    /* 상태와 그 옅은 면 */
+    --pc-success: light-dark(#256f58, #8fd1b4);
+    --pc-success-tint: light-dark(#dcece5, #173a2e);
+    --pc-danger: light-dark(#a5443c, #f0a59c);
+    --pc-danger-tint: light-dark(#f5dfdc, #46231f);
+    --pc-warning: light-dark(#6f5210, #edc56a);
+    --pc-warning-tint: light-dark(#f6ecd0, #3a321a);
+    /* 초점과 장식 */
+    --pc-focus: light-dark(#b8431f, #ffb199);
+    --pc-pop: light-dark(#e8795f, #f08e76);
+  }
+
+  /* apricot — 따뜻한 종이. 살구색 면에 자줏빛 갈색 글자, 연보라 파랑이 둘째 목소리다 */
+  [data-palette="apricot"] {
+    /* 면 */
+    --pc-bg: light-dark(#fff6ec, #21161a);
+    --pc-surface: light-dark(#fffdf9, #2d1f24);
+    --pc-soft: light-dark(#ffe8d4, #40292f);
+    --pc-well: light-dark(#fffaf3, #1b1115);
+    /* 글자와 선 */
+    --pc-ink: light-dark(#3b2230, #fff1e4);
+    --pc-muted: light-dark(#6d5260, #dbbfb6);
+    --pc-line: light-dark(#ecd2bf, #5a3d40);
+    --pc-line-strong: light-dark(#8f6d66, #b08f89);
+    --pc-key: light-dark(#7a5a55, #9c7c77);
+    /* 청록: 채움 / 채움 위 글자 / 바탕 위 글자 / 아랫면 / 옅은 면 */
+    --pc-teal: light-dark(#1f7a6c, #86dcc0);
+    --pc-teal-on: light-dark(#fffdf9, #0c2a22);
+    --pc-teal-ink: light-dark(#1b6c5f, #86dcc0);
+    --pc-teal-deep: light-dark(#145247, #55a88e);
+    --pc-teal-tint: light-dark(#d9f0e6, #1f3d36);
+    /* 호박 */
+    --pc-amber: light-dark(#ffb65c, #ffb65c);
+    --pc-amber-on: light-dark(#40230a, #40230a);
+    --pc-amber-ink: light-dark(#8a4a00, #ffbf70);
+    --pc-amber-deep: light-dark(#b96a12, #c9822e);
+    --pc-amber-tint: light-dark(#ffe9c7, #4a3016);
+    /* 파랑 */
+    --pc-blue: light-dark(#3f6fc4, #a3bdff);
+    --pc-blue-on: light-dark(#fffdf9, #101f47);
+    --pc-blue-ink: light-dark(#345fae, #a9c0ff);
+    --pc-blue-deep: light-dark(#2a4d90, #6f8cd6);
+    --pc-blue-tint: light-dark(#e2eafb, #2a2f52);
+    /* 상태와 그 옅은 면 */
+    --pc-success: light-dark(#226c4c, #8fdcb0);
+    --pc-success-tint: light-dark(#ddf2e4, #1f3d2d);
+    --pc-danger: light-dark(#b93a45, #ffa3a0);
+    --pc-danger-tint: light-dark(#ffe0df, #4f2227);
+    --pc-warning: light-dark(#8a4a00, #ffbf70);
+    --pc-warning-tint: light-dark(#ffe9c7, #4a3016);
+    /* 초점과 장식 */
+    --pc-focus: light-dark(#3558d6, #a9bbff);
+    --pc-pop: light-dark(#7f96ff, #a9bbff);
+  }
+}
+
+/* light-dark()를 모르는 브라우저. 0.1과 같은 방식으로 0.1의 색만 준다.
+ * 테마는 html에서만 바뀌고 data-palette는 듣지 않는다 */
+@supports not (color: light-dark(#000, #fff)) {
+  :root {
+    color-scheme: light;
+    --pc-bg: #f5f4eb;
+    --pc-surface: #fffdf5;
+    --pc-soft: #eaf0e5;
+    --pc-well: #faf8ee;
+    --pc-ink: #203536;
+    --pc-muted: #506261;
+    --pc-line: #c7cec1;
+    --pc-line-strong: #73847f;
+    --pc-key: #5d6e69;
+    --pc-teal: #075e57;
+    --pc-teal-on: #fffdf5;
+    --pc-teal-ink: #075e57;
+    --pc-teal-deep: #04433e;
+    --pc-teal-tint: #d8ebe3;
+    --pc-amber: #ffd36c;
+    --pc-amber-on: #342916;
+    --pc-amber-ink: #7a5200;
+    --pc-amber-deep: #b0801a;
+    --pc-amber-tint: #fbeec4;
+    --pc-blue: #2a73a4;
+    --pc-blue-on: #fffdf5;
+    --pc-blue-ink: #215f8a;
+    --pc-blue-deep: #1c5279;
+    --pc-blue-tint: #dce9f1;
+    --pc-success: #277969;
+    --pc-success-tint: #e9f5ee;
+    --pc-danger: #ae4638;
+    --pc-danger-tint: #fcece8;
+    --pc-warning: #7a5200;
+    --pc-warning-tint: #fbeec4;
+    --pc-focus: #2a73a4;
+    --pc-pop: #e48971;
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --pc-bg: #122125;
+    --pc-surface: #192e32;
+    --pc-soft: #293f3d;
+    --pc-well: #0e1b1e;
+    --pc-ink: #f6f4df;
+    --pc-muted: #bbcdc4;
+    --pc-line: #4b625f;
+    --pc-line-strong: #86a19a;
+    --pc-key: #6f8a84;
+    --pc-teal: #a3e0c8;
+    --pc-teal-on: #10282a;
+    --pc-teal-ink: #a3e0c8;
+    --pc-teal-deep: #6fb39a;
+    --pc-teal-tint: #1f403c;
+    --pc-amber: #ffd36c;
+    --pc-amber-on: #342916;
+    --pc-amber-ink: #ffd36c;
+    --pc-amber-deep: #c79a2e;
+    --pc-amber-tint: #3d361c;
+    --pc-blue: #8fc4ea;
+    --pc-blue-on: #0f2233;
+    --pc-blue-ink: #8fc4ea;
+    --pc-blue-deep: #5f96bf;
+    --pc-blue-tint: #1e3a4a;
+    --pc-success: #9edbc0;
+    --pc-success-tint: #1c3f38;
+    --pc-danger: #ffad96;
+    --pc-danger-tint: #4a2a25;
+    --pc-warning: #ffd36c;
+    --pc-warning-tint: #3d361c;
+    --pc-focus: #ffe49c;
+    --pc-pop: #f0a08a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+      color-scheme: dark;
+      --pc-bg: #122125;
+      --pc-surface: #192e32;
+      --pc-soft: #293f3d;
+      --pc-well: #0e1b1e;
+      --pc-ink: #f6f4df;
+      --pc-muted: #bbcdc4;
+      --pc-line: #4b625f;
+      --pc-line-strong: #86a19a;
+      --pc-key: #6f8a84;
+      --pc-teal: #a3e0c8;
+      --pc-teal-on: #10282a;
+      --pc-teal-ink: #a3e0c8;
+      --pc-teal-deep: #6fb39a;
+      --pc-teal-tint: #1f403c;
+      --pc-amber: #ffd36c;
+      --pc-amber-on: #342916;
+      --pc-amber-ink: #ffd36c;
+      --pc-amber-deep: #c79a2e;
+      --pc-amber-tint: #3d361c;
+      --pc-blue: #8fc4ea;
+      --pc-blue-on: #0f2233;
+      --pc-blue-ink: #8fc4ea;
+      --pc-blue-deep: #5f96bf;
+      --pc-blue-tint: #1e3a4a;
+      --pc-success: #9edbc0;
+      --pc-success-tint: #1c3f38;
+      --pc-danger: #ffad96;
+      --pc-danger-tint: #4a2a25;
+      --pc-warning: #ffd36c;
+      --pc-warning-tint: #3d361c;
+      --pc-focus: #ffe49c;
+      --pc-pop: #f0a08a;
+    }
+  }
+}
+
+:root {
+  /* 서체 */
+  --pc-font: "PC Sans", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --pc-display: "PC Pixel", "Galmuri11", "DungGeunMo", ui-monospace, monospace;
+  --pc-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* 본문 크기 */
+  --pc-text-xs: 12px;
+  --pc-text-sm: 14px;
+  --pc-text-md: 16px;
+  --pc-text-lg: 20px;
+  --pc-text-xl: 28px;
+  /* 픽셀 서체는 11px 격자의 배수에서만 칸이 맞는다 */
+  --pc-display-sm: 22px;
+  --pc-display-md: 33px;
+  --pc-display-lg: 44px;
+  --pc-display-xl: 66px;
+
+  /* 여백. 4px 격자 */
+  --pc-space-1: 4px;
+  --pc-space-2: 8px;
+  --pc-space-3: 12px;
+  --pc-space-4: 16px;
+  --pc-space-5: 24px;
+  --pc-space-6: 36px;
+  --pc-space-7: 52px;
+  --pc-space-8: 72px;
+
+  /* 조작부 */
+  --pc-control: 44px;
+  --pc-measure: 68ch;
+
+  /* 움직임. 캐릭터 프레임의 시간은 manifest.json이 정하고, 여기는 UI 전환의 시간이다 */
+  --pc-time-press: 80ms;   /* 누름, 켜고 끔 */
+  --pc-time-fast: 120ms;   /* 색과 테의 변화 */
+  --pc-time-frame: 180ms;  /* 걷기 한 장. 캐릭터를 담은 상자를 옮길 때의 단위 */
+  --pc-time-base: 240ms;   /* 패널, 막대, 숫자 */
+  --pc-time-scene: 600ms;  /* 화면과 배경의 이동 */
+  --pc-ease-step: steps(4, end);              /* 네 칸에 끊어 움직인다 */
+  --pc-ease-step-fine: steps(8, end);         /* 긴 거리 */
+  --pc-ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --pc-ease: var(--pc-ease-out);              /* 강도에 따라 바뀐다 */
+
+  /* 기본 강도 */
+  --pc-edge: 1px;
+  --pc-drop: 0px;
+  --pc-raise: 2px;
+  --pc-radius: 2px;
+  --pc-heading: var(--pc-font);
+  --pc-heading-weight: 760;
+  --pc-heading-tracking: -0.02em;
+}
+
+/* 액센트. 팔레트를 건 요소에서는 청록으로 다시 시작한다 */
+:root,
+[data-palette] {
+  --pc-accent: var(--pc-teal);
+  --pc-on-accent: var(--pc-teal-on);
+  --pc-accent-ink: var(--pc-teal-ink);
+  --pc-accent-deep: var(--pc-teal-deep);
+  --pc-accent-tint: var(--pc-teal-tint);
+}
+[data-accent="teal"] {
+  --pc-accent: var(--pc-teal);
+  --pc-on-accent: var(--pc-teal-on);
+  --pc-accent-ink: var(--pc-teal-ink);
+  --pc-accent-deep: var(--pc-teal-deep);
+  --pc-accent-tint: var(--pc-teal-tint);
+}
+[data-accent="amber"] {
+  --pc-accent: var(--pc-amber);
+  --pc-on-accent: var(--pc-amber-on);
+  --pc-accent-ink: var(--pc-amber-ink);
+  --pc-accent-deep: var(--pc-amber-deep);
+  --pc-accent-tint: var(--pc-amber-tint);
+}
+[data-accent="blue"] {
+  --pc-accent: var(--pc-blue);
+  --pc-on-accent: var(--pc-blue-on);
+  --pc-accent-ink: var(--pc-blue-ink);
+  --pc-accent-deep: var(--pc-blue-deep);
+  --pc-accent-tint: var(--pc-blue-tint);
+}
+
+/* 강도. quiet는 업무 화면, expressive는 소개와 빈 화면.
+ * --pc-drop은 면의 그림자 길이, --pc-raise는 누르는 키의 아랫면 두께다 */
+[data-pixel="quiet"] {
+  --pc-edge: 1px;
+  --pc-drop: 0px;
+  --pc-raise: 2px;
+  --pc-radius: 2px;
+  --pc-heading: var(--pc-font);
+  --pc-heading-weight: 760;
+  --pc-heading-tracking: -0.02em;
+  --pc-ease: var(--pc-ease-out);
+}
+[data-pixel="expressive"] {
+  --pc-edge: 2px;
+  --pc-drop: 3px;
+  --pc-raise: 4px;
+  --pc-radius: 0px;
+  --pc-heading: var(--pc-display);
+  --pc-heading-weight: 700;
+  --pc-heading-tracking: -0.035em;
+  --pc-ease: var(--pc-ease-step);
+}
+
+/* 움직임 줄이기. 토큰으로 시간을 쓰는 전환은 따로 손대지 않아도 멈춘다 */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --pc-time-press: 1ms;
+    --pc-time-fast: 1ms;
+    --pc-time-frame: 1ms;
+    --pc-time-base: 1ms;
+    --pc-time-scene: 1ms;
+  }
+}

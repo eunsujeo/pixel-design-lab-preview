@@ -1,0 +1,61 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--pc-bg); color: var(--pc-ink); font-family: var(--pc-font); line-height: 1.5; }
+.wrap { width: min(1280px, 100% - 2 * var(--pc-space-6)); margin-inline: auto; }
+.masthead { background: var(--pc-surface); border-bottom: 1px solid var(--pc-line); }
+.masthead-inner, .brand, .page-heading, .proof-header, .proof-print figcaption, .actions, .dialog-actions { display: flex; align-items: center; }
+.masthead-inner, .page-heading, .proof-header, .proof-print figcaption { justify-content: space-between; gap: var(--pc-space-4); }
+.masthead-inner { min-height: 65px; }
+.brand { font-family: var(--pc-heading); font-size: var(--pc-display-sm); gap: var(--pc-space-2); }
+.brand svg { width: 24px; height: 24px; }
+.page-heading { align-items: baseline; padding-block: var(--pc-space-6) var(--pc-space-5); }
+h1, h2, h3, p, figure, dl, dd { margin: 0; }
+h1, h2, h3 { font-family: var(--pc-heading); }
+h1 { font-size: var(--pc-display-lg); line-height: 1.25; }
+h2 { font-size: var(--pc-text-xl); line-height: 1.25; }
+h3 { font-size: var(--pc-text-md); }
+#summary, #proof-id, #revision-context, .specs dt, .proof-print figcaption, .specs dd { font-variant-numeric: tabular-nums; }
+#summary, #proof-id, #revision-context, .specs dt, .proof-print figcaption { color: var(--pc-muted); }
+.workspace { display: grid; grid-template-columns: minmax(260px, .8fr) minmax(0, 2.55fr); gap: var(--pc-space-5); align-items: start; padding-bottom: var(--pc-space-7); }
+aside, .ticket, .queue-body { display: grid; gap: var(--pc-space-4); }
+.queue-body, #distribution { padding: var(--pc-space-3); }
+.filters { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(95px, 1fr); gap: var(--pc-space-2); }
+.filters label, #match-count, .proof-print figcaption, #proof-id, .specs, .list-meta { font-size: var(--pc-text-sm); }
+#proof-list { display: grid; gap: var(--pc-space-2); margin: 0; padding: 0; list-style: none; }
+.proof-pick { width: 100%; display: grid; grid-template-columns: 40px 1fr; justify-items: start; align-content: center; text-align: start; padding-block: var(--pc-space-3); }
+.mini-print { width: 40px; height: 28px; object-fit: cover; }
+.list-label { display: grid; gap: var(--pc-space-1); }
+.list-meta { font-weight: 400; }
+.detail { min-width: 0; }
+.proof-header { align-items: flex-start; padding-bottom: var(--pc-space-4); margin-bottom: var(--pc-space-5); border-bottom: 1px solid var(--pc-line); }
+#proof-id { margin-bottom: var(--pc-space-1); font-family: var(--pc-mono); }
+.proof-body { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(220px, .9fr); gap: var(--pc-space-5); align-items: start; }
+.proof-print { background: var(--pc-soft); padding: var(--pc-space-5); }
+#proof-sheet { width: 100%; height: auto; display: block; }
+.proof-print figcaption { margin-top: var(--pc-space-3); gap: var(--pc-space-1); font-family: var(--pc-mono); }
+.ticket { align-content: start; gap: var(--pc-space-3); }
+.specs { display: grid; grid-template-columns: auto 1fr; gap: var(--pc-space-2) var(--pc-space-4); }
+#inks { display: flex; flex-wrap: wrap; gap: var(--pc-space-2); }
+.swatch-label { display: inline-flex; align-items: center; gap: var(--pc-space-1); }
+.swatch { width: 13px; height: 13px; border: 1px solid var(--pc-line-strong); background: var(--ink); }
+.note { padding-top: var(--pc-space-3); border-top: 1px solid var(--pc-line); }
+.note p, #feedback-block p { margin-top: var(--pc-space-1); overflow-wrap: anywhere; }
+.actions, .dialog-actions { gap: var(--pc-space-2); flex-wrap: wrap; }
+.actions > button { flex: 1 1 auto; }
+.pc-dialog form { display: grid; gap: var(--pc-space-4); }
+.dialog-actions { justify-content: flex-end; }
+@media (max-width: 1030px) {
+  .proof-body { grid-template-columns: minmax(0, 1fr); }
+  .proof-print { max-width: 560px; }
+}
+@media (max-width: 720px) {
+  .wrap { width: calc(100% - 2 * var(--pc-space-4)); }
+  .page-heading { display: grid; gap: var(--pc-space-1); padding-block: var(--pc-space-5) var(--pc-space-4); }
+  h1 { font-size: var(--pc-display-md); }
+  .workspace { grid-template-columns: minmax(0, 1fr); gap: var(--pc-space-3); }
+  aside { gap: var(--pc-space-2); }
+  .proof-header { margin-bottom: var(--pc-space-3); }
+  .proof-body { gap: var(--pc-space-4); }
+  .proof-print { padding: var(--pc-space-3); }
+  .brand { font-size: var(--pc-text-lg); }
+}

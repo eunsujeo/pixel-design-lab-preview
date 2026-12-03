@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko" data-theme="light" data-pixel="expressive">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>주간 보고서 견본</title><link rel="stylesheet" href="./compare.css">
+  <script type="module" src="./compare-specimen.js"></script>
+</head>
+<body class="specimen"><main id="sheet" class="pc-panel">
+  <div class="title-row"><h1>주간 보고서</h1><span class="pc-badge" data-tone="neutral" id="status">초안</span></div>
+  <div class="pc-tabs" data-pc-tabs>
+    <div class="pc-tablist" role="tablist" aria-label="보고서">
+      <button class="pc-tab" role="tab" id="edit" aria-controls="fields" aria-selected="true">편집</button>
+      <button class="pc-tab" role="tab" id="summary" aria-controls="readout" aria-selected="false" tabindex="-1">요약</button>
+    </div>
+    <div id="fields" class="pc-tabpanel" role="tabpanel" aria-labelledby="edit">
+      <label class="pc-field">제목<input class="pc-input" id="name" value="주간 운영 보고서" required maxlength="60"></label>
+      <label class="pc-field">발행 주기<select class="pc-select" id="period"><option>매주 금요일</option><option>매주 월요일</option></select></label>
+      <label class="pc-check"><input type="checkbox" id="attach" checked>원본 데이터 첨부</label>
+      <label class="pc-switch"><input type="checkbox" role="switch" id="notify">발행 알림</label>
+    </div>
+    <div id="readout" class="pc-tabpanel" role="tabpanel" aria-labelledby="summary" hidden><strong id="summary-title"></strong><p id="summary-details"></p></div>
+  </div>
+  <div class="progress-row"><label for="progress">발행 준비</label><output id="percent">75%</output></div>
+  <progress class="pc-progress" id="progress" value="75" max="100">75%</progress>
+  <div class="actions"><button type="button" class="pc-button" data-variant="primary" id="publish" data-pc-open="confirmation">발행 검토</button>
+    <span class="pc-tooltip"><button type="button" class="pc-icon-button" id="help" aria-label="발행 도움말" aria-describedby="tip">?</button><span id="tip" class="pc-tooltip-text" role="tooltip">제목과 발행 주기를 확인한 뒤 발행하세요.</span></span>
+  </div>
+  <dialog class="pc-dialog" id="confirmation" aria-labelledby="dialog-title"><form method="dialog"><h2 id="dialog-title">보고서를 발행할까요?</h2><p id="dialog-name"></p><div class="actions"><button class="pc-button" value="cancel">취소</button><button class="pc-button" data-variant="primary" value="publish">발행</button></div></form></dialog>
+</main></body></html>

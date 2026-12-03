@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko" data-palette="apricot" data-theme="light" data-accent="teal" data-pixel="quiet">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5e9cf">
+  <title>교정실 · 겹 인쇄공방</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./vendor/pixel-commons/pixel-commons.css">
+  <link rel="stylesheet" href="./studio.css">
+  <script type="module" src="./desk.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <strong class="brand" data-pixel="expressive"><span data-icon="copy"></span>겹 인쇄공방</strong>
+      <label class="pc-switch"><input type="checkbox" role="switch" id="dark-mode">어두운 화면</label>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="page-heading" data-pixel="expressive">
+      <h1>인쇄 교정실</h1>
+      <p id="summary" aria-live="polite"></p>
+    </div>
+    <div class="workspace">
+      <aside aria-label="교정 대기열">
+        <details class="pc-accordion" id="queue" open>
+          <summary>교정지 목록 <span id="match-count"></span></summary>
+          <div class="queue-body">
+            <div class="filters">
+              <div class="pc-field"><label for="find">검색</label><input class="pc-input" type="search" id="find" placeholder="제목, 팀, 번호"></div>
+              <div class="pc-field"><label for="status">상태</label><select class="pc-select" id="status">
+                <option value="all">전체</option><option value="waiting">승인 대기</option>
+                <option value="revision">수정 요청</option><option value="approved">승인 완료</option>
+              </select></div>
+            </div>
+            <ul id="proof-list" aria-label="교정지 선택"></ul>
+            <div class="pc-empty" id="empty" hidden>
+              <strong>일치하는 교정지가 없습니다</strong><p>검색어와 상태를 바꿔 보세요.</p>
+              <button class="pc-button" id="reset">필터 초기화</button>
+            </div>
+          </div>
+        </details>
+        <details class="pc-accordion totals"><summary>상태별 수량</summary><div id="distribution"></div></details>
+      </aside>
+      <section class="pc-panel detail" id="detail" aria-labelledby="proof-title" hidden>
+        <div class="proof-header">
+          <div><p id="proof-id"></p><h2 id="proof-title" tabindex="-1"></h2></div>
+          <span id="proof-status" class="pc-badge"></span>
+        </div>
+        <div class="proof-body">
+          <figure class="proof-print">
+            <canvas id="proof-sheet" width="560" height="396" role="img"></canvas>
+            <figcaption><span id="plate-code"></span><span id="plate-format"></span></figcaption>
+          </figure>
+          <div class="ticket">
+            <h3>인쇄 사양</h3>
+            <dl class="specs">
+              <dt>의뢰 팀</dt><dd id="maker"></dd><dt>규격</dt><dd id="format"></dd>
+              <dt>부수</dt><dd id="edition"></dd><dt>납기</dt><dd id="due"></dd>
+              <dt>용지</dt><dd id="paper"></dd><dt>잉크</dt><dd id="inks"></dd>
+            </dl>
+            <div class="note"><h3>작업자 메모</h3><p id="memo"></p></div>
+            <div id="feedback-block" class="pc-alert" data-tone="warning" hidden><strong>수정 의견</strong><p id="saved-feedback"></p></div>
+            <div class="actions" id="decision-actions">
+              <button class="pc-button" data-variant="primary" id="approve"><span data-icon="tick"></span>인쇄 승인</button>
+              <button class="pc-button" data-pc-open="revision-dialog" id="request"><span data-icon="comment"></span>수정 요청</button>
+            </div>
+            <button class="pc-button" id="reopen" hidden><span data-icon="reload"></span>다시 검토</button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <dialog id="revision-dialog" class="pc-dialog" aria-labelledby="dialog-title">
+      <form id="revision-form" novalidate>
+        <h2 id="dialog-title">수정 요청</h2>
+        <p id="revision-context"></p>
+        <div class="pc-field"><label for="feedback">작업자에게 남길 의견</label>
+          <textarea id="feedback" class="pc-textarea" required maxlength="300" autofocus></textarea>
+          <p class="pc-help" data-tone="danger" id="error" hidden>수정할 내용을 입력해 주세요.</p>
+        </div>
+        <div class="dialog-actions"><button type="button" class="pc-button" id="cancel">취소</button><button type="submit" class="pc-button" data-variant="primary">요청 저장</button></div>
+      </form>
+    </dialog>
+    <div id="feedback-region" class="pc-toasts" aria-label="처리 알림"></div>
+  </main>
+</body>
+</html>
