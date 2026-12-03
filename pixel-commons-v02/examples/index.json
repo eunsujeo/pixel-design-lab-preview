@@ -8,21 +8,24 @@
       "framework": "DOM ES modules",
       "href": "native.html",
       "kind": "runnable-preview",
-      "verification": "Headless Chromium: chart values, period toggle, theme and accessible status."
+      "browserVerified": true,
+      "verification": "Chromium at 390 and 1440 CSS px, reduced motion: initial chart, keyboard update, theme, exact data table and status."
     },
     {
       "id": "react",
       "framework": "React",
       "href": "ReactChart.jsx",
       "kind": "integration-source",
-      "verification": "Source example; no standalone React build is distributed."
+      "browserVerified": true,
+      "verification": "React 19.2.5 production bundle with @pixel-commons/core 0.2.1: Chromium at 390 and 1440 CSS px, keyboard update, theme, accessible values and unmount. Distributed as JSX source."
     },
     {
       "id": "vue",
       "framework": "Vue 3",
       "href": "VueChart.vue",
       "kind": "integration-source",
-      "verification": "Source example; no standalone Vue build is distributed."
+      "browserVerified": true,
+      "verification": "Vue 3.5.24 SFC production bundle with @pixel-commons/core 0.2.1: Chromium at 390 and 1440 CSS px, keyboard update, theme, accessible values and unmount. Distributed as SFC source."
     }
   ],
   "install": "../install.md"

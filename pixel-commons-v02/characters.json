@@ -3,11 +3,45 @@
   "packageVersion": "0.2.1",
   "runtimeVersion": "0.2.0",
   "id": "pixel-commons-characters",
+  "gameAssets": [],
+  "assetRecordPolicy": {
+    "requiredFields": [
+      "id",
+      "assetKind",
+      "assetRevision",
+      "sizesPx",
+      "states",
+      "license",
+      "requiredScopes"
+    ],
+    "id": "Use a stable, unique ID across the character and game asset lists.",
+    "assetRevision": "Identify the approved artwork revision separately from the package version.",
+    "sizesPx": "List supported native sizes in pixels.",
+    "states": "List supported motion IDs, frame counts and loop behavior. Use an empty array for static artwork.",
+    "license": "Record the terms for this asset and its permitted channel.",
+    "requiredScopes": "List the approval scope keys required by each operation. Register new assets only after that scope and revision have been approved."
+  },
   "characters": [
     {
       "id": "pixel-commons-mascot",
       "name": "대표 캐릭터",
       "assetRevision": "char-04.3",
+      "assetKind": "character",
+      "license": {
+        "id": "LicenseRef-Pixel-Commons-Character-Evaluation",
+        "grant": "designated-project-evaluation",
+        "termsFile": "ASSET_LICENSE.md",
+        "publicRedistribution": false,
+        "publicProductionUse": false
+      },
+      "requiredScopes": {
+        "delivery": [
+          "characterDelivery"
+        ],
+        "use": [
+          "characterUse"
+        ]
+      },
       "package": "@pixel-commons/ui",
       "module": "@pixel-commons/ui/character",
       "scope": "The designated project must be specifically authorized for character delivery and evaluation. Public metadata and preview access confer no asset or production license. @pixel-commons/core contains no mascot.",

@@ -27,6 +27,7 @@
     ]
   },
   "access": {
+    "preflight": "Inspect with read-only commands until grant, root, purpose, expiry and scope match. Do not create directories, initialize an app, install or scaffold during discovery.",
     "discovery": "public",
     "packages": "designated-project-evaluation",
     "grantEnvironment": "PIXEL_COMMONS_GRANT",
