@@ -353,55 +353,70 @@ function route() {
   firstVisit = false;
 }
 
-// 홈의 설치 코드에 복사 단추를 붙인다. 클립보드를 쓸 수 없으면 코드를 선택해 둔다.
-function bindCopy() {
-  for (const pre of document.querySelectorAll('pre.site-code')) {
-    const box = document.createElement('div');
-    box.className = 'site-codebox';
-    pre.replaceWith(box);
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.className = 'site-copy';
-    button.textContent = '복사';
-    button.setAttribute('aria-label', '코드 복사');
-    const notice = document.createElement('span');
-    notice.className = 'site-sr';
-    notice.setAttribute('role', 'status');
-    let timer = 0;
+function bindGettingStarted() {
+  const start = $('start');
+  for (const button of start.querySelectorAll('[data-copy-target]')) {
     button.addEventListener('click', async () => {
-      const code = pre.querySelector('code') || pre;
-      let done = false;
+      const target = $(button.dataset.copyTarget);
+      const text = button.hasAttribute('data-copy-href')
+        ? new URL(target.getAttribute('href'), document.querySelector('link[rel="canonical"]').href).href
+        : target.textContent;
+      const group = button.closest('[data-copy-group]');
+      const status = group.querySelector('[role="status"]');
+      group.querySelector('.site-manual-copy')?.remove();
       try {
-        await navigator.clipboard.writeText(code.textContent);
-        done = true;
+        await navigator.clipboard.writeText(text);
+        status.textContent = button.textContent + ' 완료';
       } catch {
-        const range = document.createRange();
-        range.selectNodeContents(code);
-        const selection = getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
+        const field = document.createElement('textarea');
+        field.className = 'site-manual-copy';
+        field.setAttribute('aria-label', button.textContent + '용 텍스트');
+        field.readOnly = true;
+        field.value = text;
+        group.append(field);
+        field.focus();
+        field.select();
+        status.textContent = '복사할 내용을 선택했습니다. 기기의 복사 단축키나 선택 메뉴를 사용하세요.';
       }
-      button.textContent = done ? '복사됨' : '선택됨';
-      button.toggleAttribute('data-done', done);
-      notice.textContent = done ? '코드를 복사했습니다.' : '코드를 선택했습니다. 복사 단축키를 누르세요.';
-      clearTimeout(timer);
-      timer = setTimeout(() => {
-        button.textContent = '복사';
-        button.toggleAttribute('data-done', false);
-        notice.textContent = '';
-      }, 2000);
     });
-    const head = document.createElement('div');
-    head.className = 'site-codehead';
-    const kind = document.createElement('span');
-    kind.textContent = pre.dataset.kind || '코드';
-    head.append(kind, button);
-    box.append(head, pre, notice);
+  }
+
+  const samples = start.querySelectorAll('[data-sample]');
+  const reader = $('sample-reader');
+  let request;
+  for (const button of samples) {
+    button.addEventListener('click', async () => {
+      const open = button.getAttribute('aria-expanded') !== 'true';
+      request?.abort();
+      for (const option of samples) option.setAttribute('aria-expanded', String(open && option === button));
+      reader.hidden = !open;
+      $('sample-content').hidden = true;
+      $('sample-content').querySelector('.site-manual-copy')?.remove();
+      $('sample-content').querySelector('[role="status"]').textContent = '';
+      if (!open) return;
+
+      const controller = new AbortController();
+      request = controller;
+      const label = button.textContent;
+      $('sample-status').textContent = label + ' 예제를 불러오는 중입니다.';
+      try {
+        const response = await fetch(button.dataset.sample, { signal: controller.signal });
+        if (!response.ok) throw new Error('Example unavailable');
+        const code = await response.text();
+        if (controller.signal.aborted) return;
+        $('sample-code').textContent = code;
+        $('sample-title').textContent = label + ' · ' + button.dataset.sample.split('/').pop();
+        $('sample-content').hidden = false;
+        $('sample-status').textContent = label + ' 예제를 열었습니다.';
+      } catch {
+        if (!controller.signal.aborted) $('sample-status').textContent = '예제를 불러오지 못했습니다. 예제 이름을 닫았다 다시 열어 주세요.';
+      }
+    });
   }
 }
 
 buildRail();
-bindCopy();
+bindGettingStarted();
 buildMap();
 bindDials();
 window.addEventListener('hashchange', route);

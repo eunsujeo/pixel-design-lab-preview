@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="description" content="픽셀 서체, 색, 부품, 아이콘, 캐릭터, 차트를 한 묶음으로 쓰는 디자인 시스템 Pixel Commons 0.2의 문서.">
+  <link rel="canonical" href="https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/">
+  <link rel="alternate" type="text/plain" title="Pixel Commons AI 문서 색인" href="./llms.txt">
+  <link rel="describedby" type="application/json" title="Pixel Commons 문서 목록" href="./manifest.json">
   <title>Pixel Commons 0.2 · 픽셀 디자인 시스템</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Cpath fill='%232f6fed' d='M6 0h4v2H6zM4 2h8v2H4zM2 4h4v2H2zM10 4h4v2h-4zM0 6h4v4H0zM6 6h4v4H6zM12 6h4v4h-4zM2 10h4v2H2zM10 10h4v2h-4zM4 12h8v2H4zM6 14h4v2H6z'/%3E%3C/svg%3E">
   <script>
@@ -63,8 +66,8 @@
         <h1 id="hero-title" lang="en" tabindex="-1">Pixel<br>Commons</h1>
         <p class="site-hero-lead">픽셀 서체, 색, 부품, 캐릭터, 차트를<br>한 묶음으로 쓰는 디자인 시스템.</p>
         <div class="site-actions">
-          <a class="site-button" data-variant="primary" href="#components">부품 써 보기 <span data-icon="arrow" aria-hidden="true"></span></a>
-          <a class="site-button" href="#start">이용 안내</a>
+          <a class="site-button" data-variant="primary" href="#start">AI로 시작하기 <span data-icon="arrow" aria-hidden="true"></span></a>
+          <a class="site-button" href="#components">부품 써 보기</a>
         </div>
       </div>
       <div class="site-ground">
@@ -80,6 +83,51 @@
 
   <main id="main" tabindex="-1">
     <div id="home-view" class="site-home">
+      <section class="site-wrap site-band site-band-first site-start" id="start" aria-labelledby="home-start" tabindex="-1">
+        <header class="site-band-head">
+          <h2 id="home-start">AI로 시작하기</h2>
+          <p>만들고 싶은 화면을 한 문장으로 적고, Pixel Commons 주소와 함께 Codex나 Claude에 보내세요.</p>
+        </header>
+        <div class="site-start-grid">
+          <div class="site-start-prompt" data-copy-group>
+            <h3>요청 예시</h3>
+            <p id="service-prompt">https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/
+이 주소의 AI 문서를 읽고, Pixel Commons로 주간 매출과 최근 주문을 보는 대시보드를 만들어 줘. 설치하기 전에 내 프로젝트의 평가 허가를 확인해 줘.</p>
+            <div class="site-actions">
+              <button type="button" class="site-button" data-variant="primary" data-copy-target="service-prompt">프롬프트 복사</button>
+              <button type="button" class="site-button" data-copy-target="ai-docs" data-copy-href>AI 문서 URL 복사</button>
+            </div>
+            <p class="site-start-status" role="status"></p>
+          </div>
+          <div class="site-start-docs">
+            <h3>AI가 읽는 문서</h3>
+            <a id="ai-docs" href="./llms.txt" class="site-more">문서 색인 · llms.txt</a>
+            <a href="./manifest.json" class="site-more">버전과 문서 경로 · JSON</a>
+            <a href="./SKILL.md" class="site-more">공개 Skill 안내</a>
+            <p>공개 화면에서 동작을 살펴볼 수 있습니다. 패키지와 전체 Skill은 지정된 평가자에게 개별 제공합니다.</p>
+            <a href="./install.md" class="site-more">승인된 프로젝트의 수동 설치 안내</a>
+          </div>
+        </div>
+        <div class="site-start-examples">
+          <h3>프레임워크별 예제</h3>
+          <p>같은 차트를 연결하는 코드를 확인하고 복사할 수 있습니다.</p>
+          <div class="site-example-choices">
+            <button class="site-button" type="button" data-sample="examples/native.html" aria-expanded="false" aria-controls="sample-reader">Native DOM</button>
+            <button class="site-button" type="button" data-sample="examples/ReactChart.jsx" aria-expanded="false" aria-controls="sample-reader">React</button>
+            <button class="site-button" type="button" data-sample="examples/VueChart.vue" aria-expanded="false" aria-controls="sample-reader">Vue</button>
+          </div>
+          <div id="sample-reader" class="site-sample-reader" hidden>
+            <p id="sample-status" role="status"></p>
+            <div id="sample-content" data-copy-group hidden>
+              <div class="site-sample-head"><strong id="sample-title"></strong><button class="site-button" type="button" data-copy-target="sample-code">예제 코드 복사</button></div>
+              <pre tabindex="0" aria-labelledby="sample-title"><code id="sample-code"></code></pre>
+              <p class="site-start-status" role="status"></p>
+            </div>
+          </div>
+          <noscript><p><a href="./install.md#examples">예제 사용 안내</a></p></noscript>
+        </div>
+      </section>
+
       <section class="site-wrap site-band site-band-first" aria-labelledby="home-new">
         <ul class="site-jump" aria-label="바로 가기">
           <li><a href="compare.html"><span class="site-jump-icon" data-icon="grid" data-icon-size="24" aria-hidden="true"></span><b>0.1과 나란히 보기</b><span>같은 주간 보고서를 두 판에서 함께 조작합니다.</span><i data-icon="arrow" aria-hidden="true"></i></a></li>
@@ -124,34 +172,6 @@
           <p>기초에서 템플릿까지 순서대로 걸어도 되고, 필요한 곳으로 바로 가도 됩니다.</p>
         </header>
         <ol class="site-map" id="map"></ol>
-      </section>
-
-      <section class="site-wrap site-band" id="start" aria-labelledby="home-start" tabindex="-1">
-        <header class="site-band-head">
-          <h2 id="home-start">Preview 이용 안내</h2>
-          <p>공개 화면에서 디자인과 동작을 살펴볼 수 있습니다. 외부 프로젝트 평가는 지정된 프로젝트와 수신자에게 별도로 허가합니다.</p>
-        </header>
-        <ol class="site-steps">
-          <li>
-            <h3>공개 화면 둘러보기</h3>
-            <p>컴포넌트의 상태를 바꾸고 같은 동작을 밝은 화면과 어두운 화면에서 비교해 보세요.</p>
-            <p><a class="site-more" href="#components">컴포넌트 보기</a></p>
-          </li>
-          <li>
-            <h3>외부 평가</h3>
-            <p>패키지·AI Design Skill·소비 예제 소스는 승인받은 평가자에게 개별 전달합니다. 캐릭터와 브랜드 자산의 이용 범위도 평가 허가에 따릅니다.</p>
-            <p><a class="site-more" href="README.md">권리 및 폰트 고지</a></p>
-          </li>
-          <li>
-            <h3>속성 네 개</h3>
-            <p>팔레트를 빼면 0.1의 색입니다. 네 속성 모두 어느 요소에나 걸 수 있습니다.</p>
-            <pre class="site-code" data-kind="HTML"><code>&lt;html data-palette="bloom"
-      data-theme="light"
-      data-pixel="quiet"
-      data-accent="blue"&gt;</code></pre>
-            <p><a class="site-more" href="#colors">색에서 세 분위기 보기</a></p>
-          </li>
-        </ol>
       </section>
 
       <section class="site-wrap site-band" aria-labelledby="home-modes">

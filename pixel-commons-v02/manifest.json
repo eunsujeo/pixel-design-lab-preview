@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "name": "Pixel Commons",
+  "canonicalUrl": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/",
+  "release": "0.2.1",
+  "runtimeBaseline": "0.2.0",
+  "docs": {
+    "llms.txt": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/llms.txt",
+    "manifest.json": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/manifest.json",
+    "install.md": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/install.md",
+    "SKILL.md": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/SKILL.md",
+    "components.json": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/components.json",
+    "characters.json": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/characters.json",
+    "motion.json": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/motion.json",
+    "examples/": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/examples/",
+    "examples/index.json": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/examples/index.json",
+    "llms-full.txt": "https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/llms-full.txt"
+  },
+  "selection": {
+    "default": [
+      "core",
+      "skill"
+    ],
+    "characterRequestedAndLicensed": [
+      "ui",
+      "skill"
+    ]
+  },
+  "access": {
+    "discovery": "public",
+    "packages": "designated-project-evaluation",
+    "grantEnvironment": "PIXEL_COMMONS_GRANT",
+    "automaticPublicGrant": false,
+    "characterDeliveryAndUseRequireExplicitScope": true,
+    "thirdPartyFonts": "SIL OFL 1.1 with original notices"
+  },
+  "artifacts": [
+    {
+      "id": "core",
+      "purpose": "UI, 아이콘, CSS 토큰, 차트",
+      "sha256": "86d448f7bce4aad8af56142c06fddc89677f1e377da73483580c6e23a11357f4",
+      "bytes": 2723371,
+      "downloadUrl": null,
+      "delivery": "project-grant",
+      "license": "designated-evaluation",
+      "includesCharacterAssets": false,
+      "name": "@pixel-commons/core",
+      "version": "0.2.1",
+      "exports": {
+        ".": "./lib/index.js",
+        "./style.css": "./lib/pixel-commons.css",
+        "./tokens.css": "./lib/tokens.css",
+        "./components": "./lib/components.js",
+        "./icons": "./lib/icons.js",
+        "./charts": "./lib/charts.js",
+        "./assets/*": "./lib/assets/*"
+      },
+      "format": "module",
+      "npmLicense": "UNLICENSED",
+      "private": true
+    },
+    {
+      "id": "ui",
+      "purpose": "UI 및 선택형 캐릭터 재생기·원도",
+      "sha256": "a709fa74a32bdd0e698a60be7d766f9a4af3497da0f30c5c62af17f876189f9d",
+      "bytes": 2973580,
+      "downloadUrl": null,
+      "delivery": "project-grant",
+      "license": "designated-evaluation",
+      "includesCharacterAssets": true,
+      "name": "@pixel-commons/ui",
+      "version": "0.2.1",
+      "exports": {
+        ".": "./lib/index.js",
+        "./style.css": "./lib/pixel-commons.css",
+        "./tokens.css": "./lib/tokens.css",
+        "./components": "./lib/components.js",
+        "./icons": "./lib/icons.js",
+        "./charts": "./lib/charts.js",
+        "./character": "./lib/character.js",
+        "./assets/*": "./lib/assets/*"
+      },
+      "format": "module",
+      "npmLicense": "UNLICENSED",
+      "private": true
+    },
+    {
+      "id": "skill",
+      "purpose": "프로젝트 로컬 평가 Skill과 참고 문서",
+      "sha256": "618fbfc9250c1efbb6ba4ced56d6dd0d5fdd9ba4c9d6b625cb18dd41b0a64b29",
+      "bytes": 10185,
+      "downloadUrl": null,
+      "delivery": "project-grant",
+      "license": "designated-evaluation",
+      "includesCharacterAssets": false,
+      "revision": "agent.1",
+      "compatiblePackageVersion": "0.2.1",
+      "entrypoint": "pixel-commons/SKILL.md"
+    }
+  ]
+}

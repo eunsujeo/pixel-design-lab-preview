@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "0.2.1",
+  "runtimeVersion": "0.2.0",
+  "id": "pixel-commons-motion",
+  "tokens": [
+    {
+      "name": "--pc-time-press",
+      "defaultMs": 80
+    },
+    {
+      "name": "--pc-time-fast",
+      "defaultMs": 120
+    },
+    {
+      "name": "--pc-time-frame",
+      "defaultMs": 180
+    },
+    {
+      "name": "--pc-time-base",
+      "defaultMs": 240
+    },
+    {
+      "name": "--pc-time-scene",
+      "defaultMs": 600
+    }
+  ],
+  "easing": [
+    "--pc-ease",
+    "--pc-ease-out",
+    "--pc-ease-step",
+    "--pc-ease-step-fine"
+  ],
+  "reducedMotion": "UI duration tokens use 1ms under prefers-reduced-motion. The default character player shows the poster; charts honor the OS preference.",
+  "characterClips": [
+    {
+      "id": "idle",
+      "durationMs": 4800,
+      "loop": true
+    },
+    {
+      "id": "walking",
+      "durationMs": 720,
+      "loop": true
+    },
+    {
+      "id": "running",
+      "durationMs": 540,
+      "loop": true
+    },
+    {
+      "id": "loading",
+      "durationMs": 1300,
+      "loop": true
+    },
+    {
+      "id": "working",
+      "durationMs": 1700,
+      "loop": true
+    },
+    {
+      "id": "thinking",
+      "durationMs": 2400,
+      "loop": true
+    },
+    {
+      "id": "searching",
+      "durationMs": 1600,
+      "loop": true
+    },
+    {
+      "id": "sleeping",
+      "durationMs": 3200,
+      "loop": true
+    },
+    {
+      "id": "success",
+      "durationMs": 1200,
+      "loop": false
+    },
+    {
+      "id": "error",
+      "durationMs": 900,
+      "loop": false
+    },
+    {
+      "id": "celebration",
+      "durationMs": 1600,
+      "loop": false
+    }
+  ],
+  "turn": {
+    "policy": "Hold a front pose for a beat, then restart the gait at frame 0 when playing and switching between side directions.",
+    "idleMs": 80,
+    "walkingMs": 180,
+    "runningMs": 90
+  },
+  "chart": {
+    "api": [
+      "chart(host, config)",
+      "plot.update(partial)",
+      "plot.destroy()"
+    ],
+    "types": [
+      "counter",
+      "digits",
+      "bar",
+      "line",
+      "area",
+      "donut",
+      "sparkline",
+      "heatmap",
+      "progress",
+      "timeline"
+    ],
+    "options": [
+      "type",
+      "title",
+      "values",
+      "labels",
+      "unit",
+      "max",
+      "columns",
+      "locale",
+      "precision",
+      "format",
+      "pixel",
+      "motion",
+      "compact"
+    ],
+    "values": "Use finite numbers or null. Zero is measured; null is missing. Keep labels and values the same length.",
+    "singleValue": [
+      "counter",
+      "digits",
+      "progress"
+    ],
+    "nonnegative": [
+      "donut"
+    ],
+    "timeline": {
+      "values": [
+        {
+          "label": "검토",
+          "status": "active",
+          "detail": "09:00"
+        }
+      ],
+      "allowedStatus": [
+        "done",
+        "active",
+        "pending",
+        "error"
+      ]
+    },
+    "accessibility": "The chart exposes exact data independently of the animated marks. Use compact mode only with a separate exact-value alternative. Use motion:false for immediate visual updates.",
+    "example": "./examples/native.html",
+    "preview": "./#charts"
+  },
+  "characterCatalog": "./characters.json",
+  "preview": "./#motion"
+}

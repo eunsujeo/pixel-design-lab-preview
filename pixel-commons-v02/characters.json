@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "0.2.1",
+  "runtimeVersion": "0.2.0",
+  "id": "pixel-commons-characters",
+  "characters": [
+    {
+      "id": "pixel-commons-mascot",
+      "name": "대표 캐릭터",
+      "assetRevision": "char-04.3",
+      "package": "@pixel-commons/ui",
+      "module": "@pixel-commons/ui/character",
+      "scope": "The designated project must be specifically authorized for character delivery and evaluation. Public metadata and preview access confer no asset or production license. @pixel-commons/core contains no mascot.",
+      "sizesPx": [
+        32,
+        64
+      ],
+      "defaultSizePx": 64,
+      "direction": {
+        "values": [
+          "native",
+          "front",
+          "left",
+          "right"
+        ],
+        "default": "native",
+        "sideVariants": [
+          "idle",
+          "walking",
+          "running"
+        ],
+        "guidance": "Front idle is frontal. Walking and running retain their native side view with front or native. Other clips keep their authored view. Set direction on the player; do not flip its canvas."
+      },
+      "entry": "await character(canvas, { state, size, direction, autoplay, enabled, outline, theme, signal, onChange })",
+      "defaults": {
+        "state": "idle",
+        "autoplay": true,
+        "enabled": true,
+        "outline": "Explicit boolean, otherwise true when theme is dark."
+      },
+      "player": [
+        "setClip(id, { autoplay = false } = {})",
+        "setDirection(direction = \"native\")",
+        "setSize(size)",
+        "setOutline(boolean)",
+        "setTheme(\"light\" | \"dark\")",
+        "setEnabled(boolean)",
+        "play()",
+        "pause()",
+        "seek(index)",
+        "step(offset)",
+        "destroy()"
+      ],
+      "accessibility": "Offer a persistent text status. Leave decorative canvases aria-hidden. Do not instantiate the player in a project without character approval. Respect reduced motion.",
+      "states": [
+        {
+          "id": "idle",
+          "loop": true,
+          "frameCount": 7
+        },
+        {
+          "id": "walking",
+          "loop": true,
+          "frameCount": 4
+        },
+        {
+          "id": "running",
+          "loop": true,
+          "frameCount": 6
+        },
+        {
+          "id": "loading",
+          "loop": true,
+          "frameCount": 4
+        },
+        {
+          "id": "working",
+          "loop": true,
+          "frameCount": 7
+        },
+        {
+          "id": "thinking",
+          "loop": true,
+          "frameCount": 3
+        },
+        {
+          "id": "searching",
+          "loop": true,
+          "frameCount": 4
+        },
+        {
+          "id": "sleeping",
+          "loop": true,
+          "frameCount": 4
+        },
+        {
+          "id": "success",
+          "loop": false,
+          "frameCount": 4
+        },
+        {
+          "id": "error",
+          "loop": false,
+          "frameCount": 3
+        },
+        {
+          "id": "celebration",
+          "loop": false,
+          "frameCount": 5
+        }
+      ],
+      "motion": "./motion.json",
+      "preview": "./#characters"
+    }
+  ]
+}

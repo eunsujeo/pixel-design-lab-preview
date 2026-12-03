@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "0.2.1",
+  "runtimeVersion": "0.2.0",
+  "id": "pixel-commons-components",
+  "packages": [
+    "@pixel-commons/core",
+    "@pixel-commons/ui"
+  ],
+  "stylesheet": "./style.css",
+  "subpathExports": [
+    "./components",
+    "./icons",
+    "./charts",
+    "./tokens.css"
+  ],
+  "api": [
+    "enhance(root = document) → cleanup()",
+    "setCurrent(nav, link, kind = \"page\")",
+    "setStatus(container, state, message)",
+    "showToast(region, message, options?)",
+    "setInteractionState(group, state, message?)",
+    "icon(name, { size = 16, label } = {})"
+  ],
+  "statePreview": {
+    "wrapper": "[data-pc-interaction]",
+    "states": [
+      "default",
+      "hover",
+      "active",
+      "focus",
+      "disabled",
+      "loading",
+      "error"
+    ],
+    "guidance": "State previews do not move real keyboard focus. Prefer native validation and disabled controls in forms."
+  },
+  "theme": {
+    "data-theme": [
+      "light",
+      "dark"
+    ],
+    "data-pixel": [
+      "quiet",
+      "expressive"
+    ],
+    "data-palette": [
+      "bloom",
+      "slate",
+      "apricot"
+    ],
+    "data-accent": [
+      "teal",
+      "amber",
+      "blue"
+    ]
+  },
+  "components": [
+    {
+      "id": "button",
+      "name": "버튼",
+      "category": "controls",
+      "selector": "button.pc-button",
+      "accessibility": "Name the action. Use a native disabled attribute when unavailable.",
+      "docs": "./?component=button#components"
+    },
+    {
+      "id": "icon-button",
+      "name": "아이콘 버튼",
+      "category": "controls",
+      "selector": "button.pc-icon-button",
+      "accessibility": "Name the button with aria-label and hide decorative icons.",
+      "docs": "./?component=icon-button#components"
+    },
+    {
+      "id": "dropdown",
+      "name": "드롭다운",
+      "category": "controls",
+      "selector": ".pc-dropdown",
+      "accessibility": "Connect [data-pc-menu-button] to its initially hidden menu by ID; use menuitem roles.",
+      "docs": "./?component=dropdown#components"
+    },
+    {
+      "id": "input",
+      "name": "텍스트 입력",
+      "category": "controls",
+      "selector": "input.pc-input",
+      "accessibility": "Provide a label and connect error details via aria-describedby; set aria-invalid.",
+      "docs": "./?component=input#components"
+    },
+    {
+      "id": "textarea",
+      "name": "긴 글 입력",
+      "category": "controls",
+      "selector": "textarea.pc-textarea",
+      "accessibility": "Provide a visible label; use the native required and readonly attributes.",
+      "docs": "./?component=textarea#components"
+    },
+    {
+      "id": "select",
+      "name": "선택 상자",
+      "category": "controls",
+      "selector": "select.pc-select",
+      "accessibility": "Provide a visible label and native options. Read the selection on change.",
+      "docs": "./?component=select#components"
+    },
+    {
+      "id": "checkbox",
+      "name": "체크박스",
+      "category": "controls",
+      "selector": "label.pc-check input[type=checkbox]",
+      "accessibility": "Include the label text. Set input.indeterminate for a mixed value.",
+      "docs": "./?component=checkbox#components"
+    },
+    {
+      "id": "radio",
+      "name": "라디오 그룹",
+      "category": "controls",
+      "selector": "fieldset.pc-radio-group",
+      "accessibility": "Use a legend and same-name input[type=radio] inside label.pc-radio.",
+      "docs": "./?component=radio#components"
+    },
+    {
+      "id": "switch",
+      "name": "스위치",
+      "category": "controls",
+      "selector": "label.pc-switch input[role=switch]",
+      "accessibility": "Use a checkbox and keep the descriptive label consistent across states.",
+      "docs": "./?component=switch#components"
+    },
+    {
+      "id": "sidebar",
+      "name": "사이드바",
+      "category": "structure",
+      "selector": "nav.pc-sidebar",
+      "accessibility": "Name the landmark. Mark the current link with aria-current.",
+      "docs": "./?component=sidebar#components"
+    },
+    {
+      "id": "navigation",
+      "name": "내비게이션",
+      "category": "structure",
+      "selector": "nav.pc-nav",
+      "accessibility": "Give the landmark a purpose and mark the active page.",
+      "docs": "./?component=navigation#components"
+    },
+    {
+      "id": "panel",
+      "name": "패널과 컨테이너 상태",
+      "category": "structure",
+      "selector": "section.pc-panel",
+      "accessibility": "Provide a heading appropriate to the surrounding hierarchy.",
+      "docs": "./?component=panel#components"
+    },
+    {
+      "id": "table",
+      "name": "표",
+      "category": "structure",
+      "selector": "table.pc-table",
+      "accessibility": "Use a caption and scoped headers. Give a scrolling .pc-table-wrap an accessible name.",
+      "docs": "./?component=table#components"
+    },
+    {
+      "id": "tabs",
+      "name": "탭",
+      "category": "structure",
+      "selector": ".pc-tabs[data-pc-tabs]",
+      "accessibility": "Link tab IDs and panel IDs; use aria-selected, roving tabindex and hidden panels.",
+      "docs": "./?component=tabs#components"
+    },
+    {
+      "id": "accordion",
+      "name": "아코디언",
+      "category": "structure",
+      "selector": "details.pc-accordion",
+      "accessibility": "Give each summary a unique label; keep native disclosure behavior.",
+      "docs": "./?component=accordion#components"
+    },
+    {
+      "id": "dialog",
+      "name": "대화상자",
+      "category": "structure",
+      "selector": "dialog.pc-dialog",
+      "accessibility": "Provide aria-labelledby and a corresponding data-pc-open trigger and close action.",
+      "docs": "./?component=dialog#components"
+    },
+    {
+      "id": "pagination",
+      "name": "페이지 탐색",
+      "category": "structure",
+      "selector": "nav.pc-pagination",
+      "accessibility": "Name the landmark and mark the current page with aria-current=\"page\".",
+      "docs": "./?component=pagination#components"
+    },
+    {
+      "id": "empty-state",
+      "name": "빈 상태",
+      "category": "feedback",
+      "selector": ".pc-empty",
+      "accessibility": "Give a meaningful heading, explain the empty result and provide a recovery action.",
+      "docs": "./?component=empty-state#components"
+    },
+    {
+      "id": "badge",
+      "name": "배지",
+      "category": "feedback",
+      "selector": ".pc-badge",
+      "accessibility": "Include the status as text; do not use color alone.",
+      "docs": "./?component=badge#components"
+    },
+    {
+      "id": "tooltip",
+      "name": "툴팁",
+      "category": "feedback",
+      "selector": ".pc-tooltip",
+      "accessibility": "Make the trigger focusable and connect aria-describedby to the tooltip ID.",
+      "docs": "./?component=tooltip#components"
+    },
+    {
+      "id": "toast",
+      "name": "토스트",
+      "category": "feedback",
+      "selector": ".pc-toasts",
+      "accessibility": "Give the region a label and send concise messages using showToast().",
+      "docs": "./?component=toast#components"
+    },
+    {
+      "id": "alert",
+      "name": "인라인 알림",
+      "category": "feedback",
+      "selector": ".pc-alert",
+      "accessibility": "Use role=\"alert\" for an urgent update. Include a recovery action when appropriate.",
+      "docs": "./?component=alert#components"
+    },
+    {
+      "id": "progress",
+      "name": "진행 표시",
+      "category": "feedback",
+      "selector": "progress.pc-progress",
+      "accessibility": "Provide a label and max. Omit value for indeterminate progress.",
+      "docs": "./?component=progress#components"
+    },
+    {
+      "id": "skeleton",
+      "name": "스켈레톤",
+      "category": "feedback",
+      "selector": ".pc-skeleton",
+      "accessibility": "Hide decorative placeholders from assistive technology and offer a text loading status.",
+      "docs": "./?component=skeleton#components"
+    }
+  ],
+  "iconNames": [
+    "sun",
+    "moon",
+    "arrow",
+    "sample",
+    "wallet",
+    "pulse",
+    "shelf",
+    "reload",
+    "info",
+    "tick",
+    "error",
+    "loading",
+    "search",
+    "box",
+    "deposit",
+    "chip",
+    "paper",
+    "bell",
+    "heart",
+    "bookmark",
+    "menu",
+    "close",
+    "chevron",
+    "copy",
+    "grid",
+    "clock",
+    "person",
+    "comment",
+    "folder"
+  ],
+  "charts": "./motion.json",
+  "examples": "./examples/index.json",
+  "install": "./install.md"
+}

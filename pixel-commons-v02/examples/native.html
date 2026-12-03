@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko" data-palette="slate" data-theme="light" data-pixel="quiet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>주간 처리량 · Pixel Commons 예제</title>
+<link rel="stylesheet" href="../lib/pixel-commons.css">
+<style>
+  body { background: var(--pc-bg); color: var(--pc-ink); font-family: var(--pc-font); margin: 0; }
+  main { max-width: 44rem; margin: auto; padding: var(--pc-space-4); }
+  h1 { font-family: var(--pc-heading); }
+  .actions { display: flex; flex-wrap: wrap; gap: var(--pc-space-2); }
+</style>
+<main>
+  <nav aria-label="예제"><a href="./">구현 예제</a></nav>
+  <h1>주간 처리량</h1>
+  <p>월·화·수의 관측값을 비교한다. 0건은 관측된 값이고 빈 구간은 미수집이다.</p>
+  <div class="actions">
+    <button type="button" class="pc-button" data-variant="primary" id="period">다음 주 보기</button>
+    <button type="button" class="pc-button" id="theme" aria-pressed="false">어두운 테마</button>
+  </div>
+  <section aria-label="기간별 처리량"><div id="volume"></div></section>
+  <p id="summary" role="status"></p>
+</main>
+<script type="module">
+  import { chart } from '../lib/charts.js';
+  import { enhance } from '../lib/components.js';
+
+  const weeks = [[12, null, 0], [4, 0, 9]];
+  const labels = ['월', '화', '수'];
+  const dispose = enhance(document.querySelector('main'));
+  const graph = chart(document.querySelector('#volume'), {
+    type: 'bar', title: '주간 처리량', unit: '건', labels, values: weeks[0]
+  });
+  const period = document.querySelector('#period');
+  const theme = document.querySelector('#theme');
+  let week = 0;
+
+  function showWeek() {
+    const values = weeks[week].map((v, i) => labels[i] + ' ' + (v === null ? '미수집' : v + '건'));
+    document.querySelector('#summary').textContent = (week + 1) + '주차 · ' + values.join(', ');
+    period.textContent = week === 0 ? '다음 주 보기' : '첫 주 보기';
+  }
+  period.addEventListener('click', () => {
+    week = 1 - week;
+    graph.update({ values: weeks[week] });
+    showWeek();
+  });
+  theme.addEventListener('click', () => {
+    const dark = document.documentElement.dataset.theme !== 'dark';
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    theme.setAttribute('aria-pressed', String(dark));
+  });
+  showWeek();
+  window.addEventListener('pagehide', event => {
+    if (!event.persisted) { graph.destroy(); dispose(); }
+  });
+</script>
+</html>

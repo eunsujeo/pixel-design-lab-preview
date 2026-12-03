@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "0.2.1",
+  "runtimeVersion": "0.2.0",
+  "examples": [
+    {
+      "id": "native",
+      "framework": "DOM ES modules",
+      "href": "native.html",
+      "kind": "runnable-preview",
+      "verification": "Headless Chromium: chart values, period toggle, theme and accessible status."
+    },
+    {
+      "id": "react",
+      "framework": "React",
+      "href": "ReactChart.jsx",
+      "kind": "integration-source",
+      "verification": "Source example; no standalone React build is distributed."
+    },
+    {
+      "id": "vue",
+      "framework": "Vue 3",
+      "href": "VueChart.vue",
+      "kind": "integration-source",
+      "verification": "Source example; no standalone Vue build is distributed."
+    }
+  ],
+  "install": "../install.md"
+}
