@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>데이터 모션 · 픽셀 공방</title>
+    <link rel="stylesheet" href="metrics.css" />
+    <script type="module" src="data-page.js"></script>
+  </head>
+  <body class="dm-page">
+    <a class="dm-skip" href="#records">기록으로 이동</a>
+    <header class="dm-mast">
+      <div class="dm-shell dm-mast-inner">
+        <a href="index.html" class="dm-brand"
+          ><svg viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M2 3h13v2H4v10H2zm4 4h12v11H6zm3 3v5h6v-5z" fill-rule="evenodd" /></svg
+          >픽셀 공방</a
+        >
+        <a href="index.html">쇼케이스</a><a href="motion.html">모션 작업대</a
+        ><button type="button" class="dm-theme" aria-pressed="false">다크 모드</button>
+      </div>
+    </header>
+    <main class="dm-shell" id="records">
+      <div class="dm-intro">
+        <div>
+          <h1>데이터 모션</h1>
+          <p>기간을 바꾸며 숫자의 자리 이동과 그래프 전환을 비교하세요.</p>
+        </div>
+        <svg class="dm-wordmark" viewBox="0 0 95 52" aria-hidden="true" shape-rendering="crispEdges">
+          <path d="" fill="none" stroke="currentColor" stroke-width="3" />
+        </svg>
+      </div>
+      <div class="dm-work-controls">
+        <div class="dm-domains" role="group" aria-label="예시 데이터">
+          <button type="button" data-domain="finance" aria-pressed="true">자산 관리</button
+          ><button type="button" data-domain="monitoring" aria-pressed="false">운영 모니터링</button
+          ><button type="button" data-domain="content" aria-pressed="false">콘텐츠 탐색</button>
+        </div>
+        <button type="button" class="dm-motion" aria-pressed="true">전환 켜짐</button>
+      </div>
+      <div id="data-panel"></div>
+      <footer class="dm-footer">
+        <span>편집 가능한 예시 데이터</span><a href="index.html">통합 쇼케이스로 돌아가기</a>
+      </footer>
+    </main>
+  </body>
+</html>

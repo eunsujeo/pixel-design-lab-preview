@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="픽셀 공방의 대표 캐릭터와 데이터 모션을 자산 관리, 운영 모니터링, 콘텐츠 탐색에 적용하는 쇼케이스.">
+  <title>Pixel Commons · 픽셀 공방</title>
+  <script>
+    try {
+      const choice = localStorage.getItem('char-04.theme');
+      document.documentElement.dataset.theme = choice === 'dark' || (!choice && matchMedia('(prefers-color-scheme:dark)').matches) ? 'dark' : 'light';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="product.css">
+  <link rel="stylesheet" href="metrics.css">
+  <script type="module" src="product.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">서비스 작업대로 이동</a>
+  <header class="mast"><div class="shell mast-inner">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>픽셀 공방</a>
+    <nav aria-label="쇼케이스"><a href="#workspace">서비스 사례</a><a href="data.html">데이터 모션</a><a href="motion.html">모션 작업대 <b aria-hidden="true">↗</b></a></nav>
+    <button id="theme" class="theme" type="button" aria-pressed="false" aria-label="어두운 테마"><i data-icon="sun" aria-hidden="true"></i><span>밝게</span></button>
+  </div></header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div id="panorama" class="panorama" aria-hidden="true"></div>
+      <div class="hero-scene shell">
+        <div class="hero-copy">
+          <h1 id="hero-title" lang="en">Pixel Commons.</h1>
+          <p>하나의 캐릭터, 세 가지 제품.<br>같은 움직임을 서로 다른 서비스에서 써 보세요.</p>
+          <a class="button shine" id="open-motion" href="motion.html">모션 작업대 열기 <i data-icon="arrow" aria-hidden="true"></i></a>
+        </div>
+        <div class="character-ground">
+          <canvas id="hero-actor" width="64" height="64" role="img" aria-label="대표 캐릭터" hidden></canvas>
+          <p id="hero-note" hidden></p>
+        </div>
+      </div>
+    </section>
+    <div class="rail"><div class="rail-inner shell">
+      <fieldset class="actor-choice"><legend>원화 비교</legend>
+        <label><input type="radio" name="edition" value="current" checked><span>대표 원화 <small>03R</small></span></label>
+        <label><input type="radio" name="edition" value="former"><span>이전 원화 <small>02</small></span></label>
+      </fieldset>
+      <label class="clip-choice"><span>무대 동작</span><select id="hero-motion"><option value="idle">대기</option><option value="walking">걷기</option><option value="working">작업</option><option value="success">성공</option></select></label>
+      <div class="pref"><label><input type="checkbox" id="visible" checked>캐릭터 표시</label><label><input type="checkbox" id="outline">외곽선</label></div>
+    </div></div>
+    <section id="workspace" class="workspace shell" aria-labelledby="service-title">
+      <div class="workspace-title"><h2 id="service-title">서비스 작업대</h2><span class="sample-tag"><i data-icon="sample" aria-hidden="true"></i> 샘플 데이터</span></div>
+      <div class="service-tabs" role="tablist" aria-label="서비스 선택">
+        <button type="button" id="tab-finance" data-domain="finance" role="tab" aria-selected="true" aria-controls="service-panel"><i data-icon="wallet" aria-hidden="true"></i>자산 관리</button>
+        <button type="button" id="tab-monitoring" data-domain="monitoring" role="tab" aria-selected="false" aria-controls="service-panel" tabindex="-1"><i data-icon="pulse" aria-hidden="true"></i>모니터링</button>
+        <button type="button" id="tab-content" data-domain="content" role="tab" aria-selected="false" aria-controls="service-panel" tabindex="-1"><i data-icon="shelf" aria-hidden="true"></i>콘텐츠 탐색</button>
+      </div>
+      <div id="service-panel" role="tabpanel" aria-labelledby="tab-finance">
+        <div class="register">
+          <header class="register-title"><h3 id="register-title"></h3><div class="list-tools"><button id="shelf" type="button" class="quiet" aria-pressed="false" hidden></button><button id="reload" class="quiet" type="button"><i data-icon="reload" aria-hidden="true"></i> 새로고침</button></div></header>
+          <div class="register-grid">
+            <div class="register-list">
+              <form id="search-form" class="search-form" role="search"><label for="query" id="query-label">내역 검색</label><div class="input-row"><input id="query" type="search" maxlength="60" autocomplete="off"><button type="submit" class="button subtle">검색</button></div></form>
+              <ul id="items" aria-label="검색 결과"></ul>
+              <div id="no-items" hidden><i data-icon="box" aria-hidden="true"></i><p>일치하는 항목이 없습니다.</p><button id="clear-query" type="button" class="text-button">전체 보기</button></div>
+            </div>
+            <aside class="assistant" aria-labelledby="assistant-heading">
+              <h4 id="assistant-heading">작업 상태</h4>
+              <div class="notice" data-status="guide"><i id="status-icon" data-icon="info" aria-hidden="true"></i><div><strong id="state-title"></strong><p id="state-detail"></p></div><canvas id="helper-actor" width="32" height="32" aria-hidden="true" hidden></canvas></div>
+              <div class="assistant-actions"><button id="run" type="button" class="button solid"></button><button id="recover" type="button" class="button subtle" hidden>다시 연결</button></div>
+              <label class="connection"><input id="connected" type="checkbox" checked>샘플 연결</label>
+            </aside>
+          </div>
+        </div>
+        <div id="service-metrics" aria-label="주간 지표"></div>
+      </div>
+      <p id="announce" class="sr" role="status"></p>
+    </section>
+  </main>
+  <footer class="shell footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>픽셀 공방</a><div><a href="motion.html">모션 작업대 ↗</a><a href="data.html">데이터 모션 ↗</a></div></footer>
+</body>
+</html>

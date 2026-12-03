@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="대표 캐릭터의 열한 동작을 두 원도 크기와 프레임 단위로 보는 모션 작업대.">
+  <title>모션 작업대 · 픽셀 공방</title>
+  <link rel="stylesheet" href="motion.css">
+  <script type="module" src="motion.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="mast shell">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>픽셀 공방
+    </a>
+    <nav aria-label="제품 실험">
+      <a href="index.html">제품 표지</a>
+      <a href="motion.html" aria-current="page">모션 작업대</a>
+      <a href="data.html">데이터 모션</a>
+    </nav>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+    <header class="intro">
+      <div class="intro-title">
+        <p class="experiment">CHAR-04</p>
+        <h1>모션 작업대</h1>
+        <p>대표 캐릭터의 열한 동작을 한 프레임씩 살펴보세요.</p>
+      </div>
+      <div class="preferences">
+        <fieldset class="theme">
+          <legend class="sr">화면 테마</legend>
+          <label class="choice"><input type="radio" name="theme" value="light" checked><span>밝게</span></label>
+          <label class="choice"><input type="radio" name="theme" value="dark"><span>어둡게</span></label>
+        </fieldset>
+        <div class="checks">
+          <label><input id="visible" type="checkbox" checked> 캐릭터 표시</label>
+          <label><input id="outline" type="checkbox"> 외곽선</label>
+        </div>
+      </div>
+    </header>
+
+    <section class="workbench" aria-label="동작과 프레임">
+      <section class="player" aria-labelledby="clip-title">
+        <div class="stage" id="stage" tabindex="-1">
+          <div class="stage-head">
+            <div>
+              <h2 id="clip-title">대기</h2>
+              <p id="clip-description">주머니 자세로 다음 행동을 기다립니다.</p>
+            </div>
+            <span class="number" id="stage-resolution">64px</span>
+          </div>
+          <div class="stage-view" id="stage-view">
+            <span class="floor" aria-hidden="true"></span>
+            <canvas id="mascot" role="img" aria-label="캐릭터 대기 자세" hidden></canvas>
+            <p id="art-status" role="status">원화를 불러오고 있습니다.</p>
+          </div>
+        </div>
+        <div class="transport" role="group" aria-label="프레임 조작">
+          <button type="button" id="play" class="push primary" disabled></button>
+          <button type="button" id="previous" class="push" disabled></button>
+          <button type="button" id="next" class="push" disabled></button>
+          <p class="reading">
+            <output id="frame-number" class="number" aria-label="현재 프레임" aria-live="off">—</output>
+            <span id="frame-time" class="number" aria-hidden="true"></span>
+          </p>
+        </div>
+        <ol id="timeline" class="timeline" aria-label="프레임 바로가기" hidden></ol>
+        <p id="manual-status" class="sr" role="status"></p>
+      </section>
+
+      <aside class="controls" aria-label="동작과 원도 설정">
+        <fieldset>
+          <legend>동작</legend>
+          <div class="states" id="states"></div>
+        </fieldset>
+        <fieldset>
+          <legend>무대 원도 크기</legend>
+          <div class="sizes">
+            <label class="choice"><input type="radio" name="size" value="32"><span>32px</span></label>
+            <label class="choice"><input type="radio" name="size" value="64" checked><span>64px</span></label>
+          </div>
+        </fieldset>
+        <a class="return" href="#stage">무대에서 보기 <span aria-hidden="true">↑</span></a>
+      </aside>
+    </section>
+
+    <section class="proof" aria-labelledby="proof-title">
+      <div>
+        <h2 id="proof-title">작은 크기에서 보기</h2>
+        <p id="proof-caption">현재 프레임을 원래 크기로 놓았습니다.</p>
+      </div>
+      <div class="samples">
+        <figure><div class="sample"><canvas aria-hidden="true" width="32" height="32" hidden></canvas></div><figcaption>32px · 1배</figcaption></figure>
+        <figure><div class="sample"><canvas aria-hidden="true" width="64" height="64" hidden></canvas></div><figcaption>64px · 1배</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="exports" aria-labelledby="exports-title">
+      <h2 id="exports-title">동작 GIF 받기</h2>
+      <ul id="gifs"></ul>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <a href="index.html">제품 표지</a>
+    <a href="data.html">데이터 모션 <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
