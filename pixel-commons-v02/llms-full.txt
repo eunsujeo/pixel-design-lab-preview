@@ -141,7 +141,7 @@ Source: https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/in
 
 ## 접근 권한과 전달 위치
 
-프로젝트에 사전 전달된 평가 기록을 확인한다. `PIXEL_COMMONS_GRANT` 환경 변수가 있으면 그 값은 운영자가 제공한 **로컬 기록 파일 경로**다. 또는 사용자가 별도로 지정해 준 기록을 사용한다. 평가 기록은 이용 범위와 전달 위치를 안내한다. 일반 공개 사용권을 만드는 파일이 아니며 에이전트가 승인자 대신 작성하지 않는다. 실제 수신자·프로젝트 권한 및 에이전트의 읽기/쓰기 권한을 따른다.
+프로젝트에 사전 전달된 평가 기록을 확인한다. `PIXEL_COMMONS_GRANT` 환경 변수가 있으면 그 값은 운영자가 제공한 **로컬 기록 파일 경로**다. 지정 프로젝트에 운영자가 전달해 둔 `.pixel-commons/access/grant.json`도 확인할 수 있다. 평가 기록은 접근 제한된 파일로 취급하며 Git에 넣지 않는다. 그 밖에는 사용자가 별도로 지정해 준 기록을 사용한다. 평가 기록은 이용 범위와 전달 위치를 안내한다. 일반 공개 사용권을 만드는 파일이 아니며 에이전트가 승인자 대신 작성하지 않는다. 실제 수신자·프로젝트 권한 및 에이전트의 읽기/쓰기 권한을 따른다.
 
 기록의 구조 예시 (설명용 값이며 허가 효력 없음):
 
@@ -160,7 +160,7 @@ Source: https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/in
 }
 ```
 
-현재 프로젝트 루트의 realpath, 수신자, 용도, 기한, 버전 및 scope를 대조한다. 전달은 운영자가 제공한 로컬 파일 또는 각 항목의 `path` 대신 지정된 만료 가능한 HTTPS `url`로 받을 수 있다. `downloadUrl: null`은 익명 다운로드가 제공되지 않는다는 뜻이다. 권한 있는 전달처에서만 파일을 가져온다. 토큰·서명 URL·평가 기록 본문은 로그·소스·lockfile에 기록하지 않는다. 승인 기록이 없거나 만료·대상 불일치·범위 부족이면 파일을 받거나 프로젝트를 변경하기 전에 필요한 승인 한 가지만 요청한다. 이미 정당하게 설치된 판본은 그 승인 범위에서 쓸 수 있다.
+현재 프로젝트 루트의 realpath, 수신자, 용도, 기한, 버전 및 scope를 대조한다. 파일 경로가 상대 경로면 평가 기록 파일이 있는 폴더를 기준으로 해석한다. 상대 경로는 그 폴더 안에서만 사용한다. 전달은 운영자가 제공한 로컬 파일 또는 각 항목의 `path` 대신 지정된 만료 가능한 HTTPS `url`로 받을 수 있다. `downloadUrl: null`은 익명 다운로드가 제공되지 않는다는 뜻이다. 권한 있는 전달처에서만 파일을 가져온다. 토큰·서명 URL·평가 기록 본문은 로그·소스·lockfile에 기록하지 않는다. 승인 기록이 없거나 만료·대상 불일치·범위 부족이면 파일을 받거나 프로젝트를 변경하기 전에 필요한 승인 한 가지만 요청한다. 이미 정당하게 설치된 판본은 그 승인 범위에서 쓸 수 있다.
 
 ## 파일 확인 및 설치
 
@@ -172,7 +172,7 @@ Source: https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/in
 
 ## 실제 화면에 적용
 
-호환되는 theme·palette·pixel 값을 [부품 목록](components.json)과 대조한다. `enhance(root)`는 마운트 시 한 번 호출하고 그 반환 함수를 언마운트에 호출한다. `chart(host, options)`는 수치가 변할 때 `update()`, 화면을 떠날 때 `destroy()`를 쓴다. React/Vue에서는 DOM이 생긴 뒤 연결하고 서버 렌더 중에는 DOM API를 호출하지 않는다. 실제 적용한 앱에서 제어 하나를 키보드로 조작하고 차트의 값·접근성 표현, 작은 화면, 폰트·스타일 요청 오류를 확인한다. 캐릭터를 명시적으로 사용한 경우에만 원도·축소 모션도 확인한다.
+호환되는 theme·palette·pixel 값을 [부품 목록](components.json)과 대조한다. `enhance(root)`는 마운트 시 한 번 호출하고 그 반환 함수를 언마운트에 호출한다. `chart(host, options)`는 수치가 변할 때 `update()`, 화면을 떠날 때 `destroy()`를 쓴다. React/Vue에서는 DOM이 생긴 뒤 연결하고 서버 렌더 중에는 DOM API를 호출하지 않는다. 실제 적용한 앱에서 제어 하나를 키보드로 조작하고 차트의 값·접근성 표현, 작은 화면, 폰트·스타일 요청 오류를 확인한다. 차트가 접근성용 데이터 표를 자체 생성하므로 서비스 목록은 전용 id 또는 해당 영역 안에서 찾는다. 예를 들어 예약 목록에 행을 넣을 때 문서 전체의 첫 tbody를 선택하면 차트의 표를 덮어쓸 수 있다. 브라우저에서 차트의 수치와 서비스 목록의 실제 행·빈 상태를 각각 대조한다. 캐릭터를 명시적으로 사용한 경우에만 원도·축소 모션도 확인한다.
 
 ## Examples
 
@@ -844,3 +844,151 @@ Source: https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/ex
   ],
   "install": "../install.md"
 }
+
+## examples/native.html
+
+Source: https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/examples/native.html
+
+<!doctype html>
+<html lang="ko" data-palette="slate" data-theme="light" data-pixel="quiet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>주간 처리량 · Pixel Commons 예제</title>
+<link rel="stylesheet" href="../lib/pixel-commons.css">
+<style>
+  body { background: var(--pc-bg); color: var(--pc-ink); font-family: var(--pc-font); margin: 0; }
+  main { max-width: 44rem; margin: auto; padding: var(--pc-space-4); }
+  h1 { font-family: var(--pc-heading); }
+  .actions { display: flex; flex-wrap: wrap; gap: var(--pc-space-2); }
+</style>
+<main>
+  <nav aria-label="예제"><a href="./">구현 예제</a></nav>
+  <h1>주간 처리량</h1>
+  <p>월·화·수의 관측값을 비교한다. 0건은 관측된 값이고 빈 구간은 미수집이다.</p>
+  <div class="actions">
+    <button type="button" class="pc-button" data-variant="primary" id="period">다음 주 보기</button>
+    <button type="button" class="pc-button" id="theme" aria-pressed="false">어두운 테마</button>
+  </div>
+  <section aria-label="기간별 처리량"><div id="volume"></div></section>
+  <p id="summary" role="status"></p>
+</main>
+<script type="module">
+  import { chart } from '../lib/charts.js';
+  import { enhance } from '../lib/components.js';
+
+  const weeks = [[12, null, 0], [4, 0, 9]];
+  const labels = ['월', '화', '수'];
+  const dispose = enhance(document.querySelector('main'));
+  const graph = chart(document.querySelector('#volume'), {
+    type: 'bar', title: '주간 처리량', unit: '건', labels, values: weeks[0]
+  });
+  const period = document.querySelector('#period');
+  const theme = document.querySelector('#theme');
+  let week = 0;
+
+  function showWeek() {
+    const values = weeks[week].map((v, i) => labels[i] + ' ' + (v === null ? '미수집' : v + '건'));
+    document.querySelector('#summary').textContent = (week + 1) + '주차 · ' + values.join(', ');
+    period.textContent = week === 0 ? '다음 주 보기' : '첫 주 보기';
+  }
+  period.addEventListener('click', () => {
+    week = 1 - week;
+    graph.update({ values: weeks[week] });
+    showWeek();
+  });
+  theme.addEventListener('click', () => {
+    const dark = document.documentElement.dataset.theme !== 'dark';
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    theme.setAttribute('aria-pressed', String(dark));
+  });
+  showWeek();
+  window.addEventListener('pagehide', event => {
+    if (!event.persisted) { graph.destroy(); dispose(); }
+  });
+</script>
+</html>
+
+## examples/ReactChart.jsx
+
+Source: https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/examples/ReactChart.jsx
+
+import React, { useEffect, useRef, useState } from 'react';
+import { chart, enhance } from '@pixel-commons/core';
+import '@pixel-commons/core/style.css';
+
+const weeks = [[12, null, 0], [4, 0, 9]];
+const labels = ['월', '화', '수'];
+
+export default function WeeklyVolume() {
+  const root = useRef(null);
+  const host = useRef(null);
+  const graph = useRef(null);
+  const [week, setWeek] = useState(0);
+  const [dark, setDark] = useState(false);
+
+  useEffect(() => {
+    const dispose = enhance(root.current);
+    graph.current = chart(host.current, {
+      type: 'bar', title: '주간 처리량', unit: '건', labels, values: weeks[0]
+    });
+    return () => {
+      graph.current.destroy();
+      graph.current = null;
+      dispose();
+    };
+  }, []);
+
+  useEffect(() => { graph.current?.update({ values: weeks[week] }); }, [week]);
+
+  return (
+    <section ref={root} aria-label="주간 처리량" className="pc-panel"
+             data-palette="slate" data-theme={dark ? 'dark' : 'light'} data-pixel="quiet">
+      <h2>주간 처리량</h2>
+      <button className="pc-button" type="button" onClick={() => setWeek(w => 1 - w)}>
+        {week === 0 ? '다음 주 보기' : '첫 주 보기'}
+      </button>
+      <button className="pc-button" type="button" aria-pressed={dark} onClick={() => setDark(!dark)}>어두운 테마</button>
+      <div ref={host} />
+      <p role="status">{week + 1}주차 · {weeks[week].map((v, i) => labels[i] + ' ' + (v === null ? '미수집' : v + '건')).join(', ')}</p>
+    </section>
+  );
+}
+
+## examples/VueChart.vue
+
+Source: https://eunsujeo.github.io/pixel-design-lab-preview/pixel-commons-v02/examples/VueChart.vue
+
+<script setup>
+import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
+import { chart, enhance } from '@pixel-commons/core';
+import '@pixel-commons/core/style.css';
+
+const weeks = [[12, null, 0], [4, 0, 9]];
+const labels = ['월', '화', '수'];
+const root = ref(null);
+const host = ref(null);
+const week = ref(0);
+const dark = ref(false);
+const summary = computed(() => weeks[week.value]
+  .map((v, i) => labels[i] + ' ' + (v === null ? '미수집' : v + '건')).join(', '));
+let graph;
+let dispose;
+
+onMounted(() => {
+  dispose = enhance(root.value);
+  graph = chart(host.value, { type: 'bar', title: '주간 처리량', unit: '건', labels, values: weeks[week.value] });
+});
+watch(week, current => graph?.update({ values: weeks[current] }));
+onBeforeUnmount(() => { graph?.destroy(); dispose?.(); });
+</script>
+
+<template>
+  <section ref="root" aria-label="주간 처리량" class="pc-panel"
+           data-palette="slate" :data-theme="dark ? 'dark' : 'light'" data-pixel="quiet">
+    <h2>주간 처리량</h2>
+    <button class="pc-button" type="button" @click="week = 1 - week">{{ week === 0 ? '다음 주 보기' : '첫 주 보기' }}</button>
+    <button class="pc-button" type="button" :aria-pressed="dark" @click="dark = !dark">어두운 테마</button>
+    <div ref="host"></div>
+    <p role="status">{{ week + 1 }}주차 · {{ summary }}</p>
+  </section>
+</template>
