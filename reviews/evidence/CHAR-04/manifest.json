@@ -53,7 +53,7 @@
         1440,
         1065
       ],
-      "sha256": "35559b649b5cc5d2150e58496db61592b51c69881343e5abb83fa6bd666d9935"
+      "sha256": "806a91fcfbe89edf5e1d446d69b8da4a4586aa7d08f6c96b152a224eeb3a8bb6"
     },
     {
       "file": "1440-showcase-dark.png",
@@ -105,7 +105,7 @@
         1440,
         1065
       ],
-      "sha256": "422f38bbf7eaa8644ff4f11d2e6b71b083c5114da41bcc667c5623af98874f8c"
+      "sha256": "ca1c212e82505bce5f7ce0746cac93d75a6b1c5a521e2348f8efb25e426487ec"
     },
     {
       "file": "390-showcase-light.png",
@@ -131,7 +131,7 @@
         390,
         1547
       ],
-      "sha256": "d33bcd2ae53ab1d2c1a19c1c9a71bb807d8f9d817b839ea744e8d9e5158a1c88"
+      "sha256": "c25d580a7a822b74d11fa7fdce6cd9ba3c332bd949e5557cb4f0e4ab86c3d5d9"
     },
     {
       "file": "390-data-light.png",
@@ -144,7 +144,7 @@
         390,
         1017
       ],
-      "sha256": "197c676985cf2460733f5d42390ef0ef92003800e0dd0cec8b7ab49ded82c9c6"
+      "sha256": "e4df1464577da45d25eb72e4f23f9c5244eff515660ad7632280157c0f5f8676"
     },
     {
       "file": "390-showcase-dark.png",
@@ -183,15 +183,15 @@
         390,
         1017
       ],
-      "sha256": "59dcdfc475e11200a9561d17380b22a3b5b8ae26875ecbccdb1d9375ef942fc9"
+      "sha256": "3fad33fea41a91b0f7e59fb61e4909caf2f6f78c3a9c6015d4c24908d24c6818"
     }
   ],
   "assets": {
     "animation.js": "be3af46a3d72c984519fcfc0919a60f9c5318271259f1076d7f2b235885f2060",
-    "data-page.js": "b2ad4df910e83b52e0aaf0abb0c9acc6513e3ee86fef36f94e1751e65ea61d6d",
-    "data.html": "91437f8a0ab521ab02bbeef598d4ea2c7764842432728aaed1488fbdf8fca8f4",
+    "data-page.js": "a6acd877617282bf07f2be3abf4b677b3dbebebd8cb3c018e247798301396489",
+    "data.html": "5aab149294fd7938b8ccd5b425bfcde60631f728b17269e7868ebdfe9322a3d2",
     "index.html": "4c5bdd992fa86a35998351b8f4c17d15f47018821b03ed36ff94b0659fb72139",
-    "metrics.css": "e4893736f18b3a53db0fcd9926b7896190df60c349e03c877aed4d1038976682",
+    "metrics.css": "946717551a56aa58763d29475316eecf9b98319f536ed3fd82cdb66be3576665",
     "metrics.js": "97069321077e8ef29c433caffe2fd190d3f1e951ac62eb37dea5559855e09322",
     "motion.css": "0bc5e3fd0235396ad626cdfebff921912d5cf324917930772a3af44588867370",
     "motion.html": "90176e4e46f9ff61a63b85f8a356580631fa9c429df1c072b2d78c4e63539593",

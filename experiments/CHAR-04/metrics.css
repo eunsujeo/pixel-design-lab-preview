@@ -29,7 +29,6 @@
   --ink: #242e2e;
   --muted: #505c57;
   --line: #c9c9ba;
-  --accent: #a83a25;
   --accent-fill: #f6c75c;
   --on-accent: #342712;
   --signal: #397064;
@@ -51,7 +50,6 @@
   --ink: #f6f1dc;
   --muted: #c5caba;
   --line: #59665d;
-  --accent: #f6a08c;
   --accent-fill: #f6c75c;
   --on-accent: #342712;
   --signal: #99cfac;
@@ -100,10 +98,16 @@
   margin-right: auto;
   gap: 9px;
 }
-.dm-brand svg {
-  width: 26px;
-  height: 26px;
-  fill: var(--accent);
+.dm-theme svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: currentColor;
+  shape-rendering: crispEdges;
+}
+[data-theme="dark"] .dm-sun,
+[data-theme="light"] .dm-moon {
+  display: none;
 }
 .dm-theme {
   background: var(--paper);
@@ -216,7 +220,6 @@
   --dm-paper: var(--paper, #fffcf3);
   --dm-signal: var(--signal, #397064);
   --dm-alert: var(--alert, #aa3a35);
-  --dm-accent: var(--accent, #a83a25);
   color: var(--dm-ink);
   font-family: var(--body-font, 'Data Sans', sans-serif);
   font-variant-numeric: tabular-nums;
@@ -854,9 +857,6 @@
   .dm-mast-inner .dm-brand {
     font-size: 15px;
     gap: 5px;
-  }
-  .dm-brand svg {
-    width: 18px;
   }
   .dm-theme {
     font-size: 12px;

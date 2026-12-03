@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
     <title>데이터 모션 · 픽셀 공방</title>
+    <link rel="stylesheet" href="product.css" />
     <link rel="stylesheet" href="metrics.css" />
     <script type="module" src="data-page.js"></script>
   </head>
@@ -12,13 +13,14 @@
     <a class="dm-skip" href="#records">기록으로 이동</a>
     <header class="dm-mast">
       <div class="dm-shell dm-mast-inner">
-        <a href="index.html" class="dm-brand"
-          ><svg viewBox="0 0 20 20" aria-hidden="true">
-            <path d="M2 3h13v2H4v10H2zm4 4h12v11H6zm3 3v5h6v-5z" fill-rule="evenodd" /></svg
-          >픽셀 공방</a
-        >
-        <a href="index.html">쇼케이스</a><a href="motion.html">모션 작업대</a
-        ><button type="button" class="dm-theme" aria-pressed="false">다크 모드</button>
+        <a href="index.html" class="dm-brand"><span class="brand-mark" aria-hidden="true"></span>픽셀 공방</a>
+        <a href="index.html">쇼케이스</a>
+        <a href="motion.html">모션 작업대</a>
+        <button type="button" class="theme dm-theme" aria-label="어두운 테마" aria-pressed="false">
+          <svg class="dm-sun" viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v1h-1zM1 1h1v1h-1zM5 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM5 5h1v1h-1zM3 6h1v1h-1z" /></svg>
+          <svg class="dm-moon" viewBox="0 0 7 7" aria-hidden="true"><path d="M2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1z" /></svg>
+          <span>밝게</span>
+        </button>
       </div>
     </header>
     <main class="dm-shell" id="records">

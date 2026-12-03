@@ -8,7 +8,7 @@ const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 function applyTheme(theme) {
   html.dataset.theme = theme;
   themeButton.setAttribute('aria-pressed', String(theme === 'dark'));
-  themeButton.textContent = theme === 'dark' ? '라이트 모드' : '다크 모드';
+  themeButton.querySelector('span').textContent = theme === 'dark' ? '어둡게' : '밝게';
 }
 let theme;
 try {
