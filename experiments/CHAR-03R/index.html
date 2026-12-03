@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="같은 조건으로 CHAR-03 기준 원화와 개선판의 전신·표정을 비교합니다.">
+  <title>캐릭터 원화 비교 · Pixel Design Lab</title>
+  <link rel="stylesheet" href="../CHAR-02/metrics.css">
+  <link rel="stylesheet" href="compare.css">
+  <script type="module" src="compare.js"></script>
+</head>
+<body>
+  <a class="skip" href="#comparison">원화 비교로 건너뛰기</a>
+  <header class="shell mast">
+    <a class="brand" href="#top"><i data-icon="mark" aria-hidden="true"></i> Pixel Design Lab</a>
+    <nav aria-label="이 페이지에서"><a href="#comparison">원화 비교</a><a href="#data-motion">데이터 모션</a></nav>
+    <button class="pixel-button theme-switch" id="theme-switch" type="button" aria-pressed="false">
+      <i data-icon="sun" aria-hidden="true"></i><span>어두운 테마</span>
+    </button>
+  </header>
+
+  <main class="shell" id="top">
+    <header class="intro">
+      <div class="intro-copy">
+        <p class="experiment">CHAR-03R</p>
+        <h1>캐릭터 원화 비교</h1>
+        <p>같은 크기와 배경에서 기준 원화와 개선판의 자세, 비례, 표정을 살핍니다.</p>
+      </div>
+      <i class="intro-mark" data-icon="compare" aria-hidden="true"></i>
+    </header>
+
+    <section id="comparison" class="comparison" tabindex="-1" aria-labelledby="comparison-title">
+      <h2 id="comparison-title" class="sr">기준판과 개선판</h2>
+      <div class="controls">
+        <div class="pose-options">
+          <fieldset><legend>전신</legend><div class="choices" id="poses"></div></fieldset>
+          <fieldset><legend>표정</legend><div class="choices" id="expressions"></div></fieldset>
+        </div>
+        <div class="display-options">
+          <div class="size-options">
+            <fieldset>
+              <legend>원도 크기</legend>
+              <div class="choices" id="sizes"></div>
+            </fieldset>
+            <label class="choice"><input id="native" type="checkbox"><span>1배 보기</span></label>
+          </div>
+          <fieldset>
+            <legend>무대 바탕</legend>
+            <div class="choices" id="backdrops"></div>
+          </fieldset>
+        </div>
+      </div>
+
+      <div class="pair" id="pair" data-backdrop="light">
+        <figure class="plate" id="baseline">
+          <figcaption><span class="plate-mark" aria-hidden="true"></span><strong>기준 CHAR-03</strong></figcaption>
+          <div class="stage">
+            <img class="sprite" alt="" hidden>
+            <p class="stage-note">원화를 불러오는 중입니다.</p>
+          </div>
+          <button type="button" class="visibility" aria-label="기준 원화 표시" aria-pressed="true"><i data-icon="eye" aria-hidden="true"></i><span>원화 숨기기</span></button>
+        </figure>
+        <figure class="plate" id="revision">
+          <figcaption>
+            <span class="plate-mark" aria-hidden="true"></span>
+            <span class="plate-title"><strong>개선 시안</strong> <small>(승인 대기)</small></span>
+          </figcaption>
+          <div class="stage">
+            <img class="sprite" alt="" hidden>
+            <p class="stage-note">원화를 불러오는 중입니다.</p>
+          </div>
+          <button type="button" class="visibility" aria-label="개선 시안 원화 표시" aria-pressed="true"><i data-icon="eye" aria-hidden="true"></i><span>원화 숨기기</span></button>
+        </figure>
+      </div>
+      <div class="comparison-caption">
+        <p class="readout" id="readout"></p>
+        <p id="observation" role="status"></p>
+      </div>
+
+      <details class="reference">
+        <summary><i data-icon="image" aria-hidden="true"></i> 사용자 원본 보기</summary>
+        <div class="reference-body">
+          <img src="../../references/character-original.png" width="1254" height="1254" alt="사용자 원본의 흉상. 검은 단발과 비대칭 앞머리, 남색 집업과 흰 어깨선이 보인다." loading="lazy">
+          <p>검은 단발, 낮은 눈선, 남색 집업과 흰 어깨선이 두 판의 기준입니다. 하의와 신발은 상반신 원본에서 확장한 제안입니다.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="data-motion" id="data-motion" tabindex="-1" aria-labelledby="motion-title">
+      <header class="data-header">
+        <i data-icon="meter" aria-hidden="true"></i>
+        <div><h2 id="motion-title">데이터 모션</h2><p>기간이나 기록을 바꾸면 합계와 상태가 갱신됩니다.</p></div>
+      </header>
+      <div class="data-demo">
+        <div class="data-status" id="data-status" data-state="ready">
+          <span class="status-pixels" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span id="motion-status" role="status">집계 완료</span>
+        </div>
+        <div id="metrics" data-metrics-title="작업 기록"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer"><a href="../CHAR-03/">기준판 디자인 시트 <span aria-hidden="true">↗</span></a></footer>
+</body>
+</html>
