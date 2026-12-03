@@ -185,7 +185,8 @@ export function enhance(root = document) {
   const { signal } = controller;
   const doc = root.ownerDocument || root;
   const closeMenu = bindDropdowns(root, doc, signal);
-  const dialogs = new Set();
+  const dialogs = new Map();
+  const trackedDialogs = new WeakSet();
   const closest = (target, selector) => {
     const node = target.closest?.(selector);
     return root.contains(node) ? node : null;
@@ -199,12 +200,17 @@ export function enhance(root = document) {
         event.preventDefault();
         if (!dialog.open) {
           dialog.showModal();
-          dialogs.add(dialog);
-          dialog.addEventListener('close', () => {
-            dialogs.delete(dialog);
-            const active = doc.activeElement;
-            if (!dialog.open && opener.isConnected && (!active || active === doc.body || dialog.contains(active))) opener.focus();
-          }, { once: true, signal });
+          dialogs.set(dialog, opener);
+          if (!trackedDialogs.has(dialog)) {
+            trackedDialogs.add(dialog);
+            dialog.addEventListener('close', () => {
+              if (dialog.open) return;
+              const trigger = dialogs.get(dialog);
+              dialogs.delete(dialog);
+              const active = doc.activeElement;
+              if (trigger?.isConnected && (!active || active === doc.body || dialog.contains(active))) trigger.focus();
+            }, { signal });
+          }
         }
       }
       return;
@@ -251,7 +257,7 @@ export function enhance(root = document) {
     if (signal.aborted) return;
     controller.abort();
     closeMenu();
-    for (const dialog of dialogs) dialog.close();
+    for (const dialog of dialogs.keys()) dialog.close();
     dialogs.clear();
     enhanced.delete(root);
   };

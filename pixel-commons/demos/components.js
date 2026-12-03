@@ -116,6 +116,8 @@ function bindLocalNavigation(root, { setCurrent }) {
     if (!panel) return;
     event.preventDefault();
     setCurrent(nav, link, nav.matches('.pc-sidebar') ? 'location' : 'page');
+    nav.querySelector('[data-pc-state-target]')?.removeAttribute('data-pc-state-target');
+    link.setAttribute('data-pc-state-target', '');
     for (const view of panels) view.hidden = view !== panel;
     status.textContent = link.textContent.trim() + ' 화면을 표시했습니다.';
   });
@@ -323,7 +325,7 @@ const demos = [
     markup: `
       <div class="demo-stack">
         <nav class="pc-sidebar" aria-label="운영 메뉴">
-          <a href="#pc-demo-overview" aria-current="location">시스템 개요</a>
+          <a href="#pc-demo-overview" aria-current="location" data-pc-state-target>시스템 개요</a>
           <a href="#pc-demo-incident">장애 대응</a>
           <a href="#pc-demo-events">이벤트 기록</a>
         </nav>
@@ -341,7 +343,7 @@ const demos = [
     markup: `
       <div class="demo-stack">
         <nav class="pc-nav" aria-label="광장 페이지">
-          <a href="#pc-demo-discover" aria-current="page">작품 발견</a>
+          <a href="#pc-demo-discover" aria-current="page" data-pc-state-target>작품 발견</a>
           <a href="#pc-demo-saved">보관함</a>
           <a href="#pc-demo-profile">내 프로필</a>
         </nav>

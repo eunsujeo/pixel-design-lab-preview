@@ -48,7 +48,7 @@ CSS는 `lib/pixel-commons.css`를 로드한다. 상호작용이 필요한 화면
 ## 상호작용과 컨테이너 상태
 
 - 탭은 방향키, Home, End로 초점과 선택이 함께 이동한다. 비활성화된 탭은 건너뛴다. 선택이 바뀌면 탭 그룹에서 `pc:tabchange`가 발생한다. `event.detail`에는 `tab`과 `panel`이 들어 있다.
-- 드롭다운은 트리거의 Enter, Space, ArrowDown, ArrowUp으로 연다. 메뉴의 ArrowUp, ArrowDown, Home, End는 사용 가능한 항목으로 이동한다. Escape나 항목 실행 뒤 트리거로 초점을 돌린다. Tab이나 바깥 클릭은 메뉴를 닫는다. 메뉴의 접근 가능한 이름은 트리거 ID를 참조하는 `aria-labelledby`로 연결한다.
+- 드롭다운은 트리거의 Enter, Space, ArrowDown, ArrowUp으로 연다. 메뉴의 ArrowUp, ArrowDown, Home, End는 사용 가능한 항목으로 이동한다. Escape나 항목 실행 뒤 트리거로 초점을 돌린다. Tab이나 바깥 클릭은 메뉴를 닫는다. 메뉴의 접근 가능한 이름은 트리거 ID를 참조하는 `aria-labelledby`로 연결한다. 메뉴를 트리거의 끝에 맞추려면 `.pc-dropdown`에 `data-align="end"`를 둔다.
 - 메뉴 항목에 `data-pc-action="download"`처럼 값을 두면 항목 실행 시 드롭다운에서 `pc:menuaction`이 발생한다. `event.detail`에 `item`과 `action`이 들어 있다. 메뉴 항목이 링크라면 기본 탐색 동작도 유지된다.
 - `setCurrent(nav, link, kind = 'page')`는 같은 내비게이션의 이전 `aria-current`를 지우고 선택한 링크에 새 값을 지정한다. 페이지 안의 위치에는 `kind`로 `'location'`을 넘긴다. 링크의 Tab·Enter 동작은 브라우저가 맡는다.
 - 대화상자는 모달로 열린다. 브라우저가 내부 초점과 Escape 닫기를 처리한다. 닫은 뒤 초점이 풀리면 호출 버튼으로 돌려준다. 이미 다른 컨트롤에 초점이 있으면 그대로 둔다.
